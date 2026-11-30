@@ -1,9 +1,13 @@
 # Hackalendario
 
+[![Hackalendario: the calendar of hackathons and science challenges](docs/hackalendario-en.png)](https://palaciomemoriacodigo.github.io/hackalendario/en/)
+
+**Open the site: https://palaciomemoriacodigo.github.io/hackalendario/en/**
+
 An open search for **hackathons, data competitions and science challenges** worldwide.
 Every event says what it costs, who can take part and when the deadline is.
 
-**Site:** https://palaciomemoriacodigo.github.io/hackalendario/en/ · [Español](README.md)
+[Español](README.md)
 
 > Status: phase 1. The catalog is updated daily from two sources plus events added by hand and the site has search
 > and filters with a shareable address.
