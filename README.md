@@ -1,9 +1,13 @@
 # Hackalendario
 
+[![Hackalendario: el calendario de hackathons y retos científicos](docs/hackalendario.png)](https://palaciomemoriacodigo.github.io/hackalendario/)
+
+**Entra en la web: https://palaciomemoriacodigo.github.io/hackalendario/**
+
 Buscador abierto de **hackathons, competiciones de datos y retos científicos** de todo el mundo.
 Cada evento indica cuánto cuesta, quién puede participar y hasta cuándo hay plazo.
 
-**Web:** https://palaciomemoriacodigo.github.io/hackalendario/ · [English](README.en.md)
+[English](README.en.md)
 
 > Estado: fase 1. El catálogo se actualiza cada día a partir de dos fuentes y de eventos añadidos a mano y la web tiene
 > buscador y filtros con dirección compartible.
