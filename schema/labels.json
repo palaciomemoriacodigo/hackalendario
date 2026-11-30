@@ -1,0 +1,162 @@
+{
+  "themes": {
+    "ai-ml": {
+      "es": "IA y aprendizaje automático",
+      "en": "AI and machine learning"
+    },
+    "data": {
+      "es": "Datos y analítica",
+      "en": "Data and analytics"
+    },
+    "science": {
+      "es": "Ciencia (química, física, biología)",
+      "en": "Science (chemistry, physics, biology)"
+    },
+    "health": {
+      "es": "Salud",
+      "en": "Health"
+    },
+    "climate": {
+      "es": "Clima y sostenibilidad",
+      "en": "Climate and sustainability"
+    },
+    "fintech": {
+      "es": "Finanzas",
+      "en": "Fintech"
+    },
+    "web3": {
+      "es": "Web3 y blockchain",
+      "en": "Web3 and blockchain"
+    },
+    "cybersecurity": {
+      "es": "Ciberseguridad",
+      "en": "Cybersecurity"
+    },
+    "gaming": {
+      "es": "Videojuegos",
+      "en": "Gaming"
+    },
+    "hardware-iot": {
+      "es": "Hardware e IoT",
+      "en": "Hardware and IoT"
+    },
+    "space": {
+      "es": "Espacio",
+      "en": "Space"
+    },
+    "social-impact": {
+      "es": "Impacto social",
+      "en": "Social impact"
+    },
+    "education": {
+      "es": "Educación",
+      "en": "Education"
+    },
+    "mobility-logistics": {
+      "es": "Movilidad y logística",
+      "en": "Mobility and logistics"
+    },
+    "web-mobile": {
+      "es": "Web y móvil",
+      "en": "Web and mobile"
+    },
+    "devtools-cloud": {
+      "es": "Herramientas de desarrollo y cloud",
+      "en": "Developer tools and cloud"
+    },
+    "ar-vr": {
+      "es": "Realidad aumentada y virtual",
+      "en": "AR and VR"
+    },
+    "open-ended": {
+      "es": "Tema libre",
+      "en": "Open-ended"
+    }
+  },
+  "tech": {
+    "python": {
+      "es": "Python",
+      "en": "Python"
+    },
+    "sql": {
+      "es": "SQL",
+      "en": "SQL"
+    },
+    "javascript": {
+      "es": "JavaScript y TypeScript",
+      "en": "JavaScript and TypeScript"
+    },
+    "rust": {
+      "es": "Rust",
+      "en": "Rust"
+    },
+    "go": {
+      "es": "Go",
+      "en": "Go"
+    },
+    "java-kotlin": {
+      "es": "Java y Kotlin",
+      "en": "Java and Kotlin"
+    },
+    "swift": {
+      "es": "Swift",
+      "en": "Swift"
+    },
+    "c-cpp": {
+      "es": "C y C++",
+      "en": "C and C++"
+    },
+    "r": {
+      "es": "R",
+      "en": "R"
+    },
+    "solidity": {
+      "es": "Solidity",
+      "en": "Solidity"
+    },
+    "llm": {
+      "es": "Modelos de lenguaje (LLM)",
+      "en": "Large language models (LLM)"
+    },
+    "deep-learning": {
+      "es": "Deep learning",
+      "en": "Deep learning"
+    },
+    "classic-ml": {
+      "es": "ML clásico",
+      "en": "Classic ML"
+    },
+    "aws": {
+      "es": "AWS",
+      "en": "AWS"
+    },
+    "gcp": {
+      "es": "Google Cloud",
+      "en": "Google Cloud"
+    },
+    "azure": {
+      "es": "Azure",
+      "en": "Azure"
+    },
+    "data-engineering": {
+      "es": "Ingeniería de datos",
+      "en": "Data engineering"
+    },
+    "bi": {
+      "es": "Visualización y BI",
+      "en": "Visualization and BI"
+    },
+    "docker-k8s": {
+      "es": "Docker y Kubernetes",
+      "en": "Docker and Kubernetes"
+    },
+    "game-engines": {
+      "es": "Motores de juego",
+      "en": "Game engines"
+    },
+    "scientific-computing": {
+      "es": "Computación científica",
+      "en": "Scientific computing"
+    }
+  }
+}

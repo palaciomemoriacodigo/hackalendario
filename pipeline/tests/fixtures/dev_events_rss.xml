@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Upcoming developer events</title>
+        <link>https://dev.events</link>
+        <description>Upcoming developer events</description>
+        <lastBuildDate>Sat, 28 Nov 2026 11:48:45 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <image>
+            <title>Upcoming developer events</title>
+            <url>https://dev.events/favicon.png</url>
+            <link>https://dev.events</link>
+        </image>
+        <copyright>All rights reserved 2020-2026, dev.events</copyright>
+        <item>
+            <title><![CDATA[Sycora AI Hackathon]]></title>
+            <link>https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y</link>
+            <guid>sycora-ai-hackathon-i-spnx2y</guid>
+            <pubDate>Thu, 26 Nov 2026 14:19:13 GMT</pubDate>
+            <description><![CDATA[Sycora AI Hackathon is happening on January 16, 2027, Online. More information: https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y]]></description>
+            <category>Artificial Intelligence (AI)</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Sycora%2520AI%2520Hackathon,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252016-31%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[HSK Chain Horizon Hackathon Seoul 2026]]></title>
+            <link>https://dev.events/conferences/hsk-chain-horizon-hackathon-seoul-2026-mncaimur</link>
+            <guid>hsk-chain-horizon-hackathon-seoul-2026-mncaimur</guid>
+            <pubDate>Mon, 23 Nov 2026 07:23:58 GMT</pubDate>
+            <description><![CDATA[HSK Chain Horizon Hackathon Seoul 2026 is happening on December 5, 2026 in Seoul, South Korea, Asia. More information: https://dev.events/conferences/hsk-chain-horizon-hackathon-seoul-2026-mncaimur]]></description>
+            <category>Artificial Intelligence (AI)</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:HSK%2520Chain%2520Horizon%2520Hackathon%2520Seoul%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25205%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Seoul%252C%2520South%2520Korea,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Commit Athens 2: a free evening hackathon in Athens]]></title>
+            <link>https://dev.events/conferences/commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft</link>
+            <guid>commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft</guid>
+            <pubDate>Sat, 21 Nov 2026 15:36:15 GMT</pubDate>
+            <description><![CDATA[Commit Athens 2: a free evening hackathon in Athens is happening on December 4, 2026 in Athens, Greece, Europe. More information: https://dev.events/conferences/commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft]]></description>
+            <category>Tech</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Commit%2520Athens%25202%253A%2520a%2520free%2520evening%2520hackathon%2520in%2520Athens,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25204%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Athens%252C%2520Greece,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Teens in AI Global AI Techathon 2027 - Shape What’s Next]]></title>
+            <link>https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe</link>
+            <guid>teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe</guid>
+            <pubDate>Sat, 14 Nov 2026 11:43:25 GMT</pubDate>
+            <description><![CDATA[Teens in AI Global AI Techathon 2027 - Shape What’s Next is happening on January 18, 2027, Online. More information: https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe]]></description>
+            <category>Artificial Intelligence (AI)</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Teens%2520in%2520AI%2520Global%2520AI%2520Techathon%25202027%2520-%2520Shape%2520What%25E2%2580%2599s%2520Next,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%252018%2520-%2520Apr%252022%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[APEX Online Hackathon 2026]]></title>
+            <link>https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz</link>
+            <guid>apex-online-hackathon-2026-durj-yzz</guid>
+            <pubDate>Fri, 13 Nov 2026 11:43:39 GMT</pubDate>
+            <description><![CDATA[APEX Online Hackathon 2026 is happening on December 14, 2026, Online. More information: https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz]]></description>
+            <category>Artificial Intelligence (AI)</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:APEX%2520Online%2520Hackathon%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252014%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Fountain Hackathon 2026]]></title>
+            <link>https://dev.events/conferences/fountain-hackathon-2026-xduoxbf6</link>
+            <guid>fountain-hackathon-2026-xduoxbf6</guid>
+            <pubDate>Fri, 13 Nov 2026 11:40:52 GMT</pubDate>
+            <description><![CDATA[Fountain Hackathon 2026 is happening on November 28, 2026 in Istanbul, Türkiye, Asia. More information: https://dev.events/conferences/fountain-hackathon-2026-xduoxbf6]]></description>
+            <category>Tech</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Fountain%2520Hackathon%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Nov%252028-29%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Istanbul%252C%2520T%25C3%25BCrkiye,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[GrainZap Global Innovation Challenge 2026]]></title>
+            <link>https://dev.events/conferences/grain-zap-global-innovation-challenge-2026-4xlavo1f</link>
+            <guid>grain-zap-global-innovation-challenge-2026-4xlavo1f</guid>
+            <pubDate>Thu, 12 Nov 2026 07:01:42 GMT</pubDate>
+            <description><![CDATA[GrainZap Global Innovation Challenge 2026 is happening on December 12, 2026, Online. More information: https://dev.events/conferences/grain-zap-global-innovation-challenge-2026-4xlavo1f]]></description>
+            <category>Tech</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:GrainZap%2520Global%2520Innovation%2520Challenge%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252012%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Online,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[SCALEFORGE NATIONAL AI HACKATHON]]></title>
+            <link>https://dev.events/conferences/scaleforge-national-ai-hackathon-u8u3bcg1</link>
+            <guid>scaleforge-national-ai-hackathon-u8u3bcg1</guid>
+            <pubDate>Sun, 01 Nov 2026 11:05:26 GMT</pubDate>
+            <description><![CDATA[SCALEFORGE NATIONAL AI HACKATHON is happening on January 3, 2027 in Islamabad, Pakistan, Asia. More information: https://dev.events/conferences/scaleforge-national-ai-hackathon-u8u3bcg1]]></description>
+            <category>Artificial Intelligence (AI)</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:SCALEFORGE%2520NATIONAL%2520AI%2520HACKATHON,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Jan%25203%2520-%2520Jan%25203%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Islamabad%252C%2520Pakistan,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Q2 DataRide 2027]]></title>
+            <link>https://dev.events/conferences/q2-data-ride-2027-fslcvit8</link>
+            <guid>q2-data-ride-2027-fslcvit8</guid>
+            <pubDate>Sun, 01 Nov 2026 10:55:53 GMT</pubDate>
+            <description><![CDATA[Q2 DataRide 2027 is happening on April 16, 2027 in Mannheim, Germany, Europe. More information: https://dev.events/conferences/q2-data-ride-2027-fslcvit8]]></description>
+            <category>Data Science</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Q2%2520DataRide%25202027,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Apr%252016-17%25202027,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Mannheim%252C%2520Germany,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[START Hack League Zurich]]></title>
+            <link>https://dev.events/conferences/start-hack-league-zurich-lte42928</link>
+            <guid>start-hack-league-zurich-lte42928</guid>
+            <pubDate>Wed, 28 Oct 2026 10:22:07 GMT</pubDate>
+            <description><![CDATA[START Hack League Zurich is happening on December 4, 2026 in Zurich, Switzerland, Europe. More information: https://dev.events/conferences/start-hack-league-zurich-lte42928]]></description>
+            <category>Startup</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:START%2520Hack%2520League%2520Zurich,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%25204-6%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Zurich%252C%2520Switzerland,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Barcelona Hackathon 2026]]></title>
+            <link>https://dev.events/conferences/barcelona-hackathon-2026-8m03sfmf</link>
+            <guid>barcelona-hackathon-2026-8m03sfmf</guid>
+            <pubDate>Wed, 09 Sep 2026 15:09:51 GMT</pubDate>
+            <description><![CDATA[Barcelona Hackathon 2026 is happening on December 11, 2026 in Barcelona, Spain, Europe. More information: https://dev.events/conferences/barcelona-hackathon-2026-8m03sfmf]]></description>
+            <category>Tech</category>
+            <category>hackathon</category>
+            <enclosure url="https://res.cloudinary.com/eduardsi/image/upload/w_1000,c_fit,co_white,l_text:Lato_80_bold:Barcelona%2520Hackathon%25202026,g_north_west,x_100,y_100/w_1000,c_fit,co_white,l_text:Lato_40:Dec%252011-13%25202026,g_north_west,x_100,y_360/w_1000,c_fit,co_white,l_text:Lato_40_bold:Barcelona%252C%2520Spain,g_north_west,x_100,y_430/devevents-og_o00xcs.png" length="0" type="image/png"/>
+        </item>
+    </channel>
+</rss>

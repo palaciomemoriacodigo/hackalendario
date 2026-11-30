@@ -1,0 +1,834 @@
+{
+  "$defs": {
+    "Audience": {
+      "description": "Who may take part. An event can list several.",
+      "enum": [
+        "anyone",
+        "students",
+        "university_students",
+        "high_school_students",
+        "professionals",
+        "researchers",
+        "startups",
+        "invite_only"
+      ],
+      "title": "Audience",
+      "type": "string"
+    },
+    "Continent": {
+      "enum": [
+        "AF",
+        "AN",
+        "AS",
+        "EU",
+        "NA",
+        "OC",
+        "SA"
+      ],
+      "title": "Continent",
+      "type": "string"
+    },
+    "Cost": {
+      "additionalProperties": false,
+      "description": "Everything that can cost money. Unknown stays unknown.",
+      "properties": {
+        "entry_fee": {
+          "$ref": "#/$defs/EntryFee"
+        },
+        "paid_requirements": {
+          "items": {
+            "$ref": "#/$defs/PaidRequirement"
+          },
+          "title": "Paid Requirements",
+          "type": "array"
+        },
+        "paid_requirements_status": {
+          "$ref": "#/$defs/RequirementStatus",
+          "default": "unknown"
+        }
+      },
+      "title": "Cost",
+      "type": "object"
+    },
+    "Eligibility": {
+      "additionalProperties": false,
+      "description": "Who may take part. An empty ``audiences`` list means \"not confirmed\".",
+      "properties": {
+        "audiences": {
+          "items": {
+            "$ref": "#/$defs/Audience"
+          },
+          "title": "Audiences",
+          "type": "array"
+        },
+        "countries_allowed": {
+          "items": {
+            "description": "ISO 3166-1 alpha-2",
+            "pattern": "^[A-Z]{2}$",
+            "type": "string"
+          },
+          "title": "Countries Allowed",
+          "type": "array"
+        },
+        "countries_excluded": {
+          "items": {
+            "description": "ISO 3166-1 alpha-2",
+            "pattern": "^[A-Z]{2}$",
+            "type": "string"
+          },
+          "title": "Countries Excluded",
+          "type": "array"
+        },
+        "min_age": {
+          "anyOf": [
+            {
+              "maximum": 120,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Min Age"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "title": "Eligibility",
+      "type": "object"
+    },
+    "EntryFee": {
+      "additionalProperties": false,
+      "description": "What it costs to register.",
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount"
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "description": "ISO 4217",
+              "pattern": "^[A-Z]{3}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Currency"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        },
+        "status": {
+          "$ref": "#/$defs/FeeStatus",
+          "default": "unknown"
+        }
+      },
+      "title": "EntryFee",
+      "type": "object"
+    },
+    "Event": {
+      "additionalProperties": false,
+      "properties": {
+        "beginner_friendly": {
+          "$ref": "#/$defs/TriState",
+          "default": "unknown"
+        },
+        "content_hash": {
+          "pattern": "^[a-f0-9]{16,64}$",
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "cost": {
+          "$ref": "#/$defs/Cost"
+        },
+        "dates": {
+          "$ref": "#/$defs/EventDates"
+        },
+        "eligibility": {
+          "$ref": "#/$defs/Eligibility"
+        },
+        "first_seen": {
+          "format": "date-time",
+          "title": "First Seen",
+          "type": "string"
+        },
+        "format": {
+          "$ref": "#/$defs/EventFormat",
+          "default": "unknown"
+        },
+        "id": {
+          "description": "Stable identifier: '<source>:<id at the source>'",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[A-Za-z0-9._-]{1,120}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "languages": {
+          "items": {
+            "description": "ISO 639-1",
+            "pattern": "^[a-z]{2}$",
+            "type": "string"
+          },
+          "title": "Languages",
+          "type": "array"
+        },
+        "last_seen": {
+          "format": "date-time",
+          "title": "Last Seen",
+          "type": "string"
+        },
+        "location": {
+          "$ref": "#/$defs/Location"
+        },
+        "organizer": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Organizer"
+        },
+        "participants": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Participants"
+        },
+        "prize": {
+          "$ref": "#/$defs/Prize"
+        },
+        "registration": {
+          "$ref": "#/$defs/RegistrationStatus",
+          "default": "unknown"
+        },
+        "source_tags": {
+          "description": "Tags as published",
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Source Tags",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/SourceRef"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        },
+        "summary": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Summary"
+        },
+        "team": {
+          "$ref": "#/$defs/Team"
+        },
+        "tech": {
+          "description": "Slugs from config/tech.yaml",
+          "items": {
+            "maxLength": 60,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Tech",
+          "type": "array"
+        },
+        "themes": {
+          "description": "Slugs from config/themes.yaml",
+          "items": {
+            "maxLength": 60,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Themes",
+          "type": "array"
+        },
+        "title": {
+          "maxLength": 160,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/$defs/EventType"
+        },
+        "url": {
+          "description": "Page of the event: the official one when the source gives it",
+          "format": "uri",
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        },
+        "verified": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Verification"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "url",
+        "sources",
+        "type",
+        "first_seen",
+        "last_seen",
+        "content_hash"
+      ],
+      "title": "Event",
+      "type": "object"
+    },
+    "EventDates": {
+      "additionalProperties": false,
+      "description": "All instants are stored in UTC; ``timezone`` keeps the organizer's zone.",
+      "properties": {
+        "ends_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ends At"
+        },
+        "registration_deadline": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Registration Deadline"
+        },
+        "registration_opens": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Registration Opens"
+        },
+        "starts_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Starts At"
+        },
+        "submission_deadline": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Submission Deadline"
+        },
+        "timezone": {
+          "anyOf": [
+            {
+              "description": "IANA zone name",
+              "maxLength": 64,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Timezone"
+        }
+      },
+      "title": "EventDates",
+      "type": "object"
+    },
+    "EventFormat": {
+      "enum": [
+        "online",
+        "in_person",
+        "hybrid",
+        "unknown"
+      ],
+      "title": "EventFormat",
+      "type": "string"
+    },
+    "EventType": {
+      "enum": [
+        "hackathon",
+        "data_competition",
+        "science_challenge",
+        "bounty",
+        "ideathon"
+      ],
+      "title": "EventType",
+      "type": "string"
+    },
+    "FeeStatus": {
+      "enum": [
+        "free",
+        "paid",
+        "unknown"
+      ],
+      "title": "FeeStatus",
+      "type": "string"
+    },
+    "Location": {
+      "additionalProperties": false,
+      "properties": {
+        "city": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "City"
+        },
+        "continent": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Continent"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "country": {
+          "anyOf": [
+            {
+              "description": "ISO 3166-1 alpha-2",
+              "pattern": "^[A-Z]{2}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Country"
+        },
+        "lat": {
+          "anyOf": [
+            {
+              "maximum": 90,
+              "minimum": -90,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lat"
+        },
+        "lon": {
+          "anyOf": [
+            {
+              "maximum": 180,
+              "minimum": -180,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lon"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Region"
+        }
+      },
+      "title": "Location",
+      "type": "object"
+    },
+    "PaidRequirement": {
+      "additionalProperties": false,
+      "description": "Something paid that taking part needs besides the entry fee.",
+      "properties": {
+        "kind": {
+          "$ref": "#/$defs/PaidRequirementKind"
+        },
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "required": [
+        "kind",
+        "name"
+      ],
+      "title": "PaidRequirement",
+      "type": "object"
+    },
+    "PaidRequirementKind": {
+      "enum": [
+        "tool",
+        "api",
+        "cloud",
+        "hardware",
+        "travel",
+        "other"
+      ],
+      "title": "PaidRequirementKind",
+      "type": "string"
+    },
+    "Prize": {
+      "additionalProperties": false,
+      "properties": {
+        "amount_original": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount Original"
+        },
+        "amount_usd": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount Usd"
+        },
+        "cash": {
+          "$ref": "#/$defs/TriState",
+          "default": "unknown"
+        },
+        "currency": {
+          "anyOf": [
+            {
+              "description": "ISO 4217",
+              "pattern": "^[A-Z]{3}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Currency"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Note"
+        }
+      },
+      "title": "Prize",
+      "type": "object"
+    },
+    "RegistrationStatus": {
+      "description": "Whether new entrants are still admitted, when someone has read it on the event's page.\n\nNo source publishes it, so it is set by hand and otherwise stays unknown. A deadline that\nhas passed is a different thing: the site works that out from the dates.",
+      "enum": [
+        "open",
+        "waitlist",
+        "closed",
+        "unknown"
+      ],
+      "title": "RegistrationStatus",
+      "type": "string"
+    },
+    "RequirementStatus": {
+      "description": "Whether taking part needs anything paid besides the entry fee.",
+      "enum": [
+        "none",
+        "some",
+        "unknown"
+      ],
+      "title": "RequirementStatus",
+      "type": "string"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "description": "One platform where the event is listed.",
+      "properties": {
+        "name": {
+          "maxLength": 60,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "title": "Name",
+          "type": "string"
+        },
+        "source_id": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Id"
+        },
+        "url": {
+          "format": "uri",
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "url"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    },
+    "Team": {
+      "additionalProperties": false,
+      "properties": {
+        "max_size": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Size"
+        },
+        "min_size": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Min Size"
+        },
+        "solo_allowed": {
+          "$ref": "#/$defs/TriState",
+          "default": "unknown"
+        }
+      },
+      "title": "Team",
+      "type": "object"
+    },
+    "TriState": {
+      "description": "A yes/no fact that sources frequently do not publish.",
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "title": "TriState",
+      "type": "string"
+    },
+    "Verification": {
+      "additionalProperties": false,
+      "description": "A maintainer read the event's own website and recorded what it states.\n\nPresent only on events listed in ``config/verified.yaml``.",
+      "properties": {
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        },
+        "url": {
+          "description": "Page of the event where the facts are stated",
+          "format": "uri",
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "checked",
+        "url"
+      ],
+      "title": "Verification",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "The file the website loads: ``data/hackathons.json``.",
+  "properties": {
+    "count": {
+      "minimum": 0,
+      "title": "Count",
+      "type": "integer"
+    },
+    "events": {
+      "items": {
+        "$ref": "#/$defs/Event"
+      },
+      "title": "Events",
+      "type": "array"
+    },
+    "generated_at": {
+      "format": "date-time",
+      "title": "Generated At",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "generated_at",
+    "count",
+    "events"
+  ],
+  "title": "Hackalendario catalog",
+  "type": "object"
+}

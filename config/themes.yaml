@@ -1,0 +1,76 @@
+# Temas de Hackalendario. Cada evento se etiqueta con slugs de esta lista.
+# Añadir o renombrar un tema es editar este fichero; no hace falta tocar código.
+# `synonyms` son las etiquetas con las que las fuentes nombran ese tema (sin distinguir mayúsculas).
+terms:
+  - slug: ai-ml
+    es: IA y aprendizaje automático
+    en: AI and machine learning
+    synonyms: [Machine Learning/AI, AI, Artificial Intelligence, Artificial Intelligence (AI), Machine Learning, LLM, Generative AI, AI Agents, inteligencia artificial]
+  - slug: data
+    es: Datos y analítica
+    en: Data and analytics
+    synonyms: [Data Science, Big Data, Databases, Open Data, Analytics, Data Visualization, datos abiertos, ciencia de datos]
+  - slug: science
+    es: Ciencia (química, física, biología)
+    en: Science (chemistry, physics, biology)
+    synonyms: [Science, Chemistry, Physics, Biology, Bioinformatics, Drug Discovery, Molecular Simulation, Quantum, Materials, química, física, biología]
+  - slug: health
+    es: Salud
+    en: Health
+    synonyms: [Health, Healthcare, MedTech, Digital Health, Biotech, salud]
+  - slug: climate
+    es: Clima y sostenibilidad
+    en: Climate and sustainability
+    synonyms: [Climate, Sustainability, Environment, Energy, CleanTech, sostenibilidad, medio ambiente]
+  - slug: fintech
+    es: Finanzas
+    en: Fintech
+    synonyms: [Fintech, Finance, Payments, Banking, InsurTech, finanzas]
+  - slug: web3
+    es: Web3 y blockchain
+    en: Web3 and blockchain
+    synonyms: [Blockchain, Web3, Crypto, DeFi, NFT, Ethereum, Solana, Smart Contracts]
+  - slug: cybersecurity
+    es: Ciberseguridad
+    en: Cybersecurity
+    synonyms: [Cybersecurity, Security, CTF, Privacy, InfoSec, ciberseguridad]
+  - slug: gaming
+    es: Videojuegos
+    en: Gaming
+    synonyms: [Gaming, Game Jam, Game Development, Games, videojuegos]
+  - slug: hardware-iot
+    es: Hardware e IoT
+    en: Hardware and IoT
+    synonyms: [IoT, Hardware, Robotics, Embedded, Drones, Robotic Process Automation, robótica]
+  - slug: space
+    es: Espacio
+    en: Space
+    synonyms: [Space, Aerospace, Satellite, Earth Observation, espacio]
+  - slug: social-impact
+    es: Impacto social
+    en: Social impact
+    synonyms: [Social Good, Social Impact, Civic Tech, Nonprofit, Accessibility, GovTech, impacto social]
+  - slug: education
+    es: Educación
+    en: Education
+    synonyms: [Education, EdTech, educación]
+  - slug: mobility-logistics
+    es: Movilidad y logística
+    en: Mobility and logistics
+    synonyms: [Mobility, Logistics, Transportation, Supply Chain, Smart Cities, movilidad, logística]
+  - slug: web-mobile
+    es: Web y móvil
+    en: Web and mobile
+    synonyms: [Web, Mobile, Frontend, Low/No Code, Design, UX]
+  - slug: devtools-cloud
+    es: Herramientas de desarrollo y cloud
+    en: Developer tools and cloud
+    synonyms: [DevOps, Cloud, Developer Tools, Open Source, APIs, código abierto]
+  - slug: ar-vr
+    es: Realidad aumentada y virtual
+    en: AR and VR
+    synonyms: [AR/VR, Augmented Reality, Virtual Reality, XR, Metaverse]
+  - slug: open-ended
+    es: Tema libre
+    en: Open-ended
+    synonyms: [Open Ended, Open Innovation, tema libre]

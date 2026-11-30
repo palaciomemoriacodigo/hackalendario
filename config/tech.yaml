@@ -1,0 +1,87 @@
+# Tecnologías de Hackalendario. Mismo formato que themes.yaml.
+# Los nombres propios no se traducen, así que `es` y `en` suelen coincidir.
+terms:
+  - slug: python
+    es: Python
+    en: Python
+    synonyms: [Python, Python3, pandas, NumPy, Jupyter]
+  - slug: sql
+    es: SQL
+    en: SQL
+    synonyms: [SQL, PostgreSQL, MySQL, SQLite, BigQuery]
+  - slug: javascript
+    es: JavaScript y TypeScript
+    en: JavaScript and TypeScript
+    synonyms: [JavaScript, TypeScript, Node.js, React, Next.js, Vue, Svelte]
+  - slug: rust
+    es: Rust
+    en: Rust
+    synonyms: [Rust]
+  - slug: go
+    es: Go
+    en: Go
+    synonyms: [Golang]
+  - slug: java-kotlin
+    es: Java y Kotlin
+    en: Java and Kotlin
+    synonyms: [Java, Kotlin, Android]
+  - slug: swift
+    es: Swift
+    en: Swift
+    synonyms: [Swift, iOS, SwiftUI]
+  - slug: c-cpp
+    es: C y C++
+    en: C and C++
+    synonyms: [C++, Arduino, Embedded C]
+  - slug: r
+    es: R
+    en: R
+    synonyms: [RStudio, tidyverse]
+  - slug: solidity
+    es: Solidity
+    en: Solidity
+    synonyms: [Solidity, EVM]
+  - slug: llm
+    es: Modelos de lenguaje (LLM)
+    en: Large language models (LLM)
+    synonyms: [LLMs, GPT, Claude, Gemini, RAG, LangChain, Hugging Face, Prompt Engineering]
+  - slug: deep-learning
+    es: Deep learning
+    en: Deep learning
+    synonyms: [PyTorch, TensorFlow, Keras, JAX, Computer Vision, NLP]
+  - slug: classic-ml
+    es: ML clásico
+    en: Classic ML
+    synonyms: [scikit-learn, XGBoost, LightGBM, Tabular, Time Series]
+  - slug: aws
+    es: AWS
+    en: AWS
+    synonyms: [AWS, Amazon Web Services, Lambda, Bedrock]
+  - slug: gcp
+    es: Google Cloud
+    en: Google Cloud
+    synonyms: [GCP, Google Cloud, Vertex AI, Firebase]
+  - slug: azure
+    es: Azure
+    en: Azure
+    synonyms: [Azure, Microsoft Azure]
+  - slug: data-engineering
+    es: Ingeniería de datos
+    en: Data engineering
+    synonyms: [Spark, PySpark, Databricks, Airflow, dbt, Snowflake, Kafka]
+  - slug: bi
+    es: Visualización y BI
+    en: Visualization and BI
+    synonyms: [Power BI, Tableau, Looker, D3.js, Dashboards]
+  - slug: docker-k8s
+    es: Docker y Kubernetes
+    en: Docker and Kubernetes
+    synonyms: [Docker, Kubernetes, Containers]
+  - slug: game-engines
+    es: Motores de juego
+    en: Game engines
+    synonyms: [Unity, Unreal Engine, Godot]
+  - slug: scientific-computing
+    es: Computación científica
+    en: Scientific computing
+    synonyms: [RDKit, GROMACS, OpenMM, Molecular Dynamics, Quantum Computing, Qiskit, HPC]

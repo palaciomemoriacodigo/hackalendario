@@ -1,0 +1,345 @@
+---
+import { type Locale, ui } from '../i18n/ui';
+import { buildGlobe, GLOBE_SIZE, GLOBE_VIEW } from '../lib/globe';
+
+interface Props {
+  locale: Locale;
+}
+
+const t = ui[Astro.props.locale].globe;
+
+// The still globe is computed at build time. The script below replaces it with a live one
+// that turns, and puts a beacon on every country that hosts events.
+const { sphere, graticule, land } = buildGlobe();
+const dataUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/globe.json`;
+---
+
+<div
+  class="globe"
+  data-globe
+  data-src={dataUrl}
+  data-longitude={GLOBE_VIEW.longitude}
+  data-latitude={GLOBE_VIEW.latitude}
+  data-tip-one={t.tipOne}
+  data-tip-many={t.tipMany}
+>
+  <svg class="globe-still" viewBox={`0 0 ${GLOBE_SIZE} ${GLOBE_SIZE}`} focusable="false" aria-hidden="true">
+    <path class="sphere" d={sphere}></path>
+    <path class="graticule" d={graticule}></path>
+    <path class="land" d={land}></path>
+  </svg>
+  {/* A visual shortcut to the country filter, which stays the accessible way to do the same. */}
+  <canvas aria-hidden="true"></canvas>
+  <p class="globe-tip" aria-hidden="true" hidden></p>
+  <p class="globe-hint" hidden>{t.hint}</p>
+</div>
+
+<script>
+  interface Beacon {
+    country: string;
+    events: number;
+    x: number;
+    y: number;
+    z: number;
+    sx: number;
+    sy: number;
+    depth: number;
+  }
+
+  const RADIANS = Math.PI / 180;
+  const TURN_PER_SECOND = 3.2 * RADIANS;
+
+  const root = document.querySelector<HTMLElement>('[data-globe]');
+  if (root) void start(root);
+
+  async function start(root: HTMLElement) {
+    const canvas = root.querySelector('canvas');
+    const tip = root.querySelector<HTMLElement>('.globe-tip');
+    const hint = root.querySelector<HTMLElement>('.globe-hint');
+    const context = canvas?.getContext('2d');
+    if (!canvas || !context || !root.dataset.src) return;
+
+    let data: { dots: number[]; beacons: { country: string; longitude: number; latitude: number; events: number }[] };
+    try {
+      const response = await fetch(root.dataset.src);
+      if (!response.ok) return;
+      data = await response.json();
+    } catch {
+      return; // The still globe stays.
+    }
+
+    const unit = (longitude: number, latitude: number) => {
+      const lambda = longitude * RADIANS;
+      const phi = latitude * RADIANS;
+      return [Math.cos(phi) * Math.sin(lambda), Math.sin(phi), Math.cos(phi) * Math.cos(lambda)] as const;
+    };
+
+    const dots = new Float32Array((data.dots.length / 2) * 3);
+    for (let index = 0; index < data.dots.length / 2; index += 1) {
+      const [x, y, z] = unit(data.dots[index * 2] / 10, data.dots[index * 2 + 1] / 10);
+      dots.set([x, y, z], index * 3);
+    }
+    const beacons: Beacon[] = data.beacons.map((beacon) => {
+      const [x, y, z] = unit(beacon.longitude, beacon.latitude);
+      return { country: beacon.country, events: beacon.events, x, y, z, sx: 0, sy: 0, depth: -1 };
+    });
+
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    const regionNames = new Intl.DisplayNames([document.documentElement.lang || 'es'], { type: 'region' });
+
+    let yaw = Number(root.dataset.longitude ?? 0) * RADIANS;
+    let pitch = Number(root.dataset.latitude ?? 0) * RADIANS * 0.62;
+    let spin = 0; // Extra turn left over from a drag, fading out.
+    let size = 0;
+    let ratio = 1;
+    let visible = true;
+    let dragging = false;
+    let moved = 0;
+    let lastX = 0;
+    let lastY = 0;
+    let lastDrag = 0;
+    let hovered: Beacon | null = null;
+    let previous = performance.now();
+    let frame = 0;
+
+    const resize = () => {
+      size = root.clientWidth;
+      ratio = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(size * ratio);
+      canvas.height = Math.round(size * ratio);
+      draw(performance.now());
+    };
+
+    const draw = (now: number) => {
+      if (size === 0) return;
+      const centre = size / 2;
+      const radius = size * 0.43;
+      const sinYaw = Math.sin(yaw);
+      const cosYaw = Math.cos(yaw);
+      const sinPitch = Math.sin(pitch);
+      const cosPitch = Math.cos(pitch);
+
+      context.setTransform(ratio, 0, 0, ratio, 0, 0);
+      context.clearRect(0, 0, size, size);
+
+      // Glow around the sphere, then the sphere itself, lit from the upper left.
+      const glow = context.createRadialGradient(centre, centre, radius * 0.9, centre, centre, radius * 1.16);
+      glow.addColorStop(0, 'rgba(96, 150, 255, 0.34)');
+      glow.addColorStop(0.35, 'rgba(96, 150, 255, 0.12)');
+      glow.addColorStop(1, 'rgba(96, 150, 255, 0)');
+      context.fillStyle = glow;
+      context.fillRect(0, 0, size, size);
+
+      const sea = context.createRadialGradient(
+        centre - radius * 0.35,
+        centre - radius * 0.45,
+        radius * 0.1,
+        centre,
+        centre,
+        radius,
+      );
+      sea.addColorStop(0, '#1d3157');
+      sea.addColorStop(0.6, '#111c33');
+      sea.addColorStop(1, '#080f1d');
+      context.fillStyle = sea;
+      context.beginPath();
+      context.arc(centre, centre, radius, 0, Math.PI * 2);
+      context.fill();
+
+      // Land, as dots that fade towards the edge.
+      context.fillStyle = '#b9cdf2';
+      for (let index = 0; index < dots.length; index += 3) {
+        const x = dots[index] * cosYaw - dots[index + 2] * sinYaw;
+        const z1 = dots[index] * sinYaw + dots[index + 2] * cosYaw;
+        const y = dots[index + 1] * cosPitch - z1 * sinPitch;
+        const z = dots[index + 1] * sinPitch + z1 * cosPitch;
+        if (z <= 0.02) continue;
+        const dot = (0.9 + z * 1.1) * (size / 620);
+        context.globalAlpha = 0.16 + z * 0.74;
+        context.fillRect(centre + x * radius - dot / 2, centre - y * radius - dot / 2, dot, dot);
+      }
+      context.globalAlpha = 1;
+
+      const rim = context.createRadialGradient(centre, centre, radius * 0.72, centre, centre, radius);
+      rim.addColorStop(0, 'rgba(7, 13, 24, 0)');
+      rim.addColorStop(1, 'rgba(7, 13, 24, 0.5)');
+      context.fillStyle = rim;
+      context.beginPath();
+      context.arc(centre, centre, radius, 0, Math.PI * 2);
+      context.fill();
+      context.strokeStyle = 'rgba(143, 177, 240, 0.38)';
+      context.lineWidth = 1;
+      context.stroke();
+
+      // Beacons: one per country with events, larger where there are more.
+      const beat = still.matches ? 0.35 : (now / 2400) % 1;
+      for (const [index, beacon] of beacons.entries()) {
+        const x = beacon.x * cosYaw - beacon.z * sinYaw;
+        const z1 = beacon.x * sinYaw + beacon.z * cosYaw;
+        const y = beacon.y * cosPitch - z1 * sinPitch;
+        beacon.depth = beacon.y * sinPitch + z1 * cosPitch;
+        beacon.sx = centre + x * radius;
+        beacon.sy = centre - y * radius;
+        if (beacon.depth <= 0.06) continue;
+
+        const strength = Math.min(1, beacon.depth * 2.2);
+        const core = (2.6 + Math.min(4.2, Math.sqrt(beacon.events) * 0.9)) * (size / 620);
+        const active = beacon === hovered;
+
+        const halo = context.createRadialGradient(beacon.sx, beacon.sy, 0, beacon.sx, beacon.sy, core * 5.5);
+        halo.addColorStop(0, `rgba(244, 183, 64, ${0.55 * strength})`);
+        halo.addColorStop(1, 'rgba(244, 183, 64, 0)');
+        context.fillStyle = halo;
+        context.beginPath();
+        context.arc(beacon.sx, beacon.sy, core * 5.5, 0, Math.PI * 2);
+        context.fill();
+
+        const phase = (beat + index * 0.17) % 1;
+        context.strokeStyle = `rgba(244, 183, 64, ${(1 - phase) * 0.75 * strength})`;
+        context.lineWidth = 1.2;
+        context.beginPath();
+        context.arc(beacon.sx, beacon.sy, core * (1.4 + phase * 4.2), 0, Math.PI * 2);
+        context.stroke();
+
+        context.fillStyle = active ? '#fff3d6' : `rgba(255, 214, 128, ${0.5 + 0.5 * strength})`;
+        context.beginPath();
+        context.arc(beacon.sx, beacon.sy, active ? core * 1.35 : core, 0, Math.PI * 2);
+        context.fill();
+      }
+    };
+
+    const tick = (now: number) => {
+      const elapsed = Math.min(64, now - previous) / 1000;
+      previous = now;
+      if (!dragging) {
+        const resting = now - lastDrag > 2600 && !hovered && !still.matches;
+        yaw += (resting ? -TURN_PER_SECOND : 0) * elapsed + spin * elapsed;
+        spin *= 0.94;
+      }
+      draw(now);
+      frame = visible && (!still.matches || Math.abs(spin) > 0.002 || dragging) ? requestAnimationFrame(tick) : 0;
+    };
+
+    const wake = () => {
+      if (frame === 0 && visible) {
+        previous = performance.now();
+        frame = requestAnimationFrame(tick);
+      }
+    };
+
+    const beaconAt = (event: PointerEvent) => {
+      const box = canvas.getBoundingClientRect();
+      const x = event.clientX - box.left;
+      const y = event.clientY - box.top;
+      let best: Beacon | null = null;
+      let bestDistance = 20;
+      for (const beacon of beacons) {
+        if (beacon.depth <= 0.06) continue;
+        const distance = Math.hypot(beacon.sx - x, beacon.sy - y);
+        if (distance < bestDistance) {
+          best = beacon;
+          bestDistance = distance;
+        }
+      }
+      return best;
+    };
+
+    const showTip = (beacon: Beacon | null) => {
+      hovered = beacon;
+      canvas.classList.toggle('is-pointing', Boolean(beacon));
+      if (!tip) return;
+      tip.hidden = !beacon;
+      if (!beacon) return;
+      const template = (beacon.events === 1 ? root.dataset.tipOne : root.dataset.tipMany) ?? '';
+      tip.textContent = template
+        .replace('{c}', regionNames.of(beacon.country) ?? beacon.country)
+        .replace('{n}', String(beacon.events));
+      tip.style.setProperty('--x', `${beacon.sx}px`);
+      tip.style.setProperty('--y', `${beacon.sy}px`);
+    };
+
+    /** A beacon is a shortcut to the country filter of the catalog. */
+    const choose = (beacon: Beacon) => {
+      const select = document.querySelector<HTMLSelectElement>('#f-country');
+      if (select && [...select.options].some((option) => option.value === beacon.country)) {
+        select.value = beacon.country;
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      }
+      document
+        .querySelector('#catalogo')
+        ?.scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'start' });
+    };
+
+    canvas.addEventListener('pointerdown', (event) => {
+      dragging = true;
+      moved = 0;
+      lastX = event.clientX;
+      lastY = event.clientY;
+      spin = 0;
+      canvas.setPointerCapture(event.pointerId);
+      canvas.classList.add('is-dragging');
+      wake();
+    });
+
+    canvas.addEventListener('pointermove', (event) => {
+      if (!dragging) {
+        const beacon = beaconAt(event);
+        if (beacon !== hovered) {
+          showTip(beacon);
+          if (still.matches) draw(performance.now());
+        }
+        return;
+      }
+      const dx = event.clientX - lastX;
+      const dy = event.clientY - lastY;
+      lastX = event.clientX;
+      lastY = event.clientY;
+      moved += Math.abs(dx) + Math.abs(dy);
+      const perPixel = 0.9 / Math.max(size, 1);
+      yaw -= dx * perPixel * Math.PI;
+      pitch = Math.max(-1.1, Math.min(1.1, pitch + dy * perPixel * Math.PI));
+      spin = -dx * perPixel * Math.PI * 30;
+      if (moved > 6) showTip(null);
+      wake();
+    });
+
+    const release = (event: PointerEvent) => {
+      if (!dragging) return;
+      dragging = false;
+      lastDrag = performance.now();
+      canvas.classList.remove('is-dragging');
+      if (moved <= 6) {
+        spin = 0;
+        const beacon = beaconAt(event);
+        if (beacon) choose(beacon);
+      }
+      wake();
+    };
+    canvas.addEventListener('pointerup', release);
+    canvas.addEventListener('pointercancel', () => {
+      dragging = false;
+      canvas.classList.remove('is-dragging');
+    });
+    canvas.addEventListener('pointerleave', () => {
+      if (!dragging) showTip(null);
+    });
+
+    new ResizeObserver(resize).observe(root);
+    let onScreen = true;
+    new IntersectionObserver(([entry]) => {
+      onScreen = entry.isIntersecting;
+      visible = onScreen && !document.hidden;
+      wake();
+    }).observe(root);
+    document.addEventListener('visibilitychange', () => {
+      visible = onScreen && !document.hidden;
+      wake();
+    });
+    still.addEventListener('change', wake);
+
+    resize();
+    root.classList.add('is-live');
+    if (hint && beacons.length > 0) hint.hidden = false;
+    wake();
+  }
+</script>

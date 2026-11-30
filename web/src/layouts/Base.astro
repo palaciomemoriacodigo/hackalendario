@@ -1,0 +1,105 @@
+---
+import '../styles/global.css';
+import { LOCALES, type Locale, localePath, NOTICE_PATH, ui } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  updated: string | null;
+  sources?: { label: string; url: string }[];
+  /** For a page other than the home page: its address in each language and its own title. */
+  paths?: Record<Locale, string>;
+  title?: string;
+  description?: string;
+}
+
+const { locale, updated, sources = [], paths, title, description } = Astro.props;
+const t = ui[locale];
+const other: Locale = locale === 'es' ? 'en' : 'es';
+const REPO = 'https://github.com/palaciomemoriacodigo/hackalendario';
+const pageAt = (code: Locale) => localePath(code, paths?.[code] ?? '');
+const canonical = new URL(pageAt(locale), Astro.site);
+const pageTitle = title ? `${title} | Hackalendario` : t.meta.title;
+const pageDescription = description ?? t.meta.description;
+// On the home page the sections are on the page itself; elsewhere the links lead back to it.
+const section = (id: string) => (paths ? `${localePath(locale)}#${id}` : `#${id}`);
+const favicon = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#0c1524" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="canonical" href={canonical} />
+    {
+      LOCALES.map((code) => (
+        <link rel="alternate" hreflang={code} href={new URL(pageAt(code), Astro.site)} />
+      ))
+    }
+    <link rel="icon" type="image/svg+xml" href={favicon} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={locale === 'es' ? 'es_ES' : 'en_US'} />
+  </head>
+  <body>
+    <a class="skip" href="#contenido">{t.nav.skip}</a>
+    <header class="masthead">
+      <div class="wrap">
+        <a class="wordmark" href={localePath(locale)}>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="9.25"></circle>
+            <path d="M2.75 12h18.5M12 2.75c3.2 3 3.2 15.5 0 18.5M12 2.75c-3.2 3-3.2 15.5 0 18.5"></path>
+            <circle class="beacon" cx="16.2" cy="8.4" r="2.1"></circle>
+          </svg>
+          Hackalendario
+        </a>
+        <nav aria-label={locale === 'es' ? 'Principal' : 'Main'}>
+          <ul>
+            <li><a href={section('catalogo')}>{t.nav.catalog}</a></li>
+            <li class="wide"><a href={section('filtros')}>{t.nav.filters}</a></li>
+            <li class="wide"><a href={REPO} rel="noopener noreferrer">{t.nav.code}</a></li>
+            <li><a class="lang" href={pageAt(other)} lang={other} hreflang={other}>{t.nav.otherLanguage}</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido">
+      <slot />
+    </main>
+    <footer class="colophon">
+      <div class="wrap">
+        <p>
+          {t.footer.by}{' '}<a href={REPO} rel="noopener noreferrer">{t.footer.repo}</a>.{' '}<a href={localePath(locale, NOTICE_PATH[locale])}>{t.footer.notice}</a>.
+        </p>
+        {
+          sources.length > 0 && (
+            <p>
+              {t.footer.sources}{' '}
+              {sources.map((source, index) => (
+                <>
+                  {index > 0 && ', '}
+                  <a href={source.url} rel="noopener noreferrer">{source.label}</a>
+                </>
+              ))}
+              .
+            </p>
+          )
+        }
+        <p>{t.footer.licences}</p>
+        {
+          updated && (
+            <p>
+              {t.status.updated} <time datetime={updated}>{new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(updated))}</time>.
+            </p>
+          )
+        }
+      </div>
+    </footer>
+  </body>
+</html>

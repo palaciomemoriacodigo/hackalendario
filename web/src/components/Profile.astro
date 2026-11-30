@@ -1,0 +1,448 @@
+---
+import { type Locale, ui } from '../i18n/ui';
+import { countryLabel, themeLabel } from '../lib/facets';
+import type { CatalogEvent } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  events: CatalogEvent[];
+}
+
+const { locale, events } = Astro.props;
+const all = ui[locale];
+const t = all.profile;
+
+// Only what the catalog can tell apart is offered: a choice no event could answer is noise.
+const unique = <T,>(values: T[]) => [...new Set(values)];
+const byLabel = (a: { label: string }, b: { label: string }) => a.label.localeCompare(b.label, locale);
+
+const themes = unique(events.flatMap((event) => event.themes))
+  .map((slug) => ({ value: slug, label: themeLabel(slug, locale) }))
+  .sort(byLabel);
+const types = unique(events.map((event) => event.type))
+  .map((type) => ({ value: type, label: all.type[type] }))
+  .sort(byLabel);
+const countryCodes = unique([
+  'ES',
+  ...events.flatMap((event) => [event.location.country, ...event.eligibility.countries_allowed]),
+]).filter((code): code is string => Boolean(code));
+const countries = countryCodes
+  .map((code) => ({ value: code, label: countryLabel(code, locale) }))
+  .sort(byLabel);
+
+// Words the script needs to explain a match, in the language of the page.
+const labels = {
+  themes: Object.fromEntries(themes.map((theme) => [theme.value, theme.label])),
+  types: Object.fromEntries(types.map((type) => [type.value, type.label])),
+  audiences: all.audience,
+  countries: Object.fromEntries(countries.map((country) => [country.value, country.label])),
+  text: t.result,
+};
+---
+
+{/* Hidden until the script is running: the recommendation is worked out in the browser. */}
+<details class="profile" id="perfil" data-profile-panel hidden>
+  <summary>
+    <span class="profile-title">{t.title}</span>
+    <span class="profile-lead">{t.lead}</span>
+    <span class="profile-on" data-profile-on hidden>{t.active}</span>
+  </summary>
+  <form data-profile data-labels={JSON.stringify(labels)}>
+    <div class="profile-grid">
+      <fieldset>
+        <legend>{t.role.legend}</legend>
+        <div class="picks">
+          <label class="pick">
+            <input type="radio" name="role" value="" checked />
+            <span>{t.role.any}</span>
+          </label>
+          {
+            (['university', 'high_school', 'professional', 'researcher'] as const).map((role) => (
+              <label class="pick">
+                <input type="radio" name="role" value={role} />
+                <span>{t.role[role]}</span>
+              </label>
+            ))
+          }
+        </div>
+      </fieldset>
+
+      {
+        themes.length > 0 && (
+          <fieldset>
+            <legend>{t.themes}</legend>
+            <div class="picks">
+              {themes.map((theme) => (
+                <label class="pick">
+                  <input type="checkbox" name="themes" value={theme.value} />
+                  <span>{theme.label}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        )
+      }
+
+      <div class="profile-stack">
+        {
+          types.length > 1 && (
+            <fieldset>
+              <legend>{t.types}</legend>
+              <div class="picks">
+                {types.map((type) => (
+                  <label class="pick">
+                    <input type="checkbox" name="types" value={type.value} />
+                    <span>{type.label}</span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          )
+        }
+        <fieldset>
+          <legend>{t.more.legend}</legend>
+          <div class="picks">
+            <label class="pick">
+              <input type="checkbox" name="free" />
+              <span>{t.more.free}</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="solo" />
+              <span>{t.more.solo}</span>
+            </label>
+            <label class="pick">
+              <input type="checkbox" name="beginner" />
+              <span>{t.more.beginner}</span>
+            </label>
+          </div>
+        </fieldset>
+      </div>
+
+      <fieldset>
+        <legend>{t.format.legend}</legend>
+        <div class="picks">
+          <label class="pick">
+            <input type="radio" name="format" value="" checked />
+            <span>{t.format.any}</span>
+          </label>
+          <label class="pick">
+            <input type="radio" name="format" value="online" />
+            <span>{t.format.online}</span>
+          </label>
+          <label class="pick">
+            <input type="radio" name="format" value="near" />
+            <span>{t.format.near}</span>
+          </label>
+        </div>
+        <label class="profile-country" for="p-country">{t.country}</label>
+        <select id="p-country" name="country">
+          <option value="">{t.countryAny}</option>
+          {countries.map((country) => <option value={country.value}>{country.label}</option>)}
+          <option value="other">{t.countryOther}</option>
+        </select>
+      </fieldset>
+    </div>
+
+    <div class="profile-foot">
+      <p class="profile-result" data-profile-result aria-live="polite">{t.result.empty}</p>
+      <button type="button" class="link" data-profile-toggle hidden></button>
+      <label class="profile-remember">
+        <input type="checkbox" name="remember" />
+        <span>{t.remember}</span>
+      </label>
+      <button type="reset">{t.clear}</button>
+    </div>
+    <p class="profile-note">{t.note}</p>
+  </form>
+</details>
+
+<script>
+  interface Profile {
+    role: string;
+    themes: string[];
+    types: string[];
+    format: string;
+    country: string;
+    free: boolean;
+    solo: boolean;
+    beginner: boolean;
+  }
+
+  interface Verdict {
+    score: number | null;
+    yes: string[];
+    unknown: string[];
+    no: string[];
+  }
+
+  const STORE = 'hackalendario.profile';
+  /** How much each wish weighs when the event is known to meet it. */
+  const WEIGHT = { themes: 40, types: 15, role: 15, format: 15, free: 10, solo: 10, beginner: 10 };
+  /** Audiences an event may name that admit each kind of visitor. */
+  const ADMITS: Record<string, string[]> = {
+    university: ['anyone', 'students', 'university_students'],
+    high_school: ['anyone', 'students', 'high_school_students'],
+    professional: ['anyone', 'professionals', 'startups'],
+    researcher: ['anyone', 'researchers', 'professionals'],
+  };
+
+  const panel = document.querySelector<HTMLDetailsElement>('[data-profile-panel]');
+  const form = document.querySelector<HTMLFormElement>('[data-profile]');
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-event]')];
+
+  if (panel && form && rows.length > 0) {
+    const labels = JSON.parse(form.dataset.labels ?? '{}') as {
+      themes: Record<string, string>;
+      types: Record<string, string>;
+      audiences: Record<string, string>;
+      countries: Record<string, string>;
+      text: Record<string, string>;
+    };
+    const text = labels.text;
+    const result = form.querySelector<HTMLElement>('[data-profile-result]');
+    const badge = panel.querySelector<HTMLElement>('[data-profile-on]');
+    const toggle = form.querySelector<HTMLButtonElement>('[data-profile-toggle]');
+    const root = document.documentElement;
+    let showAll = false;
+
+    const read = (): Profile => {
+      const data = new FormData(form);
+      return {
+        role: String(data.get('role') ?? ''),
+        themes: data.getAll('themes').map(String),
+        types: data.getAll('types').map(String),
+        format: String(data.get('format') ?? ''),
+        country: String(data.get('country') ?? ''),
+        free: data.has('free'),
+        solo: data.has('solo'),
+        beginner: data.has('beginner'),
+      };
+    };
+
+    const write = (profile: Partial<Profile>) => {
+      for (const field of form.elements) {
+        if (field instanceof HTMLSelectElement && field.name === 'country') {
+          const wanted = profile.country ?? '';
+          field.value = [...field.options].some((option) => option.value === wanted) ? wanted : '';
+        } else if (field instanceof HTMLInputElement && field.name !== 'remember') {
+          const value = profile[field.name as keyof Profile];
+          field.checked = Array.isArray(value)
+            ? value.includes(field.value)
+            : typeof value === 'boolean'
+              ? value
+              : (value ?? '') === field.value;
+        }
+      }
+    };
+
+    const isActive = (profile: Profile) =>
+      Boolean(profile.role || profile.format || profile.country) ||
+      profile.themes.length + profile.types.length > 0 ||
+      profile.free ||
+      profile.solo ||
+      profile.beginner;
+
+    /** Compares one event with the profile, using only what the event states. */
+    const judge = (row: HTMLElement, profile: Profile): Verdict => {
+      const data = row.dataset;
+      const verdict: Verdict = { score: null, yes: [], unknown: [], no: [] };
+      const list = (value: string | undefined) => (value ?? '').split(' ').filter(Boolean);
+      let points = 0;
+      let possible = 0;
+
+      const audiences = list(data.who).filter((audience) => audience !== 'unknown');
+      if (profile.role) {
+        possible += WEIGHT.role;
+        if (audiences.length === 0) verdict.unknown.push(text.unknownAudience);
+        else if (audiences.some((audience) => ADMITS[profile.role]?.includes(audience))) {
+          points += WEIGHT.role;
+          verdict.yes.push(text.yesAudience);
+        } else {
+          const names = audiences.map((audience) => labels.audiences[audience] ?? audience);
+          verdict.no.push(text.noAudience.replace('{x}', names.join(', ').toLowerCase()));
+        }
+      }
+
+      const allowed = list(data.allowed);
+      if (profile.country && allowed.length > 0 && !allowed.includes(profile.country)) {
+        const names = allowed.map((code) => labels.countries[code] ?? code);
+        verdict.no.push(text.noCountry.replace('{x}', names.join(', ')));
+      }
+
+      if (profile.themes.length > 0) {
+        possible += WEIGHT.themes;
+        const shared = list(data.theme).filter((theme) => profile.themes.includes(theme));
+        if (shared.length > 0) {
+          points += WEIGHT.themes;
+          verdict.yes.push(...shared.map((theme) => labels.themes[theme] ?? theme));
+        } else if (list(data.theme).length === 0) verdict.unknown.push(text.unknownTheme);
+      }
+
+      if (profile.types.length > 0) {
+        possible += WEIGHT.types;
+        if (profile.types.includes(data.type ?? '')) {
+          points += WEIGHT.types;
+          verdict.yes.push(labels.types[data.type ?? ''] ?? '');
+        }
+      }
+
+      if (profile.format) {
+        possible += WEIGHT.format;
+        const remote = data.format === 'online' || data.format === 'hybrid';
+        if (remote) {
+          points += WEIGHT.format;
+          verdict.yes.push(text.yesOnline);
+        } else if (data.format !== 'in_person') verdict.unknown.push(text.unknownFormat);
+        else if (profile.format === 'online') verdict.no.push(text.noInPerson);
+        else if (!profile.country) verdict.unknown.push(text.unknownNear);
+        else if (!data.country) verdict.unknown.push(text.unknownPlace);
+        else if (data.country === profile.country) {
+          points += WEIGHT.format;
+          verdict.yes.push(text.yesNear);
+        } else verdict.no.push(text.noAbroad);
+      }
+
+      if (profile.free) {
+        possible += WEIGHT.free;
+        if (data.fee === 'free') {
+          points += WEIGHT.free;
+          verdict.yes.push(text.yesFree);
+        } else if (data.fee === 'paid') verdict.no.push(text.noPaid);
+        else verdict.unknown.push(text.unknownFee);
+      }
+
+      if (profile.solo) {
+        possible += WEIGHT.solo;
+        if (data.solo === 'yes') {
+          points += WEIGHT.solo;
+          verdict.yes.push(text.yesSolo);
+        } else if (data.solo === 'no') verdict.no.push(text.noTeam);
+        else verdict.unknown.push(text.unknownSolo);
+      }
+
+      if (profile.beginner) {
+        possible += WEIGHT.beginner;
+        if (data.beginner === 'yes') {
+          points += WEIGHT.beginner;
+          verdict.yes.push(text.yesBeginner);
+        } else if (data.beginner !== 'no') verdict.unknown.push(text.unknownBeginner);
+      }
+
+      if (data.registration === 'closed') verdict.no.push(text.noClosed);
+      if (possible > 0) verdict.score = Math.round((points / possible) * 100);
+      return verdict;
+    };
+
+    const line = (className: string, lead: string, items: string[]) => {
+      const element = document.createElement('span');
+      element.className = className;
+      element.textContent = `${lead} ${items.filter(Boolean).join(', ')}`;
+      return element;
+    };
+
+    const show = (row: HTMLElement, verdict: Verdict | null) => {
+      const slot = row.querySelector<HTMLElement>('[data-match]');
+      if (!slot) return;
+      slot.replaceChildren();
+      slot.hidden = verdict === null;
+      row.dataset.score = '';
+      row.dataset.excluded = '';
+      if (!verdict) return;
+
+      if (verdict.no.length > 0) {
+        row.dataset.excluded = '1';
+        slot.append(line('match-no', text.no, verdict.no));
+        return;
+      }
+      if (verdict.score !== null) {
+        row.dataset.score = String(verdict.score);
+        const meter = document.createElement('span');
+        meter.className = 'match-meter';
+        meter.style.setProperty('--score', `${verdict.score}%`);
+        meter.textContent = text.score.replace('{n}', String(verdict.score));
+        slot.append(meter);
+      }
+      if (verdict.yes.length > 0) slot.append(line('match-yes', text.yes, verdict.yes));
+      if (verdict.unknown.length > 0) slot.append(line('match-unknown', text.unknown, verdict.unknown));
+    };
+
+    // The profile stays in this tab, so it survives a reload or a change of language, and is
+    // kept after the tab closes only when the visitor asks for it. It is never sent anywhere.
+    const save = (profile: Profile, active: boolean) => {
+      const remember = form.elements.namedItem('remember');
+      const keep = remember instanceof HTMLInputElement && remember.checked;
+      try {
+        if (active) sessionStorage.setItem(STORE, JSON.stringify(profile));
+        else sessionStorage.removeItem(STORE);
+        if (active && keep) localStorage.setItem(STORE, JSON.stringify(profile));
+        else localStorage.removeItem(STORE);
+      } catch {
+        // Storage can be unavailable (private windows, strict settings): the profile still works.
+      }
+    };
+
+    const update = () => {
+      const profile = read();
+      const active = isActive(profile);
+      let fits = 0;
+      let excluded = 0;
+      for (const row of rows) {
+        const verdict = active ? judge(row, profile) : null;
+        show(row, verdict);
+        if (verdict && verdict.no.length > 0) excluded += 1;
+        else if (verdict) fits += 1;
+      }
+
+      if (result) {
+        result.textContent = !active
+          ? text.empty
+          : (fits === 1 ? text.fitsOne : text.fits).replace('{n}', String(fits));
+      }
+      if (badge) badge.hidden = !active;
+      if (toggle) {
+        toggle.hidden = !active || excluded === 0;
+        toggle.textContent = (showAll ? text.hideRest : text.showRest).replace('{n}', String(excluded));
+      }
+
+      // The catalog script reads these to hide what does not fit and to order by match.
+      root.dataset.profile = active ? 'on' : '';
+      root.dataset.profileScored = active && rows.some((row) => row.dataset.score) ? 'on' : '';
+      root.dataset.profileAll = showAll ? 'on' : '';
+      save(profile, active);
+      document.dispatchEvent(new CustomEvent('hackalendario:profile'));
+    };
+
+    form.addEventListener('change', update);
+    form.addEventListener('reset', () => {
+      showAll = false;
+      setTimeout(update);
+    });
+    toggle?.addEventListener('click', () => {
+      showAll = !showAll;
+      update();
+    });
+
+    // "Recommend me events" links open the panel and bring it into view.
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-open-profile]')) {
+      link.hidden = false;
+      link.addEventListener('click', () => {
+        panel.open = true;
+      });
+    }
+
+    try {
+      const kept = localStorage.getItem(STORE);
+      const saved = sessionStorage.getItem(STORE) ?? kept;
+      if (saved) {
+        write(JSON.parse(saved) as Partial<Profile>);
+        const remember = form.elements.namedItem('remember');
+        if (remember instanceof HTMLInputElement) remember.checked = kept !== null;
+      }
+    } catch {
+      // Nothing saved, or storage unavailable.
+    }
+
+    panel.hidden = false;
+    update();
+  }
+</script>

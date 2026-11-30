@@ -1,0 +1,194 @@
+# Facts checked by hand on each event's own website.
+#
+# No source publishes what most events cost or who may enter them, so a maintainer opens the
+# event's page and writes down what it states. Rules:
+#
+#   - Only what the page states for this edition. If it does not say, leave the field out:
+#     it stays "unconfirmed". Never guess from the kind of event or from past editions.
+#   - `url` is the page where the facts are written, and `checked` the day it was read.
+#   - Facts only, in our own words. Do not copy text from the page.
+#   - Quote "yes" and "no": YAML would otherwise read them as true and false.
+#   - Entries of events that are over can be deleted; the daily run lists them.
+#
+# Fields (all optional, at least one): cost, eligibility, team, beginner_friendly.
+# See docs/DATA.md for their values.
+
+events:
+  - id: hackhq:8dd82be1-13a4-4651-b89d-36ba8ae35d5f
+    title: DeltaHacks 13
+    checked: 2026-11-29
+    url: https://www.deltahacks.com/
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [university_students, high_school_students]
+      min_age: 13
+    team:
+      solo_allowed: "yes"
+      max_size: 4
+    beginner_friendly: "yes"
+
+  - id: hackhq:9cce61d7-2a8c-4731-bdcc-f5668c547084
+    title: BoilerMake XIV
+    checked: 2026-11-29
+    url: https://boilermake.org/
+    eligibility:
+      audiences: [university_students]
+      min_age: 18
+      note: Undergraduates of any school or major
+    beginner_friendly: "yes"
+
+  - id: hackhq:00892477-a0ca-418b-acd8-af3bf285d35a
+    title: HoyaHacks 2027
+    checked: 2026-11-29
+    url: https://hoyahacks.georgetown.domains/
+    eligibility:
+      audiences: [university_students, high_school_students]
+      note: Separate registration for college and for high school participants
+
+  - id: hackhq:b681dde7-9955-4488-b965-a87d05774284
+    title: Hack_NCState 2027
+    checked: 2026-11-29
+    url: https://hackncstate.org/
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [university_students]
+      note: Undergraduate or graduate students of any college or university
+    team:
+      min_size: 2
+      max_size: 4
+    beginner_friendly: "yes"
+
+  - id: hackhq:8925b6ed-6e1b-4a4b-8997-42c025bf5078
+    title: InnovateHer
+    checked: 2026-11-29
+    url: https://innovateherhacks.org/
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [university_students]
+      note: Enrolled college students, or graduates of the last 12 months
+    beginner_friendly: "yes"
+
+  - id: hackhq:ef2df261-e297-44e7-b360-2d450ad1b4fe
+    title: TreeHacks 2027
+    checked: 2026-11-29
+    url: https://treehacks.com/
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [university_students]
+      note: Undergraduate or graduate students from any country; admission by application
+    beginner_friendly: "yes"
+
+  - id: hackhq:ad99dac2-d5a9-4d54-96e5-7dcdc414751f
+    title: DiamondHacks 2027
+    checked: 2026-11-29
+    url: https://diamondhacks.acmucsd.com/
+    eligibility:
+      audiences: [university_students]
+      note: Undergraduates of any college or university
+    beginner_friendly: "yes"
+
+  - id: hackhq:d8eada21-a462-4b59-8fbf-6391e778cb42
+    title: PennApps XXVII
+    checked: 2026-11-29
+    url: https://pennapps.com/
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [university_students, high_school_students]
+      note: High school, undergraduate or graduate students of any major
+    team:
+      solo_allowed: "yes"
+      max_size: 4
+    beginner_friendly: "yes"
+
+  - id: hackhq:f24a6927-f19d-462f-b78f-add1f892010f
+    title: LA Hacks
+    checked: 2026-11-29
+    url: https://lahacks.com/
+    cost:
+      entry_fee: { status: free }
+    beginner_friendly: "yes"
+
+  - id: dev-events:commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft
+    title: Commit Athens 2
+    checked: 2026-11-29
+    url: https://commitathens.com/hackathon-athens
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [students]
+      note: For students in Athens; under 18 should ask the organisers first
+    team:
+      solo_allowed: "yes"
+      max_size: 5
+    beginner_friendly: "yes"
+
+  - id: dev-events:q2-data-ride-2027-fslcvit8
+    title: Q2 DataRide 2027
+    checked: 2026-11-29
+    url: https://mannheim.adfc.de/artikel/hackathon-2027
+    cost:
+      entry_fee: { status: free }
+    beginner_friendly: "yes"
+
+  - id: dev-events:grain-zap-global-innovation-challenge-2026-4xlavo1f
+    title: GrainZap Global Innovation Challenge 2026
+    checked: 2026-11-29
+    url: https://innovation.grainzap.com/
+    cost:
+      entry_fee: { status: paid, amount: 399, currency: INR, note: Per participant }
+    eligibility:
+      audiences: [students, professionals]
+      countries_allowed: [IN]
+      note: Students and working professionals in India
+    team:
+      solo_allowed: "yes"
+      max_size: 4
+
+  - id: dev-events:apex-online-hackathon-2026-durj-yzz
+    title: APEX Online Hackathon 2026
+    checked: 2026-11-29
+    url: https://harvestapexarena.com/online?lang=en
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [anyone]
+      note: Junior track for teams under 18 and open track for adults; the page is in Thai
+    team:
+      solo_allowed: "yes"
+      max_size: 3
+    beginner_friendly: "yes"
+
+  # The page gives the terms but no dates; the dates come from dev.events.
+  - id: dev-events:sycora-ai-hackathon-i-spnx2y
+    title: Sycora AI Hackathon
+    checked: 2026-11-29
+    url: https://hackathon.sycora.dev/hackathon
+    cost:
+      entry_fee:
+        status: paid
+        amount: 500
+        currency: PKR
+        note: Solo entry; a team of 2 to 4 pays PKR 1,500
+    eligibility:
+      min_age: 18
+    team:
+      solo_allowed: "yes"
+      max_size: 4
+
+  # The page describes the yearly programme (January to April), not one edition.
+  - id: dev-events:teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe
+    title: Teens in AI Global AI Techathon 2027
+    checked: 2026-11-29
+    url: https://www.teensinai.com/global-ai-techathon
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [students]
+      min_age: 13
+      note: Students aged 13 to 18, in teams hosted by schools and organisations
+    beginner_friendly: "yes"

@@ -1,0 +1,303 @@
+---
+import { type Locale, ui } from '../i18n/ui';
+import { SOURCES, safeUrl } from '../lib/catalog';
+import { audiencesOf, countryLabel, normalize, themeLabel } from '../lib/facets';
+import type { CatalogEvent } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  events: CatalogEvent[];
+}
+
+const { locale, events } = Astro.props;
+const t = ui[locale];
+const listFormat = new Intl.ListFormat(locale, { style: 'long', type: 'conjunction' });
+const dateFormat = new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeZone: 'UTC' });
+
+const day = (value?: string | null) => (value ? value.slice(0, 10) : '');
+
+function dates(event: CatalogEvent): string {
+  const { starts_at: start, ends_at: end } = event.dates;
+  if (start && end) return dateFormat.formatRange(new Date(start), new Date(end));
+  const single = start ?? end;
+  return single ? dateFormat.format(new Date(single)) : t.catalog.noDate;
+}
+
+function deadlines(event: CatalogEvent): { text: string; day: string }[] {
+  const { registration_deadline: register, submission_deadline: submit } = event.dates;
+  return [
+    register && { text: `${t.catalog.registerBy} ${dateFormat.format(new Date(register))}`, day: day(register) },
+    submit && { text: `${t.catalog.deadline} ${dateFormat.format(new Date(submit))}`, day: day(submit) },
+  ].filter((line): line is { text: string; day: string } => Boolean(line));
+}
+
+const monthFormat = new Intl.DateTimeFormat(locale, { month: 'short', timeZone: 'UTC' });
+const shortFormat = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+
+/** The day the event starts, as a small calendar leaf. */
+function leaf(event: CatalogEvent) {
+  const { starts_at: start, ends_at: end } = event.dates;
+  const first = start ?? end;
+  if (!first) return null;
+  const date = new Date(first);
+  const last = start && end && day(start) !== day(end) ? shortFormat.format(new Date(end)) : null;
+  return {
+    month: monthFormat.format(date).replace('.', ''),
+    day: date.getUTCDate(),
+    year: date.getUTCFullYear(),
+    to: last ? t.catalog.startTo(last) : null,
+  };
+}
+
+function place(event: CatalogEvent): string | null {
+  const country = event.location.country ? countryLabel(event.location.country, locale) : null;
+  return [event.location.city, country].filter(Boolean).join(', ') || null;
+}
+
+/** Entry fee and, when it is paid and known, the price; null when the source does not publish it. */
+function fee(event: CatalogEvent): { label: string; price: string | null } | null {
+  const { status, amount, currency } = event.cost.entry_fee;
+  if (status === 'unknown') return null;
+  const price =
+    status === 'paid' && amount && currency
+      ? new Intl.NumberFormat(locale, {
+          style: 'currency',
+          currency,
+          currencyDisplay: 'code',
+          maximumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+        }).format(amount)
+      : null;
+  return { label: t.fee[status], price };
+}
+
+/** Other paid things the event needs, or null when the source does not say. */
+function extras(event: CatalogEvent): string | null {
+  const { paid_requirements_status: status, paid_requirements: items } = event.cost;
+  if (status === 'unknown') return null;
+  if (status === 'some') {
+    return `${t.extras.some}: ${items.map((item) => item.name).join(', ')}`;
+  }
+  return t.extras[status];
+}
+
+function sourceLabel(event: CatalogEvent): string | null {
+  const name = event.sources[0]?.name;
+  // Added by hand from the event's own website: there is no source to credit.
+  if (!name || name === 'curated') return null;
+  return SOURCES[name]?.label ?? name;
+}
+
+/** Everything the search box looks through, already normalized. */
+function searchText(event: CatalogEvent): string {
+  return normalize(
+    [
+      event.title,
+      event.organizer,
+      place(event),
+      t.type[event.type],
+      t.format[event.format],
+      ...event.themes.map((slug) => themeLabel(slug, locale)),
+    ]
+      .filter(Boolean)
+      .join(' '),
+  );
+}
+---
+
+{/* One row per event. The column names sit above the list on wide screens and inside each row on narrow ones. */}
+<div class="events" data-catalog-table data-live={t.catalog.live} data-days={t.catalog.timeLeft.days} data-day={t.catalog.timeLeft.day} data-today={t.catalog.timeLeft.today} data-closed={t.catalog.timeLeft.closed}>
+  <div class="events-head" aria-hidden="true">
+    <span>{t.catalog.columns.event}</span>
+    <span>{t.catalog.columns.dates}</span>
+    <span>{t.catalog.columns.where}</span>
+    <span>{t.catalog.columns.cost}</span>
+    <span>{t.catalog.columns.who}</span>
+  </div>
+  <ul>
+    {
+      events.map((event) => {
+        const href = safeUrl(event.url);
+        const checkedUrl = event.verified ? safeUrl(event.verified.url) : null;
+        const audiences = event.eligibility.audiences;
+        const source = sourceLabel(event);
+        const themes = event.themes.slice(0, 2).map((slug) => themeLabel(slug, locale));
+        const origin = [event.organizer, source && t.catalog.via(source)].filter(Boolean);
+        const start = leaf(event);
+        return (
+          <li
+            class="event"
+            data-event
+            data-search={searchText(event)}
+            data-format={event.format}
+            data-country={event.location.country ?? ''}
+            data-theme={event.themes.join(' ')}
+            data-type={event.type}
+            data-fee={event.cost.entry_fee.status}
+            data-who={audiencesOf(event).join(' ')}
+            data-start={day(event.dates.starts_at)}
+            data-end={day(event.dates.ends_at)}
+            data-deadlines={deadlines(event)
+              .map((line) => line.day)
+              .join(' ')}
+            data-prize={event.prize.amount_usd ?? ''}
+            data-solo={event.team.solo_allowed}
+            data-beginner={event.beginner_friendly ?? 'unknown'}
+            data-allowed={event.eligibility.countries_allowed.join(' ')}
+            data-registration={event.registration ?? 'unknown'}
+          >
+            <div class="leaf" aria-hidden="true">
+              {start ? (
+                <>
+                  <span class="leaf-month">{start.month}</span>
+                  <span class="leaf-day">{start.day}</span>
+                  <span class="leaf-year">{start.year}</span>
+                </>
+              ) : (
+                <span class="leaf-none">?</span>
+              )}
+            </div>
+            <div class="event-main">
+              <h3>
+                {href ? (
+                  <a href={href} rel="noopener noreferrer nofollow" title={source ? t.catalog.openAt(source) : undefined}>
+                    {event.title}
+                  </a>
+                ) : (
+                  event.title
+                )}
+              </h3>
+              <ul class="chips">
+                <li class="chip chip-type">{t.type[event.type]}</li>
+                {themes.map((theme) => (
+                  <li class="chip">{theme}</li>
+                ))}
+              </ul>
+              {origin.length > 0 && <p class="sub">{origin.join(', ')}</p>}
+              {event.prize.note && (
+                <p class="prize">
+                  {t.catalog.prize}: {event.prize.note}
+                </p>
+              )}
+              {event.verified && checkedUrl && (
+                <a class="checked" href={checkedUrl} rel="noopener noreferrer nofollow">
+                  {t.catalog.checked(dateFormat.format(new Date(event.verified.checked)))}
+                </a>
+              )}
+            </div>
+            <dl class="facts">
+              <div>
+                <dt>{t.catalog.columns.dates}</dt>
+                <dd>
+                  <span>{dates(event)}</span>
+                  {deadlines(event).map((line) => (
+                    <span class="sub" data-deadline={line.day}>
+                      {line.text}
+                    </span>
+                  ))}
+                  {(event.registration === 'waitlist' || event.registration === 'closed') && (
+                    <span class="sub full">{t.catalog.registration[event.registration]}</span>
+                  )}
+                </dd>
+              </div>
+              <div>
+                <dt>{t.catalog.columns.where}</dt>
+                <dd>
+                  <span>{t.format[event.format]}</span>
+                  {place(event) && <span class="sub">{place(event)}</span>}
+                </dd>
+              </div>
+              {/* One "unconfirmed" per column at most: a second line appears only for a known fact. */}
+              <div>
+                <dt>{t.catalog.columns.cost}</dt>
+                <dd>
+                  {fee(event) ? (
+                    <span class={`pill fee-${event.cost.entry_fee.status}`}>{fee(event)?.label}</span>
+                  ) : (
+                    <span class="unknown">{t.unconfirmed}</span>
+                  )}
+                  {fee(event)?.price && <span class="sub price">{fee(event)?.price}</span>}
+                  {extras(event) && <span class="sub">{extras(event)}</span>}
+                </dd>
+              </div>
+              <div>
+                <dt>{t.catalog.columns.who}</dt>
+                <dd>
+                  {audiences.length ? (
+                    <span>{audiences.map((audience) => t.audience[audience]).join(', ')}</span>
+                  ) : (
+                    <span class="unknown">{t.unconfirmed}</span>
+                  )}
+                  {event.eligibility.countries_allowed.length > 0 && (
+                    <span class="sub">
+                      {t.catalog.onlyFrom(
+                        listFormat.format(
+                          event.eligibility.countries_allowed.map((code) => countryLabel(code, locale)),
+                        ),
+                      )}
+                    </span>
+                  )}
+                  {event.eligibility.min_age && (
+                    <span class="sub">{t.catalog.minAge(event.eligibility.min_age)}</span>
+                  )}
+                  {event.team.solo_allowed !== 'unknown' && (
+                    <span class="sub">{t.solo[event.team.solo_allowed]}</span>
+                  )}
+                </dd>
+              </div>
+            </dl>
+            {/* Filled in by the page when the visitor describes what they look for. */}
+            <p class="match" data-match hidden />
+          </li>
+        );
+      })
+    }
+  </ul>
+</div>
+
+<script>
+  // Things that depend on today's date or on the pointer, added once the page is open.
+  const list = document.querySelector<HTMLElement>('.events');
+  if (list) {
+    const today = new Date().toISOString().slice(0, 10);
+    const daysUntil = (value: string) => Math.round((Date.parse(value) - Date.parse(today)) / 86_400_000);
+
+    for (const row of list.querySelectorAll<HTMLElement>('[data-event]')) {
+      const { start, end } = row.dataset;
+      if (start && start <= today && today <= (end || start)) {
+        const chip = document.createElement('li');
+        chip.className = 'chip chip-live';
+        chip.textContent = list.dataset.live ?? '';
+        row.querySelector('.chips')?.prepend(chip);
+      }
+      for (const line of row.querySelectorAll<HTMLElement>('[data-deadline]')) {
+        const left = daysUntil(line.dataset.deadline ?? '');
+        if (Number.isNaN(left) || left > 14) continue;
+        const note = document.createElement('em');
+        note.className = left < 0 ? 'left left-closed' : 'left';
+        note.textContent =
+          left < 0
+            ? (list.dataset.closed ?? '')
+            : left === 0
+              ? (list.dataset.today ?? '')
+              : left === 1
+                ? (list.dataset.day ?? '')
+                : (list.dataset.days ?? '').replace('{n}', String(left));
+        line.append(' ', note);
+      }
+    }
+
+    // A soft light follows the pointer along the row under it.
+    let pending = 0;
+    list.addEventListener('pointermove', (event) => {
+      if (pending || event.pointerType === 'touch') return;
+      pending = requestAnimationFrame(() => {
+        pending = 0;
+        const row = (event.target as Element).closest<HTMLElement>('.event');
+        if (!row) return;
+        const box = row.getBoundingClientRect();
+        row.style.setProperty('--mx', `${event.clientX - box.left}px`);
+        row.style.setProperty('--my', `${event.clientY - box.top}px`);
+      });
+    });
+  }
+</script>

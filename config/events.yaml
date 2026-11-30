@@ -1,0 +1,124 @@
+# Events added by hand from their own website.
+#
+# The sources miss whole kinds of events: most of those held in Spain, scientific challenges,
+# dashboard contests. A maintainer who learns of one opens its website and writes it down
+# here; watchlist.yaml remembers where to look. The rules are those of verified.yaml:
+#
+#   - Only what the website states for this edition. What it does not say is left out and
+#     shows as "unconfirmed".
+#   - `url` is the event's own website and `checked` the day it was read.
+#   - Facts only, in our own words. Do not copy text from the page.
+#   - Quote "yes" and "no". Dates are written in UTC.
+#   - `registration` (open, waitlist, closed) only when the website says so in words.
+#   - `replaces` lists listings from a source that the organizer's website contradicts
+#     (a wrong date, an old edition): they are dropped from the catalog.
+#   - Entries of events that are over can be deleted; the daily run lists them.
+#
+# Fields are those of an event: see docs/DATA.md.
+
+events:
+  - id: curated:barcelona-hackathon-2027
+    checked: 2026-11-29
+    # dev.events lists it as "Barcelona Hackathon 2026" on 11-13 December 2026; the
+    # organizer's website announces only the 2027 edition, in February.
+    replaces: [dev-events:barcelona-hackathon-2026-8m03sfmf]
+    title: Barcelona Hackathon 2027
+    url: https://www.barcelonahackathon.com/
+    type: hackathon
+    format: in_person
+    location: { city: Barcelona, country: ES, continent: EU }
+    dates:
+      starts_at: 2027-02-12T17:00:00Z
+      ends_at: 2027-02-14T17:00:00Z
+      timezone: Europe/Madrid
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [anyone]
+      note: Developers, students and first-timers are all welcome
+    team:
+      solo_allowed: "yes"
+    beginner_friendly: "yes"
+
+  - id: curated:hackudc-2027
+    checked: 2026-11-29
+    title: HackUDC 2027
+    organizer: GPUL
+    url: https://hackudc.com/
+    type: hackathon
+    format: in_person
+    location: { city: A Coruña, country: ES, continent: EU }
+    dates:
+      starts_at: 2027-02-26T00:00:00Z
+      ends_at: 2027-02-28T00:00:00Z
+      timezone: Europe/Madrid
+    cost:
+      entry_fee: { status: free }
+    eligibility:
+      audiences: [students]
+      note: Students and graduates of the last year
+    team:
+      solo_allowed: "yes"
+      max_size: 4
+    beginner_friendly: "yes"
+    registration: waitlist
+    source_tags: [open source]
+
+  - id: curated:snakemake-hackathon-2027
+    checked: 2026-11-30
+    title: Snakemake Workshop and Hackathon 2027
+    organizer: Snakemake developers, hosted by the Paul Scherrer Institute
+    url: https://indico.cern.ch/event/1734402/
+    type: hackathon
+    format: in_person
+    location: { city: Villigen, country: CH, continent: EU }
+    dates:
+      starts_at: 2027-03-08T08:00:00Z
+      ends_at: 2027-03-12T12:00:00Z
+      timezone: Europe/Zurich
+    eligibility:
+      audiences: [anyone]
+      note: Python is required. 40 places, chosen by experience and motivation if more apply
+    source_tags: [Open Source, Data Science]
+
+  - id: curated:alchemistry-blind-challenge-2027
+    checked: 2026-11-30
+    title: Alchemistry Blind Challenge 2027
+    organizer: Alchemistry 2027 committee, with ASAP Discovery, OpenADMET and OpenBind
+    summary: Predict the binding free energies of 54 inhibitors of a dengue protease. Intermediate deadline on 15 January 2027
+    url: https://omsf.io/alchemistry/news/2026/10/alchemistry-blind-challenge-2027/
+    type: science_challenge
+    format: online
+    dates:
+      starts_at: 2026-11-01T00:00:00Z
+      submission_deadline: 2027-03-25T23:59:00Z
+      ends_at: 2027-03-25T23:59:00Z
+    prize:
+      note: Top performers are invited to present at the Alchemistry 2027 conference
+    eligibility:
+      audiences: [anyone]
+      note: All are welcome. Machine-learning methods have their own leaderboard
+    source_tags: [Chemistry, Drug Discovery, Molecular Simulation]
+
+  # The page gives no name for the event; the title describes it.
+  - id: curated:cmu-federated-learning-hackathon-2027
+    checked: 2026-11-30
+    title: Federated Learning Hackathon for Biomedical Applications
+    organizer: CMU Libraries, with NVIDIA and AWS
+    summary: Disease subtyping and genetic analysis with federated learning. Teams are assigned by the organizers
+    url: https://guides.library.cmu.edu/hackathon
+    type: hackathon
+    format: hybrid
+    location: { city: Pittsburgh, country: US, continent: NA }
+    dates:
+      registration_deadline: 2026-12-07T23:59:00Z
+      starts_at: 2027-01-06T14:00:00Z
+      ends_at: 2027-01-08T21:30:00Z
+      timezone: America/New_York
+    prize:
+      cash: "no"
+      note: No prize money. Participants can be co-authors of the outcomes paper
+    eligibility:
+      audiences: [university_students, researchers, professionals]
+      note: Graduate students, research scientists and data librarians, by application
+    source_tags: [Bioinformatics, Health]

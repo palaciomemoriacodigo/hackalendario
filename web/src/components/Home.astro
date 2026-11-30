@@ -1,0 +1,139 @@
+---
+import { type Locale, ui } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+import { loadCatalog, sourcesIn } from '../lib/catalog';
+import CatalogFilters from './CatalogFilters.astro';
+import EventIndex from './EventIndex.astro';
+import Globe from './Globe.astro';
+import Profile from './Profile.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui[locale];
+const catalog = loadCatalog();
+const hasEvents = catalog.events.length > 0;
+const updatedOn = new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(
+  new Date(catalog.generated_at),
+);
+
+// Shortcuts into the catalog, offered only for values the catalog really holds.
+const has = (test: (event: (typeof catalog.events)[number]) => boolean) => catalog.events.some(test);
+const quick = [
+  { name: 'fee', value: 'free', label: t.hero.quick.free, show: has((e) => e.cost.entry_fee.status === 'free') },
+  { name: 'format', value: 'online', label: t.hero.quick.online, show: has((e) => e.format === 'online') },
+  { name: 'who', value: 'students', label: t.hero.quick.students, show: has((e) => e.eligibility.audiences.includes('students')) },
+  { name: 'type', value: 'data_competition', label: t.hero.quick.data, show: has((e) => e.type === 'data_competition') },
+].filter((item) => item.show);
+---
+
+<Base locale={locale} updated={hasEvents ? catalog.generated_at : null} sources={sourcesIn(catalog)}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>{t.hero.title}</h1>
+        <p class="hero-lead">{t.hero.lead}</p>
+        {
+          hasEvents && (
+            <>
+              <div class="hero-actions">
+                <a class="button" href="#catalogo">
+                  {t.hero.cta(catalog.events.length)}
+                </a>
+                {/* Shown by the page once the recommendation panel is ready to use. */}
+                <a class="button button-quiet" href="#perfil" data-open-profile hidden>
+                  {t.hero.recommend}
+                </a>
+                <p class="pulse">
+                  {t.hero.updated(updatedOn)}
+                </p>
+              </div>
+              {quick.length > 0 && (
+                <div class="quick">
+                  <p id="atajos">{t.hero.quickLabel}</p>
+                  <ul aria-labelledby="atajos">
+                    {quick.map((item) => (
+                      <li>
+                        <a href={`?${item.name}=${item.value}#catalogo`} data-quick={`${item.name}=${item.value}`}>
+                          {item.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </>
+          )
+        }
+      </div>
+      <Globe locale={locale} />
+    </div>
+  </section>
+
+  <section class="section" id="catalogo" aria-labelledby="catalogo-titulo">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="catalogo-titulo">{t.catalog.title}</h2>
+        <p
+          class="count"
+          aria-live="polite"
+          data-catalog-count
+          data-all={t.catalog.count(catalog.events.length)}
+          data-some={t.catalog.countSome}
+          data-some-one={t.catalog.countSomeOne}
+        >
+          {t.catalog.count(catalog.events.length)}
+        </p>
+      </div>
+      {
+        hasEvents ? (
+          <>
+            <Profile locale={locale} events={catalog.events} />
+            <CatalogFilters locale={locale} events={catalog.events} />
+            <EventIndex locale={locale} events={catalog.events} />
+          </>
+        ) : (
+          <div class="notice">
+            <strong>{t.status.emptyTitle}</strong>
+            <p>{t.status.emptyBody}</p>
+          </div>
+        )
+      }
+    </div>
+  </section>
+
+  <section class="section" id="filtros" aria-labelledby="filtros-titulo">
+    <div class="wrap">
+      <h2 id="filtros-titulo">{t.filters.title}</h2>
+      <p class="lead">{t.filters.lead}</p>
+      <dl class="legend">
+        {
+          t.filters.rows.map((row) => (
+            <div>
+              <dt>{row.name}</dt>
+              <dd>{row.values}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="mantenimiento-titulo">
+    <div class="wrap">
+      <h2 id="mantenimiento-titulo">{t.promise.title}</h2>
+      <ul class="promises">
+        {
+          t.promise.items.map((item) => (
+            <li>
+              <h3>{item.name}</h3>
+              <p>{item.body}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,240 @@
+---
+import { type Locale, NOTICE_PATH, ui } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+import { loadCatalog, sourcesIn } from '../lib/catalog';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = ui[locale];
+const catalog = loadCatalog();
+const sources = sourcesIn(catalog);
+const es = locale === 'es';
+
+const REPO = 'https://github.com/palaciomemoriacodigo/hackalendario';
+const ISSUES = `${REPO}/issues/new/choose`;
+const GITHUB_PRIVACY =
+  'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement';
+/** The day this text was last read through and changed. */
+const REVISED = new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(
+  new Date('2026-11-30'),
+);
+const description = es
+  ? 'Quién está detrás de Hackalendario, qué datos de los visitantes se tratan y de dónde sale la información de los eventos.'
+  : 'Who is behind Hackalendario, what visitor data is handled and where the event information comes from.';
+---
+
+{/* Both languages live in this one file so that neither is changed without the other. */}
+<Base
+  locale={locale}
+  updated={null}
+  sources={sources}
+  paths={NOTICE_PATH}
+  title={t.footer.notice}
+  description={description}
+>
+  <article class="section prose">
+    <div class="wrap">
+      {
+        es ? (
+          <>
+            <h1>Aviso legal y privacidad</h1>
+            <p class="lead">
+              Quién está detrás de Hackalendario, qué datos tuyos se tratan (casi ninguno) y de dónde sale
+              la información de los eventos.
+            </p>
+
+            <h2>Quién está detrás</h2>
+            <p>
+              Hackalendario es un proyecto personal de Alberto Ortiz Becerril. Es de código abierto y no
+              tiene ánimo de lucro: no muestra publicidad, no vende nada, no cobra a visitantes ni a
+              organizadores y no recibe patrocinios ni comisiones.
+            </p>
+            <p>
+              Para avisar de un dato incorrecto, pedir que se corrija o se retire un evento, o para
+              cualquier otra consulta, <a href={ISSUES} rel="noopener noreferrer">abre un aviso en el
+              repositorio del proyecto</a>.
+            </p>
+
+            <h2>Tus datos</h2>
+            <p>
+              Hackalendario no te pide ningún dato. No hay cuentas, formularios, publicidad, analítica ni
+              cookies de seguimiento, y la página no carga nada desde otros sitios.
+            </p>
+            <ul>
+              <li>
+                <strong>Alojamiento.</strong> La web está alojada en GitHub Pages, un servicio de
+                GitHub. Como cualquier servidor, GitHub recibe la dirección IP de quien la visita y la
+                registra por motivos de seguridad. Hackalendario no tiene acceso a esos registros. Puedes
+                leer la <a href={GITHUB_PRIVACY} rel="noopener noreferrer">declaración de privacidad
+                de GitHub</a>.
+              </li>
+              <li>
+                <strong>Recomendador.</strong> Si usas «{t.profile.title}», lo que marcas se guarda en
+                tu propio navegador para que no se pierda al recargar la página o cambiar de idioma.
+                Se borra al cerrar la pestaña, salvo que marques «{t.profile.remember}». No se envía a
+                ningún sitio y puedes borrarlo cuando quieras con «{t.profile.clear}».
+              </li>
+              <li>
+                <strong>Enlaces.</strong> Cada evento enlaza a su página oficial o a la plataforma que
+                lo lista. Al seguir un enlace sales de Hackalendario y se aplican las condiciones de ese
+                sitio.
+              </li>
+            </ul>
+
+            <h2>De dónde sale la información</h2>
+            <p>
+              El catálogo reúne
+              {sources.length > 0 && (
+                <>
+                  {' '}datos publicados por{' '}
+                  {sources.map((source, index) => (
+                    <>
+                      {index > 0 && (index === sources.length - 1 ? ' y ' : ', ')}
+                      <a href={source.url} rel="noopener noreferrer">{source.label}</a>
+                    </>
+                  ))}
+                  {' '}y
+                </>
+              )}
+              {' '}eventos añadidos a mano tras leer la web de su organizador. De cada evento se
+              guardan solo hechos (nombre, fechas, lugar, premio, coste y quién puede participar) y el
+              enlace a su página.
+            </p>
+            <p>
+              Los nombres y las marcas de los eventos, organizadores y plataformas pertenecen a sus
+              titulares. Hackalendario no está afiliado a ninguno de ellos ni cuenta con su respaldo.
+            </p>
+            <p>
+              Si organizas un evento y quieres que se corrija o se retire,{' '}
+              <a href={ISSUES} rel="noopener noreferrer">abre un aviso</a> y se atenderá lo antes
+              posible.
+            </p>
+
+            <h2>Exactitud</h2>
+            <p>
+              La información se recoge de forma automática y puede estar incompleta o desactualizada.
+              Lo que una fuente no publica aparece como «{t.unconfirmed.toLowerCase()}». Antes de
+              inscribirte, pagar o viajar, comprueba siempre los datos en la página oficial del
+              evento.
+            </p>
+            <p>
+              Hackalendario se ofrece tal cual, sin garantías, y no responde de las decisiones que se
+              tomen a partir de su contenido ni del contenido de los sitios enlazados.
+            </p>
+
+            <h2>Licencias</h2>
+            <p>
+              El código se publica con <a href={`${REPO}/blob/main/LICENSE`} rel="noopener noreferrer">licencia
+              MIT</a> y la compilación de datos con{' '}
+              <a href={`${REPO}/blob/main/LICENSE-DATA.md`} rel="noopener noreferrer">licencia CC BY 4.0</a>.
+              Los avisos de licencia de los proyectos de los que se toman datos están en{' '}
+              <a href={`${REPO}/blob/main/THIRD_PARTY_NOTICES.md`} rel="noopener noreferrer">THIRD_PARTY_NOTICES.md</a>.
+            </p>
+
+            <p class="revised">Última revisión: {REVISED}.</p>
+          </>
+        ) : (
+          <>
+            <h1>Legal notice and privacy</h1>
+            <p class="lead">
+              Who is behind Hackalendario, what data of yours is handled (almost none) and where the event
+              information comes from.
+            </p>
+
+            <h2>Who is behind it</h2>
+            <p>
+              Hackalendario is a personal project by Alberto Ortiz Becerril. It is open source and
+              non-profit: it shows no advertising, sells nothing, charges neither visitors nor
+              organizers, and receives no sponsorship or commission.
+            </p>
+            <p>
+              To report a wrong fact, ask for an event to be corrected or removed, or for anything
+              else, <a href={ISSUES} rel="noopener noreferrer">open an issue in the project's
+              repository</a>.
+            </p>
+
+            <h2>Your data</h2>
+            <p>
+              Hackalendario asks you for no data. There are no accounts, forms, advertising, analytics or
+              tracking cookies, and the page loads nothing from other sites.
+            </p>
+            <ul>
+              <li>
+                <strong>Hosting.</strong> The site is hosted on GitHub Pages, a GitHub service. Like
+                any server, GitHub receives the IP address of whoever visits and logs it for security
+                reasons. Hackalendario has no access to those logs. You can read{' '}
+                <a href={GITHUB_PRIVACY} rel="noopener noreferrer">GitHub's privacy statement</a>.
+              </li>
+              <li>
+                <strong>Recommendations.</strong> If you use “{t.profile.title}”, what you tick is
+                kept in your own browser so it survives a reload or a change of language. It is
+                deleted when you close the tab, unless you tick “{t.profile.remember}”. It is sent
+                nowhere and you can delete it at any time with “{t.profile.clear}”.
+              </li>
+              <li>
+                <strong>Links.</strong> Each event links to its official page or to the platform that
+                lists it. Following a link takes you out of Hackalendario, and that site's own terms
+                apply.
+              </li>
+            </ul>
+
+            <h2>Where the information comes from</h2>
+            <p>
+              The catalog brings together
+              {sources.length > 0 && (
+                <>
+                  {' '}data published by{' '}
+                  {sources.map((source, index) => (
+                    <>
+                      {index > 0 && (index === sources.length - 1 ? ' and ' : ', ')}
+                      <a href={source.url} rel="noopener noreferrer">{source.label}</a>
+                    </>
+                  ))}
+                  {' '}and
+                </>
+              )}
+              {' '}events added by hand after reading their organizer's website. Only facts are kept
+              for each event (name, dates, place, prize, cost and who can take part), plus the link to
+              its page.
+            </p>
+            <p>
+              The names and trademarks of events, organizers and platforms belong to their owners.
+              Hackalendario is not affiliated with any of them and is not endorsed by them.
+            </p>
+            <p>
+              If you organize an event and want it corrected or removed,{' '}
+              <a href={ISSUES} rel="noopener noreferrer">open an issue</a> and it will be dealt with
+              as soon as possible.
+            </p>
+
+            <h2>Accuracy</h2>
+            <p>
+              The information is collected automatically and may be incomplete or out of date. What a
+              source does not publish is shown as “{t.unconfirmed.toLowerCase()}”. Before you
+              register, pay or travel, always check the facts on the event's official page.
+            </p>
+            <p>
+              Hackalendario is offered as is, with no warranty, and is not responsible for decisions made
+              from its content or for the content of the sites it links to.
+            </p>
+
+            <h2>Licences</h2>
+            <p>
+              The code is published under the{' '}
+              <a href={`${REPO}/blob/main/LICENSE`} rel="noopener noreferrer">MIT licence</a> and the
+              compiled data under{' '}
+              <a href={`${REPO}/blob/main/LICENSE-DATA.md`} rel="noopener noreferrer">CC BY 4.0</a>. The
+              licence notices of the projects data is taken from are in{' '}
+              <a href={`${REPO}/blob/main/THIRD_PARTY_NOTICES.md`} rel="noopener noreferrer">THIRD_PARTY_NOTICES.md</a>.
+            </p>
+
+            <p class="revised">Last revised: {REVISED}.</p>
+          </>
+        )
+      }
+    </div>
+  </article>
+</Base>

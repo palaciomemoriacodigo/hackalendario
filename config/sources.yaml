@@ -1,0 +1,59 @@
+# Fuentes de Hackalendario. Una fuente solo se recoge si `enabled: true`.
+# Antes de activar una fuente hay que revisar sus términos de uso y su robots.txt
+# y anotar aquí el resultado (ver docs/SOURCES.md). Apagar una fuente es poner `false`.
+#
+# `status` resume la revisión:
+#   clear      base clara para recoger (reutilización permitida o canal de sindicación propio)
+#              Es el único estado con el que una fuente se puede activar.
+#   unclear    robots.txt lo permite y no se encontró prohibición, pero tampoco permiso expreso
+#   forbidden  los términos lo prohíben: no recoger sin permiso por escrito
+#   pending    sin revisar
+sources:
+  datos-gob-es:
+    enabled: false
+    status: clear
+    terms_reviewed: 2026-11-28
+  dev-events:
+    enabled: true
+    status: clear
+    terms_reviewed: 2026-11-28
+  hackhq:
+    enabled: true
+    status: clear
+    terms_reviewed: 2026-11-28
+  mlh:
+    enabled: false
+    status: unclear
+    terms_reviewed: 2026-11-28
+  devfolio:
+    enabled: false
+    status: unclear
+    terms_reviewed: 2026-11-28
+  lablab:
+    enabled: false
+    status: unclear
+    terms_reviewed: 2026-11-28
+  taikai:
+    enabled: false
+    status: unclear
+    terms_reviewed: 2026-11-28
+  unstop:
+    enabled: false
+    status: unclear
+    terms_reviewed: 2026-11-28
+  kaggle:
+    enabled: false
+    status: forbidden
+    terms_reviewed: 2026-11-30
+  devpost:
+    enabled: false
+    status: forbidden
+    terms_reviewed: 2026-11-28
+  luma:
+    enabled: false
+    status: forbidden
+    terms_reviewed: 2026-11-28
+  eventbrite:
+    enabled: false
+    status: pending
+    terms_reviewed: null

@@ -1,0 +1,266 @@
+---
+import { type Locale, ui } from '../i18n/ui';
+import { buildFacets, type FacetName } from '../lib/facets';
+import type { CatalogEvent } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+  events: CatalogEvent[];
+}
+
+const { locale, events } = Astro.props;
+const t = ui[locale].search;
+const facets = buildFacets(events, locale);
+const order: FacetName[] = ['format', 'country', 'theme', 'type', 'fee', 'who'];
+---
+
+{/* Hidden until the script is running: without JavaScript the full list is shown as is. */}
+<form class="filters" data-catalog-filters hidden role="search" aria-label={t.label}>
+  <div class="search">
+    <label for="f-q">{t.query}</label>
+    <input id="f-q" name="q" type="search" placeholder={t.placeholder} autocomplete="off" spellcheck="false" />
+  </div>
+  <div class="filters-row">
+    {
+      order.map((name) => {
+        const options = facets[name];
+        return (
+          options && (
+            <div>
+              <label for={`f-${name}`}>{t.facets[name]}</label>
+              <select id={`f-${name}`} name={name}>
+                <option value="">{t.any}</option>
+                {options.map((option) => (
+                  <option value={option.value}>
+                    {option.label} ({option.count})
+                  </option>
+                ))}
+              </select>
+            </div>
+          )
+        );
+      })
+    }
+    <div>
+      <label for="f-from">{t.from}</label>
+      <input id="f-from" name="from" type="date" />
+    </div>
+    <div>
+      <label for="f-to">{t.to}</label>
+      <input id="f-to" name="to" type="date" />
+    </div>
+    {
+      events.length > 1 && (
+        <div>
+          <label for="f-sort">{t.sort.label}</label>
+          <select id="f-sort" name="sort">
+            <option value="">{t.sort.start}</option>
+            <option value="deadline">{t.sort.deadline}</option>
+            <option value="prize">{t.sort.prize}</option>
+            {/* Offered by the page once the visitor has described what they look for. */}
+            <option value="match" hidden disabled>
+              {t.sort.match}
+            </option>
+          </select>
+        </div>
+      )
+    }
+    <button type="reset">{t.reset}</button>
+  </div>
+</form>
+
+<div class="notice" data-catalog-empty hidden>
+  <strong>{t.noneTitle}</strong>
+  <p>{t.noneBody}</p>
+</div>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-catalog-filters]');
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-event]')];
+  const count = document.querySelector<HTMLElement>('[data-catalog-count]');
+  const empty = document.querySelector<HTMLElement>('[data-catalog-empty]');
+  const table = document.querySelector<HTMLElement>('[data-catalog-table]');
+  const languageLink = document.querySelector<HTMLAnchorElement>('a.lang');
+
+  const normalize = (text: string) =>
+    text
+      .normalize('NFD')
+      .replace(/[̀-ͯ]/g, '')
+      .toLowerCase();
+
+  if (form && rows.length > 0) {
+    const fields = [...form.elements].filter(
+      (element): element is HTMLInputElement | HTMLSelectElement =>
+        (element instanceof HTMLInputElement || element instanceof HTMLSelectElement) &&
+        element.name !== '',
+    );
+
+    // Start from the address bar, so a filtered view can be shared or bookmarked.
+    const initial = new URLSearchParams(location.search);
+    for (const field of fields) {
+      const value = initial.get(field.name);
+      if (value === null) continue;
+      if (field instanceof HTMLSelectElement) {
+        if ([...field.options].some((option) => option.value === value)) field.value = value;
+      } else if (field.type !== 'date' || /^\d{4}-\d{2}-\d{2}$/.test(value)) {
+        field.value = value.slice(0, 100);
+      }
+    }
+
+    const state = () => Object.fromEntries(fields.map((field) => [field.name, field.value.trim()]));
+
+    // What the visitor looks for, worked out by the profile panel: it marks each row with how
+    // well it fits (data-score) or that it does not (data-excluded), and says so on the page root.
+    const root = document.documentElement.dataset;
+    const sortField = fields.find((field) => field.name === 'sort');
+    const matchOption =
+      sortField instanceof HTMLSelectElement
+        ? [...sortField.options].find((option) => option.value === 'match')
+        : undefined;
+    let scored = false;
+    const syncProfile = () => {
+      const now = root.profileScored === 'on';
+      if (matchOption && sortField) {
+        matchOption.disabled = !now;
+        matchOption.hidden = !now;
+        // The best match comes first as soon as there is one to order by.
+        if (now && !scored && sortField.value === '') sortField.value = 'match';
+        if (!now && sortField.value === 'match') sortField.value = '';
+      }
+      scored = now;
+    };
+
+    const matches = (row: HTMLElement, filters: Record<string, string>) => {
+      const data = row.dataset;
+      if (data.excluded && root.profile === 'on' && root.profileAll !== 'on') return false;
+      const words = normalize(filters.q ?? '')
+        .split(/\s+/)
+        .filter(Boolean);
+      if (!words.every((word) => (data.search ?? '').includes(word))) return false;
+      for (const name of ['format', 'country', 'type', 'fee']) {
+        if (filters[name] && data[name] !== filters[name]) return false;
+      }
+      for (const name of ['theme', 'who']) {
+        if (filters[name] && !(data[name] ?? '').split(' ').includes(filters[name])) return false;
+      }
+      // An event matches a date range when the two overlap. Undated events only show
+      // when no date is asked for.
+      if (filters.from || filters.to) {
+        const start = data.start || data.end;
+        const end = data.end || data.start;
+        if (!start || !end) return false;
+        if (filters.from && end < filters.from) return false;
+        if (filters.to && start > filters.to) return false;
+      }
+      return true;
+    };
+
+    // Order of the list. The page arrives ordered by start date; the other orders are
+    // worked out here, and events without the fact they sort by go to the end.
+    const list = rows[0].parentElement;
+    const today = new Date().toISOString().slice(0, 10);
+    const nextDeadline = (row: HTMLElement) =>
+      (row.dataset.deadlines ?? '')
+        .split(' ')
+        .filter((day) => day >= today)
+        .sort()[0] ?? '9999';
+    const prize = (row: HTMLElement) => Number(row.dataset.prize) || -1;
+    const score = (row: HTMLElement) => (row.dataset.score ? Number(row.dataset.score) : -1);
+    const orders: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+      deadline: (a, b) => nextDeadline(a).localeCompare(nextDeadline(b)),
+      prize: (a, b) => prize(b) - prize(a),
+      match: (a, b) => score(b) - score(a),
+    };
+    let ordered = '';
+    const reorder = (mode: string) => {
+      // The order by match changes with every answer; the others only when chosen.
+      if ((mode === ordered && mode !== 'match') || !list) return;
+      ordered = mode;
+      list.append(...(orders[mode] ? [...rows].sort(orders[mode]) : rows));
+    };
+
+    const apply = () => {
+      const filters = state();
+      reorder(filters.sort ?? '');
+      let shown = 0;
+      for (const row of rows) {
+        const visible = matches(row, filters);
+        row.hidden = !visible;
+        if (visible) shown += 1;
+      }
+      if (count) {
+        const template =
+          shown === rows.length
+            ? count.dataset.all
+            : shown === 1
+              ? count.dataset.someOne
+              : count.dataset.some;
+        count.textContent = (template ?? '')
+          .replace('{n}', String(shown))
+          .replace('{m}', String(rows.length));
+      }
+      if (empty) empty.hidden = shown > 0;
+      if (table) table.hidden = shown === 0;
+
+      const query = new URLSearchParams(
+        Object.entries(filters).filter(([, value]) => value !== ''),
+      ).toString();
+      history.replaceState(null, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
+      if (languageLink) {
+        const target = new URL(languageLink.href);
+        target.search = query;
+        languageLink.href = target.toString();
+      }
+    };
+
+    // Typing filters at once; choosing from a menu cross-fades the list where the browser can.
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    const applySmoothly = () => {
+      if (!calm.matches && 'startViewTransition' in document) document.startViewTransition(apply);
+      else apply();
+    };
+    const isSearch = (event: Event) => (event.target as HTMLElement).id === 'f-q';
+
+    form.addEventListener('input', (event) => {
+      if (isSearch(event)) apply();
+    });
+    form.addEventListener('change', (event) => {
+      if (!isSearch(event)) applySmoothly();
+    });
+    form.addEventListener('reset', () =>
+      setTimeout(() => {
+        // Clearing the filters keeps the profile, so the list goes back to its best matches.
+        scored = false;
+        syncProfile();
+        applySmoothly();
+      }),
+    );
+    // Applied at once: a cross-fade would swallow the next click while several boxes are ticked.
+    document.addEventListener('hackalendario:profile', () => {
+      syncProfile();
+      apply();
+    });
+    form.addEventListener('submit', (event) => event.preventDefault());
+
+    // Shortcuts in the page header: they set one filter and bring the catalog into view.
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-quick]')) {
+      link.addEventListener('click', (event) => {
+        const [name, value] = (link.dataset.quick ?? '').split('=');
+        const field = fields.find((candidate) => candidate.name === name);
+        if (!(field instanceof HTMLSelectElement)) return;
+        if (![...field.options].some((option) => option.value === value)) return;
+        event.preventDefault();
+        for (const other of fields) other.value = '';
+        field.value = value;
+        applySmoothly();
+        document
+          .querySelector('#catalogo')
+          ?.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' });
+      });
+    }
+
+    form.hidden = false;
+    syncProfile();
+    apply();
+  }
+</script>

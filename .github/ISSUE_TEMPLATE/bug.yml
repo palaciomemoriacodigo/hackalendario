@@ -1,0 +1,16 @@
+name: Fallo de la web / Bug
+description: Algo de la web no funciona o se ve mal.
+labels: [bug]
+body:
+  - type: textarea
+    id: que-pasa
+    attributes:
+      label: Qué pasa
+      description: Qué hiciste, qué esperabas y qué ocurrió.
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: Navegador y dispositivo
+      placeholder: Firefox en Android, Chrome en Windows…

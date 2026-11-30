@@ -1,0 +1,183 @@
+# Recurring events to look at again. Nothing in this file is published.
+#
+# Each entry is where an organizer announces the next edition of an event that comes back
+# every year or every few months. Run `hackalendario watchlist` to see which pages are due for
+# another look (every 30 days). When an edition has dates, add it to events.yaml from the
+# organizer's page and write here what was found.
+#
+#   - `usually` says when past editions ran. It is a hint of when to look, taken from notes
+#     and not checked: never copy it into the catalog.
+#   - `checked` is the last day the page was read, and `found` what it showed.
+#   - `note` holds what to watch out for, such as who may enter.
+
+events:
+  # ---- Spain ---------------------------------------------------------------------------
+  - name: HackUDC
+    url: https://hackudc.com/
+    country: ES
+    place: A Coruña
+    usually: Late February
+    note: Open-source hackathon by GPUL, for students and recent graduates
+    checked: 2026-11-29
+    found: 2027 edition on 26-28 February, registration closed with a waiting list. In the catalog
+
+  - name: HackUPC
+    url: https://hackupc.com
+    country: ES
+    place: Barcelona
+    usually: Spring (the 2026 edition was on 24-26 April)
+    note: Student hackathon of the UPC
+    checked: 2026-11-30
+    found: Still shows the 2026 edition (24-26 April). Free, for students aged 14 or more, teams of up to 4
+
+  - name: Datathon FME
+    url: https://datathon.cat
+    country: ES
+    place: Barcelona
+    usually: November
+    note: Data science weekend at the UPC, aimed at students
+    checked: 2026-11-30
+    found: 6th edition was on 14-15 November 2026. Free, for university students and recent graduates
+
+  - name: HackEPS
+    url: https://hackeps.dev
+    country: ES
+    place: Lleida
+    usually: Late November
+
+  - name: Cajamar UniversityHack
+    url: https://www.cajamardatalab.com
+    country: ES
+    usually: Registration in summer, competition until November
+    note: Online data competition. Past editions admitted only students of selected programmes
+
+  - name: Valenciaport Hackathon
+    url: https://opentop.es
+    country: ES
+    place: Valencia
+    usually: Registration until late May, event in late June
+    note: Port logistics. Past editions admitted only startups and small companies with a product
+    checked: 2026-11-30
+    found: No edition announced. The hackathon has its own page on the site
+
+  - name: Talent+UPCT Hackathon
+    url: https://talent.upct.es
+    country: ES
+    place: Cartagena
+    usually: May
+    note: Past editions admitted only students enrolled at the UPCT
+    checked: 2026-11-30
+    found: Nothing announced
+
+  - name: Gymkana La ciencia de los datos (UC3M)
+    url: https://www.uc3m.es/ss/Satellite/Secundaria/en/TextoDosColumnas/1371489591262/VII_Gymkana_La_ciencia_de_los_datos
+    country: ES
+    place: Getafe
+    usually: Registration until late November, final in April
+    note: Data challenge for secondary school teams of five
+    checked: 2026-11-29
+    found: 7th edition, registration closed on 27 November 2026. Not added because it no longer admits teams
+
+  - name: NASA Space Apps Challenge
+    url: https://www.spaceappschallenge.org
+    usually: A weekend in October or November
+    note: Worldwide, with local sites in Spain. Murcia hosted one in 2025 and 2026
+    checked: 2026-11-30
+    found: 2026 edition was on 14-15 November. Next edition not announced
+
+  - name: INCIBE CyberCamp
+    url: https://www.incibe.es/eventos/cybercamp
+    country: ES
+    note: Cybersecurity competitions of the Spanish national institute
+
+  - name: Open data contest of Castilla y León
+    url: https://datosabiertos.jcyl.es/web/es/concurso-datos-abiertos/bases-concurso-datos-abiertos.html
+    country: ES
+    usually: Opens around August, closes in autumn
+    note: Products, studies and visualisations made with the region's open data. Check who may enter
+
+  - name: Open data contests announced on datos.gob.es
+    url: https://datos.gob.es/es/eventos
+    country: ES
+    note: Agenda of the national open data portal. Past contests by Euskadi, Madrid city and Tenerife
+
+  # ---- Europe ----------------------------------------------------------------------------
+  - name: CASSINI Hackathons
+    url: https://www.cassini.eu/hackathons/
+    usually: Twice a year, in spring and in November
+    note: European Union space data. Sites change every edition and have not always included Spain
+    checked: 2026-11-30
+    found: 12th edition was on 27-29 November 2026, with no site in Spain. Next not announced
+
+  - name: EU Datathon
+    url: https://op.europa.eu/en/web/eudatathon
+    note: Open data competition of the EU Publications Office. No recent edition found in November 2026
+
+  - name: BioHackathon Europe
+    url: https://www.biohackathon-europe.org
+    usually: November, with project proposals in spring
+    note: Life sciences, by ELIXIR. Past editions could be followed online
+
+  - name: EuBIC-MS Hackathon
+    url: https://eubic-ms.org/events/hackathon-2027/
+    usually: Every two years, in winter
+    note: Mass spectrometry bioinformatics, in person, with a registration fee
+    checked: 2026-11-30
+    found: 2027 edition (31 January-5 February, Gimo, Sweden) is fully booked, waiting list only. Not added
+
+  # ---- Online, open worldwide: science -----------------------------------------------------
+  - name: OpenADMET and OpenBind blind challenges
+    url: https://openadmet.org/blindchallenges/
+    usually: Several a year, one after another
+    note: Computational chemistry on unpublished lab data. Includes the Alchemistry challenge
+    checked: 2026-11-30
+    found: All four listed challenges are over. The Alchemistry 2027 challenge is in the catalog
+
+  - name: CACHE Challenges
+    url: https://www.cache-challenge.org
+    note: Computational hit-finding tested in the lab. Entry is by application
+    checked: 2026-11-30
+    found: DREAM x CACHE Target 2035 closed applications on 30 November 2026. No Challenge 9 listed
+
+  - name: SAMPL challenges
+    url: https://www.samplchallenges.org
+    note: Blind challenges in molecular simulation. No active challenge found in November 2026
+
+  - name: OSI Hackathon (formerly LLM Hackathon for chemistry and materials)
+    url: https://llmhackathon.github.io/
+    usually: Autumn (the 2026 edition was on 21-22 October)
+    note: AI tools for chemistry, materials and physics, with an online site
+
+  - name: FAIR Universe challenges
+    url: https://fair-universe.lbl.gov/
+    note: Physics competitions on Codabench, tied to NeurIPS
+    checked: 2026-11-30
+    found: Weak Lensing phase 2 is over, winners announced on 30 October 2026. Nothing open
+
+  - name: NeurIPS competitions
+    url: https://blog.neurips.cc/
+    usually: The list comes out in late July and the competitions run until autumn
+    note: Several are about physics, simulation or chemistry
+
+  # ---- Online, open worldwide: data and dashboards -----------------------------------------
+  - name: Power BI Dataviz World Championships
+    url: https://community.fabric.microsoft.com/t5/Contests-Gallery/bd-p/pbi_contestsgallery
+    usually: Rounds of about ten days, several editions a year
+    note: Contest of the Microsoft Fabric community. A second round for 2027 was expected
+
+  - name: Onyx Data DataDNA
+    url: https://datadna.onyxdata.co.uk/challenges/
+    usually: A new challenge every month
+    note: Dashboard challenge on a business dataset
+    checked: 2026-11-30
+    found: No open challenge. The last one was the November 2026 health system challenge
+
+  - name: FP20 Analytics Challenge
+    url: https://zoomcharts.com/en/microsoft-power-bi-custom-visuals/challenges
+    usually: Every one or two months
+    note: Power BI report challenge. Check whether the required visuals need a paid licence
+
+  - name: Databricks Free Edition Hackathon
+    url: https://www.databricks.com/blog/databricks-free-edition-hackathon-show-world-whats-possible-data-and-ai
+    usually: The first edition was in November 2025
+    note: No 2026 edition found in November 2026

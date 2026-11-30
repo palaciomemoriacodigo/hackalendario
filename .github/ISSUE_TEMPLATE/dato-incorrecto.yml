@@ -1,0 +1,29 @@
+name: Dato incorrecto / Wrong data
+description: Un evento muestra una fecha, un coste, un enlace u otro dato equivocado.
+labels: [datos]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Hackalendario no acepta propuestas de eventos nuevos: el catálogo se alimenta solo de fuentes automáticas.
+        Este formulario es para corregir datos de eventos que ya aparecen.
+  - type: input
+    id: evento
+    attributes:
+      label: Evento
+      description: Título del evento tal como aparece en Hackalendario.
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué está mal y cuál es el dato correcto
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Página oficial donde se puede comprobar
+      placeholder: https://
+    validations:
+      required: true

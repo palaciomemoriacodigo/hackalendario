@@ -1,0 +1,307 @@
+[
+ {
+  "id": "ad99dac2-d5a9-4d54-96e5-7dcdc414751f",
+  "company_name": "ACM at UC San Diego",
+  "title": "DiamondHacks 2027 — Apr 3–4, 2027",
+  "url": "https://diamondhacks.acmucsd.com",
+  "locations": [
+   "La Jolla, CA"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1790290336,
+  "date_updated": 1790290336,
+  "source": "organizer-site",
+  "startDate": "2027-04-03",
+  "endDate": "2027-04-04"
+ },
+ {
+  "id": "2b690c43-980f-4f0e-9bba-5df83de17e4a",
+  "company_name": "EU Space Programme (EUSPA)",
+  "title": "12th CASSINI Hackathon: EU Space for Peace and Resilience — Nov 27–29, 2026 (Multi-City; Registration Opening Soon)",
+  "url": "https://www.cassini.eu/hackathons/",
+  "locations": [
+   "Multiple cities"
+  ],
+  "format": "In-Person",
+  "prize": "€9,000 in prizes",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1788359947,
+  "date_updated": 1788359947,
+  "source": "organizer-site",
+  "startDate": "2026-11-27",
+  "endDate": "2026-11-29"
+ },
+ {
+  "id": "f33bdb4b-b1e4-4858-8ade-32174e2b425e",
+  "company_name": "GitHub",
+  "title": "GitHub Game Off 2026 — Nov 1 – Dec 1, 2026 (Month-Long Game Jam; Registration Open)",
+  "url": "https://itch.io/jam/game-off-2026",
+  "locations": [
+   "Online"
+  ],
+  "format": "Virtual",
+  "prize": "TBA",
+  "state": "open",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1788361635,
+  "date_updated": 1788361635,
+  "source": "organizer-site",
+  "startDate": "2026-11-01",
+  "endDate": "2026-12-01"
+ },
+ {
+  "id": "9cce61d7-2a8c-4731-bdcc-f5668c547084",
+  "company_name": "Purdue",
+  "title": "BoilerMake XIV — Jan 22–24, 2027 (Student Hackathon; Interest Form Open)",
+  "url": "https://boilermake.org/",
+  "locations": [
+   "West Lafayette, IN"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1788359947,
+  "date_updated": 1788359947,
+  "source": "organizer-site",
+  "startDate": "2027-01-22",
+  "endDate": "2027-01-24"
+ },
+ {
+  "id": "ef2df261-e297-44e7-b360-2d450ad1b4fe",
+  "company_name": "Stanford",
+  "title": "TreeHacks 2027 — Feb 12–14, 2027",
+  "url": "https://treehacks.com/",
+  "locations": [
+   "Stanford, CA"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "open",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1790279977,
+  "date_updated": 1790279977,
+  "source": "organizer-site",
+  "startDate": "2027-02-12",
+  "endDate": "2027-02-14"
+ },
+ {
+  "id": "f8864fe6-774a-4c97-b3b2-e901b4656de9",
+  "company_name": "Dev3pack (Solana)",
+  "title": "Dev3pack Global Hackathon — Nov 27–29, 2026",
+  "url": "https://hack.dev3pack.xyz/",
+  "locations": [
+   "Online"
+  ],
+  "format": "Virtual",
+  "prize": "TBA",
+  "state": "open",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1790290336,
+  "date_updated": 1790290336,
+  "source": "linkedin",
+  "startDate": "2026-11-27",
+  "endDate": "2026-11-29"
+ },
+ {
+  "id": "5c02aeb4-e812-4535-af24-d11b35f44d40",
+  "company_name": "Hack@Brown",
+  "title": "Hack@Brown 2027 (Student Hackathon; Applications Coming Soon)",
+  "url": "https://hackatbrown.org/",
+  "locations": [
+   "Providence, RI"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1783726800,
+  "date_updated": 1788292416,
+  "source": "ChimdumebiNebolisa",
+  "startDate": "2027-02-06",
+  "endDate": "2027-02-07"
+ },
+ {
+  "id": "d0a43c22-5436-5113-947d-6ea4ecc7323b",
+  "company_name": "HackIllinois",
+  "title": "HackIllinois 2027 (Student Hackathon; Next Cycle Not Yet Posted)",
+  "url": "https://www.hackillinois.org/",
+  "locations": [
+   "Urbana-Champaign, IL"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1786579817,
+  "date_updated": 1788292416,
+  "source": "Mataimvcb",
+  "startDate": "2027-02-26",
+  "endDate": "2027-02-28"
+ },
+ {
+  "company_name": "Hackville",
+  "title": "Hackville (College Hackathon; Interest Form Open for 2027)",
+  "url": "https://hackville.io/",
+  "locations": [
+   "Mississauga, ON"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "source": "srirae",
+  "date_posted": 1784608764,
+  "date_updated": 1788292416,
+  "id": "17b7421b-8007-46ef-833d-22e18d86ee93",
+  "startDate": "2027-01-22",
+  "endDate": "2027-01-24"
+ },
+ {
+  "company_name": "ElleHacks",
+  "title": "ElleHacks 2027 (Student Hackathon; Date TBA; Applications Not Yet Open)",
+  "url": "https://ellehacks.com",
+  "locations": [
+   "Toronto, ON"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "source": "srirae",
+  "date_posted": 1784609190,
+  "date_updated": 1784660238,
+  "id": "3ba46880-510b-424f-8d97-c441cd6c28b9"
+ },
+ {
+  "id": "f24a6927-f19d-462f-b78f-add1f892010f",
+  "company_name": "UCLA",
+  "title": "LA Hacks (Student Hackathon; Next Event Mid-April 2027)",
+  "url": "https://lahacks.com/",
+  "locations": [
+   "Los Angeles, CA"
+  ],
+  "format": "In-Person",
+  "prize": "$60K in prizes",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1782518400,
+  "date_updated": 1782518400,
+  "source": "Jose-Gael-Cruz-Lopez"
+ },
+ {
+  "id": "af1e3755-6040-4c3b-adac-b27c948a692f",
+  "company_name": "Arcangel",
+  "title": "Arcangel AI: $1,000,000 IP-A-THON (Early Access; Approval Required)",
+  "url": "https://luma.com/98z2mych",
+  "locations": [
+   "TBA"
+  ],
+  "format": "In-Person",
+  "prize": "$1,000,000",
+  "state": "open",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1782749100,
+  "date_updated": 1788292416,
+  "source": "Jose-Gael-Cruz-Lopez",
+  "startDate": "2027-03-06",
+  "endDate": "2027-03-07"
+ },
+ {
+  "id": "1650917d-fa1c-4dee-930a-f606076e3787",
+  "company_name": "DevNetwork",
+  "title": "DeveloperWeek 2027 Hackathon — Jan 25 – Feb 11, 2027",
+  "url": "https://developerweek-2027-hackathon.devpost.com/",
+  "locations": [
+   "Santa Clara, CA",
+   "Online"
+  ],
+  "format": "Hybrid",
+  "prize": "$12,500",
+  "state": "open",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1788334443,
+  "date_updated": 1788334443,
+  "source": "devpost",
+  "startDate": "2027-01-25",
+  "endDate": "2027-02-11"
+ },
+ {
+  "id": "b01f2b94-5dcc-423d-827a-c634581ca5dc",
+  "company_name": "Clemson University",
+  "title": "CUhackit 2027 — Feb 20–21, 2027 (Student Hackathon; Interest Form Open)",
+  "url": "https://cuhack.it/",
+  "locations": [
+   "Clemson, SC"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "opens_soon",
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1788332772,
+  "date_updated": 1788332772,
+  "source": "mlh",
+  "startDate": "2027-02-20",
+  "endDate": "2027-02-21"
+ },
+ {
+  "id": "1512bb18-d14c-4f93-92d4-11d7a5308f8d",
+  "company_name": "804 Hacks",
+  "title": "804 Hacks 2026 — Oct 18, 2026 (Student Hackathon, Ages 13–18; Registration Open)",
+  "url": "https://www.804hacks.org/",
+  "locations": [
+   "Richmond, VA"
+  ],
+  "format": "In-Person",
+  "prize": "$4,000+ in prizes",
+  "state": "closed",
+  "active": false,
+  "is_visible": true,
+  "date_posted": 1788359947,
+  "date_updated": 1792438852,
+  "source": "hackclub",
+  "startDate": "2026-10-18",
+  "endDate": "2026-10-18",
+  "date_closed": "2026-10-19",
+  "archive_note": "Auto-archived 2026-10-19 — event ended 2026-10-18"
+ },
+ {
+  "id": "e49d7891-e6ae-4ecd-83dc-9a9404d8ee05",
+  "company_name": "ACM at NC State",
+  "title": "WolfHacks 2026 — Oct 3–4, 2026 (Student Hackathon; Registration Open)",
+  "url": "https://wolfhacks.org/",
+  "locations": [
+   "Raleigh, NC"
+  ],
+  "format": "In-Person",
+  "prize": "TBA",
+  "state": "closed",
+  "active": false,
+  "is_visible": true,
+  "date_posted": 1788332772,
+  "date_updated": 1791235414,
+  "source": "mlh",
+  "startDate": "2026-10-03",
+  "endDate": "2026-10-04",
+  "date_closed": "2026-10-05",
+  "archive_note": "Auto-archived 2026-10-05 — event ended 2026-10-04"
+ }
+]
