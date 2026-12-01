@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "hackhq:2b690c43-980f-4f0e-9bba-5df83de17e4a",
+      "title": "12th CASSINI Hackathon: EU Space for Peace and Resilience",
+      "organizer": "EU Space Programme (EUSPA)",
+      "url": "https://www.cassini.eu/hackathons/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.cassini.eu/hackathons/",
+          "source_id": "2b690c43-980f-4f0e-9bba-5df83de17e4a"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-11-27T00:00:00Z",
+        "ends_at": "2026-11-29T23:59:59Z"
+      },
+      "prize": {
+        "amount_original": 9000.0,
+        "currency": "EUR",
+        "cash": "unknown",
+        "note": "€9,000 in prizes"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "space"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-11-30T12:47:29Z",
+      "content_hash": "73bd721f7ceecf7a84792c79617846b4"
+    },
+    {
+      "id": "hackhq:f8864fe6-774a-4c97-b3b2-e901b4656de9",
+      "title": "Dev3pack Global Hackathon",
+      "organizer": "Dev3pack (Solana)",
+      "url": "https://hack.dev3pack.xyz/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hack.dev3pack.xyz/",
+          "source_id": "f8864fe6-774a-4c97-b3b2-e901b4656de9"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-11-27T00:00:00Z",
+        "ends_at": "2026-11-29T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-11-30T12:47:29Z",
+      "content_hash": "bc3a3c47c02bf97c61cfdffc9d8c29eb"
+    },
+    {
+      "id": "hackhq:6870ec4c-c132-4aa3-ba8d-043102557443",
+      "title": "hackaTUM 2026",
+      "organizer": "Technical University of Munich",
+      "url": "https://hack.tum.de/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hack.tum.de/",
+          "source_id": "6870ec4c-c132-4aa3-ba8d-043102557443"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Munich",
+        "country": "DE"
+      },
+      "dates": {
+        "starts_at": "2026-11-27T00:00:00Z",
+        "ends_at": "2026-11-29T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "students"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "Student Hackathon"
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-11-30T12:47:29Z",
+      "content_hash": "d1d439dfd1428fe66ee273f14afd40ba"
+    }
+  ]
+}
