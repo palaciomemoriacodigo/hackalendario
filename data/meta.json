@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-01T23:49:52Z",
-  "active": 34,
-  "added": 0,
-  "archived": 3,
+  "last_run": "2026-12-03T04:58:59Z",
+  "active": 41,
+  "added": 8,
+  "archived": 1,
   "withdrawn": 0,
   "curated": 5,
   "curated_finished": [],
@@ -11,12 +11,12 @@
   "sources": {
     "dev-events": {
       "status": "ok",
-      "collected": 10,
+      "collected": 18,
       "skipped": []
     },
     "hackhq": {
       "status": "ok",
-      "collected": 20,
+      "collected": 19,
       "skipped": []
     }
   }

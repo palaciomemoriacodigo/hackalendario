@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T23:49:52Z",
-  "count": 34,
+  "generated_at": "2026-12-03T04:58:59Z",
+  "count": 41,
   "events": [
     {
       "id": "curated:alchemistry-blind-challenge-2027",
@@ -63,55 +63,8 @@
         "Molecular Simulation"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "5fb568d46de69dc788b1c944a2725334"
-    },
-    {
-      "id": "hackhq:f33bdb4b-b1e4-4858-8ade-32174e2b425e",
-      "title": "GitHub Game Off 2026",
-      "organizer": "GitHub",
-      "url": "https://itch.io/jam/game-off-2026",
-      "sources": [
-        {
-          "name": "hackhq",
-          "url": "https://itch.io/jam/game-off-2026",
-          "source_id": "f33bdb4b-b1e4-4858-8ade-32174e2b425e"
-        }
-      ],
-      "type": "hackathon",
-      "format": "online",
-      "location": {},
-      "dates": {
-        "starts_at": "2026-11-01T00:00:00Z",
-        "ends_at": "2026-12-01T23:59:59Z"
-      },
-      "prize": {
-        "cash": "unknown"
-      },
-      "cost": {
-        "entry_fee": {
-          "status": "unknown"
-        },
-        "paid_requirements_status": "unknown",
-        "paid_requirements": []
-      },
-      "eligibility": {
-        "audiences": [],
-        "countries_allowed": [],
-        "countries_excluded": []
-      },
-      "team": {
-        "solo_allowed": "unknown"
-      },
-      "beginner_friendly": "unknown",
-      "registration": "unknown",
-      "themes": [],
-      "tech": [],
-      "languages": [],
-      "source_tags": [],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
-      "content_hash": "8abe70a4e5bb4599eecdb7eec4449c89"
     },
     {
       "id": "hackhq:0721f95a-5fce-445a-8b03-121c98979b19",
@@ -160,7 +113,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "a49b28d6e2b2b8601ef3ff4e893d2223"
     },
     {
@@ -220,7 +173,7 @@
         "Tech"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "2eeca0eafe2115d6bc57758457135881"
     },
     {
@@ -272,7 +225,7 @@
         "Startup"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "dc09078c4e3862d8de774e6b18d3a235"
     },
     {
@@ -326,8 +279,60 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "644da5de52150253bad2c7c2c5f81959"
+    },
+    {
+      "id": "dev-events:anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo",
+      "title": "Anthropic x Microsoft x Durable Intelligence",
+      "url": "https://dev.events/conferences/anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo",
+          "source_id": "anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Mountain View",
+        "country": "US",
+        "continent": "NA"
+      },
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Microsoft"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "0ef34f33365b03692febbe14b36e6c39"
     },
     {
       "id": "dev-events:grain-zap-global-innovation-challenge-2026-4xlavo1f",
@@ -388,8 +393,166 @@
         "Tech"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "d665c5f4c527a3a591ba2cc3e336bb4c"
+    },
+    {
+      "id": "dev-events:merry-shipmas-bengaluru-mr6iso9k",
+      "title": "Merry Shipmas Bengaluru",
+      "url": "https://dev.events/conferences/merry-shipmas-bengaluru-mr6iso9k",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-bengaluru-mr6iso9k",
+          "source_id": "merry-shipmas-bengaluru-mr6iso9k"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Bengaluru",
+        "country": "IN",
+        "continent": "AS"
+      },
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "1190514d344c5a45b849743374721ce0"
+    },
+    {
+      "id": "dev-events:merry-shipmas-san-francisco-wmxwy58l",
+      "title": "Merry Shipmas · San Francisco",
+      "url": "https://dev.events/conferences/merry-shipmas-san-francisco-wmxwy58l",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-san-francisco-wmxwy58l",
+          "source_id": "merry-shipmas-san-francisco-wmxwy58l"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "San Francisco",
+        "country": "US",
+        "continent": "NA"
+      },
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "fb8f15539f2340a79f85a1a988ac3848"
+    },
+    {
+      "id": "dev-events:merry-shipmas-online-ua4jd8lw",
+      "title": "Merry Shipmas Online",
+      "url": "https://dev.events/conferences/merry-shipmas-online-ua4jd8lw",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-online-ua4jd8lw",
+          "source_id": "merry-shipmas-online-ua4jd8lw"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-13T00:00:00Z",
+        "ends_at": "2026-12-13T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "073571e39b642866821ee758a7206f77"
     },
     {
       "id": "dev-events:apex-online-hackathon-2026-durj-yzz",
@@ -446,8 +609,168 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "a2990621406a1d1b4ddf0ea547de6086"
+    },
+    {
+      "id": "dev-events:merry-shipmas-new-york-e5e16nbh",
+      "title": "Merry Shipmas New York",
+      "url": "https://dev.events/conferences/merry-shipmas-new-york-e5e16nbh",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-new-york-e5e16nbh",
+          "source_id": "merry-shipmas-new-york-e5e16nbh"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "New York",
+        "country": "US",
+        "continent": "NA"
+      },
+      "dates": {
+        "starts_at": "2026-12-14T00:00:00Z",
+        "ends_at": "2026-12-14T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "0d76b1f19e9a3048ba7cafc7e56a7803"
+    },
+    {
+      "id": "dev-events:hackathon-sao-paulo-ecobdwa4",
+      "title": "Hackathon São Paulo",
+      "url": "https://dev.events/conferences/hackathon-sao-paulo-ecobdwa4",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/hackathon-sao-paulo-ecobdwa4",
+          "source_id": "hackathon-sao-paulo-ecobdwa4"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Sao Paulo",
+        "country": "BR",
+        "continent": "SA"
+      },
+      "dates": {
+        "starts_at": "2026-12-16T00:00:00Z",
+        "ends_at": "2026-12-16T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Tech"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "4c7c5d0241d1aa13a5e236d77646a545"
+    },
+    {
+      "id": "dev-events:merry-shipmas-london-spq93je6",
+      "title": "Merry Shipmas London",
+      "url": "https://dev.events/conferences/merry-shipmas-london-spq93je6",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-london-spq93je6",
+          "source_id": "merry-shipmas-london-spq93je6"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "London",
+        "country": "GB",
+        "continent": "EU"
+      },
+      "dates": {
+        "starts_at": "2026-12-18T00:00:00Z",
+        "ends_at": "2026-12-18T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "a199deb23059c732ddfcdd8467d0de26"
     },
     {
       "id": "dev-events:scaleforge-national-ai-hackathon-u8u3bcg1",
@@ -500,7 +823,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "36b77cafa1dc11c0ed678546d79ddb65"
     },
     {
@@ -570,7 +893,7 @@
         "Health"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "40f08463d147b219e844d98c2c6d25ec"
     },
     {
@@ -631,7 +954,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "52f37abe6a0d2f5d85c630944595ad47"
     },
     {
@@ -685,7 +1008,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "e787418c2abb7430a77b7ae73a9459cf"
     },
     {
@@ -739,7 +1062,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "0c0337f7ee1cf3e9425107796e685861"
     },
     {
@@ -793,7 +1116,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "2435d114ba08acde3cda846d0b7df6c7"
     },
     {
@@ -852,7 +1175,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "5c5fd1f9f0cb29ae2883519677a2fe25"
     },
     {
@@ -910,7 +1233,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "61c31a5fcc583fa73883e37385bac12f"
     },
     {
@@ -969,7 +1292,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "c19f9cbc4861b39ef624da1122a48fb1"
     },
     {
@@ -1023,7 +1346,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "cb841d51c92fefdbbcfc15e122cf25c8"
     },
     {
@@ -1082,8 +1405,62 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "bca51b726a40ffdea682a05b0ae113f5"
+    },
+    {
+      "id": "dev-events:asu-video-to-embodied-ai-hackathon-gnamd3tv",
+      "title": "ASU Video to Embodied AI Hackathon",
+      "url": "https://dev.events/conferences/asu-video-to-embodied-ai-hackathon-gnamd3tv",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/asu-video-to-embodied-ai-hackathon-gnamd3tv",
+          "source_id": "asu-video-to-embodied-ai-hackathon-gnamd3tv"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Tempe",
+        "country": "US",
+        "continent": "NA"
+      },
+      "dates": {
+        "starts_at": "2027-01-30T00:00:00Z",
+        "ends_at": "2027-01-30T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-03T04:58:59Z",
+      "content_hash": "7381cdc9036c077aed4f39c29b79e6c8"
     },
     {
       "id": "hackhq:5c02aeb4-e812-4535-af24-d11b35f44d40",
@@ -1136,7 +1513,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "fa375a31a2042a0e8441d699624559e4"
     },
     {
@@ -1196,7 +1573,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "7ff8bc43d68576c09abb9adcd30f5c7f"
     },
     {
@@ -1254,7 +1631,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "c6ca2fffe1948c69bd9fd4596f91b840"
     },
     {
@@ -1312,7 +1689,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "a73ad472079563d22ea7770184ddba63"
     },
     {
@@ -1370,7 +1747,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "734c49eeb14f2ca08cc0cb97b1e0aaf8"
     },
     {
@@ -1424,7 +1801,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "43c1b21bf1fc7b6769f7226b6f05ca2c"
     },
     {
@@ -1488,7 +1865,7 @@
         "open source"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "2ab4433d0dcc523c193a711dcab36a4c"
     },
     {
@@ -1553,7 +1930,7 @@
         "Data Science"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "05d861489617a3388d0f772c92cc87cc"
     },
     {
@@ -1611,7 +1988,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "0b93ee422dab681ae177dd148a86da2e"
     },
     {
@@ -1669,7 +2046,7 @@
         "Data Science"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "680e80512b8403b14de9ea2216e82229"
     },
     {
@@ -1720,7 +2097,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "fafa789b3caab1065ed35dfde6d8ae48"
     },
     {
@@ -1771,7 +2148,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "4888c4fab4307dfd186dc8f956c08980"
     },
     {
@@ -1830,7 +2207,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "5e23f965865a90458b7d510ef484c2d1"
     },
     {
@@ -1887,7 +2264,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "3aeeb001532334e19463e059392a60be"
     },
     {
@@ -1938,7 +2315,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-01T23:49:52Z",
+      "last_seen": "2026-12-03T04:58:59Z",
       "content_hash": "2487a7da890bd6bb5ab5ac9a99101afd"
     }
   ]
