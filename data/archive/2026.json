@@ -199,6 +199,66 @@
       "first_seen": "2026-11-30T12:27:57Z",
       "last_seen": "2026-12-01T23:49:52Z",
       "content_hash": "8abe70a4e5bb4599eecdb7eec4449c89"
+    },
+    {
+      "id": "dev-events:commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft",
+      "title": "Commit Athens 2: a free evening hackathon in Athens",
+      "url": "https://dev.events/conferences/commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft",
+          "source_id": "commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Athens",
+        "country": "GR",
+        "continent": "EU"
+      },
+      "dates": {
+        "starts_at": "2026-12-04T00:00:00Z",
+        "ends_at": "2026-12-04T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "free"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "students"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "For students in Athens; under 18 should ask the organisers first"
+      },
+      "team": {
+        "solo_allowed": "yes",
+        "max_size": 5
+      },
+      "beginner_friendly": "yes",
+      "registration": "unknown",
+      "verified": {
+        "checked": "2026-11-29",
+        "url": "https://commitathens.com/hackathon-athens"
+      },
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Tech"
+      ],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-04T05:55:25Z",
+      "content_hash": "2eeca0eafe2115d6bc57758457135881"
     }
   ]
 }
