@@ -259,6 +259,60 @@
       "first_seen": "2026-11-30T12:27:57Z",
       "last_seen": "2026-12-04T05:55:25Z",
       "content_hash": "2eeca0eafe2115d6bc57758457135881"
+    },
+    {
+      "id": "dev-events:hsk-chain-horizon-hackathon-seoul-2026-mncaimur",
+      "title": "HSK Chain Horizon Hackathon Seoul 2026",
+      "url": "https://dev.events/conferences/hsk-chain-horizon-hackathon-seoul-2026-mncaimur",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/hsk-chain-horizon-hackathon-seoul-2026-mncaimur",
+          "source_id": "hsk-chain-horizon-hackathon-seoul-2026-mncaimur"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Seoul",
+        "country": "KR",
+        "continent": "AS"
+      },
+      "dates": {
+        "starts_at": "2026-12-05T00:00:00Z",
+        "ends_at": "2026-12-05T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-05T14:19:15Z",
+      "content_hash": "644da5de52150253bad2c7c2c5f81959"
     }
   ]
 }

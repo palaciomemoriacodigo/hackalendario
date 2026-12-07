@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:23:17Z",
-  "count": 42,
+  "generated_at": "2026-12-07T16:57:12Z",
+  "count": 44,
   "events": [
     {
       "id": "curated:alchemistry-blind-challenge-2027",
@@ -63,7 +63,7 @@
         "Molecular Simulation"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "5fb568d46de69dc788b1c944a2725334"
     },
     {
@@ -113,7 +113,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "a49b28d6e2b2b8601ef3ff4e893d2223"
     },
     {
@@ -169,26 +169,22 @@
       "content_hash": "dc09078c4e3862d8de774e6b18d3a235"
     },
     {
-      "id": "dev-events:hsk-chain-horizon-hackathon-seoul-2026-mncaimur",
-      "title": "HSK Chain Horizon Hackathon Seoul 2026",
-      "url": "https://dev.events/conferences/hsk-chain-horizon-hackathon-seoul-2026-mncaimur",
+      "id": "dev-events:gin-issue-queue-sprint-6i0xirsf",
+      "title": "Gin issue queue sprint",
+      "url": "https://dev.events/conferences/gin-issue-queue-sprint-6i0xirsf",
       "sources": [
         {
           "name": "dev-events",
-          "url": "https://dev.events/conferences/hsk-chain-horizon-hackathon-seoul-2026-mncaimur",
-          "source_id": "hsk-chain-horizon-hackathon-seoul-2026-mncaimur"
+          "url": "https://dev.events/conferences/gin-issue-queue-sprint-6i0xirsf",
+          "source_id": "gin-issue-queue-sprint-6i0xirsf"
         }
       ],
       "type": "hackathon",
-      "format": "in_person",
-      "location": {
-        "city": "Seoul",
-        "country": "KR",
-        "continent": "AS"
-      },
+      "format": "online",
+      "location": {},
       "dates": {
-        "starts_at": "2026-12-05T00:00:00Z",
-        "ends_at": "2026-12-05T23:59:59Z"
+        "starts_at": "2026-12-09T00:00:00Z",
+        "ends_at": "2026-12-09T23:59:59Z"
       },
       "prize": {
         "cash": "unknown"
@@ -210,17 +206,15 @@
       },
       "beginner_friendly": "unknown",
       "registration": "unknown",
-      "themes": [
-        "ai-ml"
-      ],
+      "themes": [],
       "tech": [],
       "languages": [],
       "source_tags": [
-        "Artificial Intelligence (AI)"
+        "Drupal"
       ],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-05T14:19:15Z",
-      "content_hash": "644da5de52150253bad2c7c2c5f81959"
+      "first_seen": "2026-12-07T16:57:12Z",
+      "last_seen": "2026-12-07T16:57:12Z",
+      "content_hash": "8688d45b5e1f45486750eed550b510e0"
     },
     {
       "id": "dev-events:forgis-x-nvidia-physical-ai-hackathon-iguoflir",
@@ -273,7 +267,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-04T05:55:25Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "20adc126c90dbd8cd98eb1f0fea1cd69"
     },
     {
@@ -325,7 +319,7 @@
         "Microsoft"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "0ef34f33365b03692febbe14b36e6c39"
     },
     {
@@ -387,8 +381,56 @@
         "Tech"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "d665c5f4c527a3a591ba2cc3e336bb4c"
+    },
+    {
+      "id": "dev-events:keep-alive-12-12-0f8o8bd",
+      "title": "Keep-alive 12.12",
+      "url": "https://dev.events/conferences/keep-alive-12-12-0f8o8bd",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/keep-alive-12-12-0f8o8bd",
+          "source_id": "keep-alive-12-12-0f8o8bd"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Full-stack"
+      ],
+      "first_seen": "2026-12-07T16:57:12Z",
+      "last_seen": "2026-12-07T16:57:12Z",
+      "content_hash": "84e04c1d9a70fdb4bee199f902b8d654"
     },
     {
       "id": "dev-events:merry-shipmas-bengaluru-mr6iso9k",
@@ -441,7 +483,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "1190514d344c5a45b849743374721ce0"
     },
     {
@@ -495,7 +537,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "fb8f15539f2340a79f85a1a988ac3848"
     },
     {
@@ -545,7 +587,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "073571e39b642866821ee758a7206f77"
     },
     {
@@ -603,7 +645,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "a2990621406a1d1b4ddf0ea547de6086"
     },
     {
@@ -657,7 +699,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "0d76b1f19e9a3048ba7cafc7e56a7803"
     },
     {
@@ -709,7 +751,7 @@
         "Tech"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "4c7c5d0241d1aa13a5e236d77646a545"
     },
     {
@@ -763,7 +805,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "a199deb23059c732ddfcdd8467d0de26"
     },
     {
@@ -817,7 +859,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "36b77cafa1dc11c0ed678546d79ddb65"
     },
     {
@@ -887,8 +929,58 @@
         "Health"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "40f08463d147b219e844d98c2c6d25ec"
+    },
+    {
+      "id": "dev-events:callin-io-hackathon-1-0qznrph2",
+      "title": "Callin.io Hackathon #1",
+      "url": "https://dev.events/conferences/callin-io-hackathon-1-0qznrph2",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/callin-io-hackathon-1-0qznrph2",
+          "source_id": "callin-io-hackathon-1-0qznrph2"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2027-01-08T00:00:00Z",
+        "ends_at": "2027-01-10T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-07T16:57:12Z",
+      "last_seen": "2026-12-07T16:57:12Z",
+      "content_hash": "12b047c7d3d8d0c251ebb54b178e4d96"
     },
     {
       "id": "hackhq:8dd82be1-13a4-4651-b89d-36ba8ae35d5f",
@@ -948,7 +1040,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "52f37abe6a0d2f5d85c630944595ad47"
     },
     {
@@ -1002,7 +1094,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "e787418c2abb7430a77b7ae73a9459cf"
     },
     {
@@ -1056,7 +1148,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "0c0337f7ee1cf3e9425107796e685861"
     },
     {
@@ -1110,7 +1202,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "2435d114ba08acde3cda846d0b7df6c7"
     },
     {
@@ -1169,7 +1261,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "5c5fd1f9f0cb29ae2883519677a2fe25"
     },
     {
@@ -1227,7 +1319,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "61c31a5fcc583fa73883e37385bac12f"
     },
     {
@@ -1286,7 +1378,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "c19f9cbc4861b39ef624da1122a48fb1"
     },
     {
@@ -1340,7 +1432,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "cb841d51c92fefdbbcfc15e122cf25c8"
     },
     {
@@ -1399,7 +1491,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "bca51b726a40ffdea682a05b0ae113f5"
     },
     {
@@ -1447,7 +1539,7 @@
         "Tech"
       ],
       "first_seen": "2026-12-04T05:55:25Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "04c21cf9d404295c8f3193f292aae1f8"
     },
     {
@@ -1501,7 +1593,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "7381cdc9036c077aed4f39c29b79e6c8"
     },
     {
@@ -1555,7 +1647,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "fa375a31a2042a0e8441d699624559e4"
     },
     {
@@ -1615,7 +1707,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "7ff8bc43d68576c09abb9adcd30f5c7f"
     },
     {
@@ -1673,7 +1765,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "c6ca2fffe1948c69bd9fd4596f91b840"
     },
     {
@@ -1731,7 +1823,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "a73ad472079563d22ea7770184ddba63"
     },
     {
@@ -1789,7 +1881,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "734c49eeb14f2ca08cc0cb97b1e0aaf8"
     },
     {
@@ -1843,7 +1935,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "43c1b21bf1fc7b6769f7226b6f05ca2c"
     },
     {
@@ -1907,7 +1999,7 @@
         "open source"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "2ab4433d0dcc523c193a711dcab36a4c"
     },
     {
@@ -1972,7 +2064,7 @@
         "Data Science"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "05d861489617a3388d0f772c92cc87cc"
     },
     {
@@ -2030,7 +2122,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "0b93ee422dab681ae177dd148a86da2e"
     },
     {
@@ -2088,7 +2180,7 @@
         "Data Science"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "680e80512b8403b14de9ea2216e82229"
     },
     {
@@ -2139,7 +2231,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "fafa789b3caab1065ed35dfde6d8ae48"
     },
     {
@@ -2190,7 +2282,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "4888c4fab4307dfd186dc8f956c08980"
     },
     {
@@ -2249,7 +2341,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "5e23f965865a90458b7d510ef484c2d1"
     },
     {
@@ -2306,7 +2398,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "3aeeb001532334e19463e059392a60be"
     },
     {
@@ -2357,7 +2449,7 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-06T14:23:17Z",
+      "last_seen": "2026-12-07T16:57:12Z",
       "content_hash": "2487a7da890bd6bb5ab5ac9a99101afd"
     }
   ]
