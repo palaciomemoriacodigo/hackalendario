@@ -313,6 +313,108 @@
       "first_seen": "2026-11-30T12:27:57Z",
       "last_seen": "2026-12-05T14:19:15Z",
       "content_hash": "644da5de52150253bad2c7c2c5f81959"
+    },
+    {
+      "id": "hackhq:0721f95a-5fce-445a-8b03-121c98979b19",
+      "title": "Homingo Hackathon 2026",
+      "organizer": "Homingo",
+      "url": "https://hackathon.homingo.co.in/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hackathon.homingo.co.in/",
+          "source_id": "0721f95a-5fce-445a-8b03-121c98979b19"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-11-21T00:00:00Z",
+        "ends_at": "2026-12-06T23:59:59Z"
+      },
+      "prize": {
+        "amount_original": 5000.0,
+        "currency": "INR",
+        "cash": "unknown",
+        "note": "₹5,000"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-07T16:57:12Z",
+      "content_hash": "a49b28d6e2b2b8601ef3ff4e893d2223"
+    },
+    {
+      "id": "dev-events:start-hack-league-zurich-lte42928",
+      "title": "START Hack League Zurich",
+      "url": "https://dev.events/conferences/start-hack-league-zurich-lte42928",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/start-hack-league-zurich-lte42928",
+          "source_id": "start-hack-league-zurich-lte42928"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Zurich",
+        "country": "CH",
+        "continent": "EU"
+      },
+      "dates": {
+        "starts_at": "2026-12-04T00:00:00Z",
+        "ends_at": "2026-12-06T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Startup"
+      ],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-04T05:55:25Z",
+      "content_hash": "dc09078c4e3862d8de774e6b18d3a235"
     }
   ]
 }
