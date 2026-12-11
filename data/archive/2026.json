@@ -415,6 +415,54 @@
       "first_seen": "2026-11-30T12:27:57Z",
       "last_seen": "2026-12-04T05:55:25Z",
       "content_hash": "dc09078c4e3862d8de774e6b18d3a235"
+    },
+    {
+      "id": "dev-events:gin-issue-queue-sprint-6i0xirsf",
+      "title": "Gin issue queue sprint",
+      "url": "https://dev.events/conferences/gin-issue-queue-sprint-6i0xirsf",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/gin-issue-queue-sprint-6i0xirsf",
+          "source_id": "gin-issue-queue-sprint-6i0xirsf"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-09T00:00:00Z",
+        "ends_at": "2026-12-09T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Drupal"
+      ],
+      "first_seen": "2026-12-07T16:57:12Z",
+      "last_seen": "2026-12-09T18:55:35Z",
+      "content_hash": "8688d45b5e1f45486750eed550b510e0"
     }
   ]
 }
