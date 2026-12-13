@@ -1,8 +1,59 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T20:42:49Z",
-  "count": 42,
+  "generated_at": "2026-12-13T19:54:47Z",
+  "count": 90,
   "events": [
+    {
+      "id": "hackhq:a95d417b-2c83-4f6e-91b2-84e39a50c7d6",
+      "title": "YAI Singapore",
+      "organizer": "Youth and Children Education Society (YCESS)",
+      "url": "https://yai.sg/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://yai.sg/",
+          "source_id": "a95d417b-2c83-4f6e-91b2-84e39a50c7d6"
+        }
+      ],
+      "type": "hackathon",
+      "format": "hybrid",
+      "location": {
+        "city": "Singapore"
+      },
+      "dates": {
+        "registration_deadline": "2027-01-02T23:59:59Z",
+        "starts_at": "2026-10-19T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown",
+        "note": "S$35,550 + partner prizes"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "600af20181e78735e8d51240b68c58d6"
+    },
     {
       "id": "curated:alchemistry-blind-challenge-2027",
       "title": "Alchemistry Blind Challenge 2027",
@@ -63,8 +114,112 @@
         "Molecular Simulation"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "5fb568d46de69dc788b1c944a2725334"
+    },
+    {
+      "id": "hackhq:904f862b-6764-4889-9d2e-b38a89fa98f4",
+      "title": "Ultimate AI Game Hackathon",
+      "organizer": "Starfield Labs",
+      "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+          "source_id": "904f862b-6764-4889-9d2e-b38a89fa98f4"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-11-30T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown",
+        "note": "PS5 Pro + GTA VI for every member of the winning team"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "0cd91a82cf6a40e1a98b7b682ff38dbc"
+    },
+    {
+      "id": "hackhq:c847d36a-03b9-4b2e-8e3a-47d19f8a02b1",
+      "title": "Starlight Arena",
+      "organizer": "Parsewave",
+      "url": "https://compete.parsewave.ai/starlight-arena/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://compete.parsewave.ai/starlight-arena/",
+          "source_id": "c847d36a-03b9-4b2e-8e3a-47d19f8a02b1"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {
+        "city": "Global"
+      },
+      "dates": {
+        "registration_deadline": "2026-12-16T23:59:59Z",
+        "starts_at": "2026-12-09T00:00:00Z",
+        "ends_at": "2026-12-16T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 17000.0,
+        "amount_original": 17000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$17,000 round / $50,000 season"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "854e3cde82b1e2626ff91bb5f8201bbb"
     },
     {
       "id": "dev-events:forgis-x-nvidia-physical-ai-hackathon-iguoflir",
@@ -283,6 +438,57 @@
       "content_hash": "84e04c1d9a70fdb4bee199f902b8d654"
     },
     {
+      "id": "hackhq:9b525552-9190-4ae5-bd4f-22b527a1dda1",
+      "title": "Merry Shipmas",
+      "organizer": "NERDCONF",
+      "url": "https://merryshipmas.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://merryshipmas.com/",
+          "source_id": "9b525552-9190-4ae5-bd4f-22b527a1dda1"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-19T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 10000.0,
+        "amount_original": 10000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$10,000 in prizes across event"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "49260b68adec59cc5ee14121d5b46ce7"
+    },
+    {
       "id": "dev-events:merry-shipmas-bengaluru-mr6iso9k",
       "title": "Merry Shipmas Bengaluru",
       "url": "https://dev.events/conferences/merry-shipmas-bengaluru-mr6iso9k",
@@ -437,7 +643,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "073571e39b642866821ee758a7206f77"
     },
     {
@@ -495,7 +701,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "a2990621406a1d1b4ddf0ea547de6086"
     },
     {
@@ -549,7 +755,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "0d76b1f19e9a3048ba7cafc7e56a7803"
     },
     {
@@ -601,8 +807,58 @@
         "Tech"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "4c7c5d0241d1aa13a5e236d77646a545"
+    },
+    {
+      "id": "hackhq:d9064f6d-56a1-4d95-be59-87b68b0dac0e",
+      "title": "Winter Hacks | Bharat Builds Tour",
+      "organizer": "WeMakeDevs",
+      "url": "https://www.wemakedevs.org/aws/winter",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.wemakedevs.org/aws/winter",
+          "source_id": "d9064f6d-56a1-4d95-be59-87b68b0dac0e"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-17T00:00:00Z",
+        "ends_at": "2026-12-20T23:59:59Z"
+      },
+      "prize": {
+        "amount_original": 10.0,
+        "currency": "INR",
+        "cash": "unknown",
+        "note": "₹10 lakh in AWS credits"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "8f92cb188bde203e46c0f7ae35084622"
     },
     {
       "id": "dev-events:merry-shipmas-london-spq93je6",
@@ -655,7 +911,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "a199deb23059c732ddfcdd8467d0de26"
     },
     {
@@ -709,7 +965,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "36b77cafa1dc11c0ed678546d79ddb65"
     },
     {
@@ -779,7 +1035,7 @@
         "Health"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "40f08463d147b219e844d98c2c6d25ec"
     },
     {
@@ -829,8 +1085,110 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-07T16:57:12Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "12b047c7d3d8d0c251ebb54b178e4d96"
+    },
+    {
+      "id": "hackhq:86926efe-93b1-446e-b98f-dfe7e6ff5969",
+      "title": "Hack Canada 2027",
+      "organizer": "Hack Canada",
+      "url": "https://hackcanada.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hackcanada.org/",
+          "source_id": "86926efe-93b1-446e-b98f-dfe7e6ff5969"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Toronto",
+        "region": "ON",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-01-08T00:00:00Z",
+        "ends_at": "2027-01-10T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "0b8ddb4985740cee43b974f4c700701a"
+    },
+    {
+      "id": "hackhq:dfd7c782-6bdf-4841-83f7-1f4c3658cf20",
+      "title": "SheHacks+ 11",
+      "organizer": "SheHacks+",
+      "url": "https://www.shehacks.ca/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.shehacks.ca/",
+          "source_id": "dfd7c782-6bdf-4841-83f7-1f4c3658cf20"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "London",
+        "region": "ON",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-01-08T00:00:00Z",
+        "ends_at": "2027-01-10T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "bfd29ebbc628a4879357b513ec093a0c"
     },
     {
       "id": "hackhq:8dd82be1-13a4-4651-b89d-36ba8ae35d5f",
@@ -892,6 +1250,107 @@
       "first_seen": "2026-11-30T12:27:57Z",
       "last_seen": "2026-12-12T20:42:49Z",
       "content_hash": "52f37abe6a0d2f5d85c630944595ad47"
+    },
+    {
+      "id": "hackhq:93a00588-ea0c-4548-b777-3bdeca481d5e",
+      "title": "SB Hacks XIII",
+      "organizer": "SB Hacks",
+      "url": "https://sbhacks.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://sbhacks.com/",
+          "source_id": "93a00588-ea0c-4548-b777-3bdeca481d5e"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Isla Vista",
+        "region": "CA",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-09T00:00:00Z",
+        "ends_at": "2027-01-10T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "d8647dabd0cb5fe8a7baa0f406507ea5"
+    },
+    {
+      "id": "hackhq:a23b5e01-7606-4069-ac6d-7f306b54bf9e",
+      "title": "Techacks 5.0",
+      "organizer": "Techacks",
+      "url": "https://techacks.tech/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://techacks.tech/",
+          "source_id": "a23b5e01-7606-4069-ac6d-7f306b54bf9e"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Rajpura",
+        "country": "IN"
+      },
+      "dates": {
+        "starts_at": "2027-01-15T00:00:00Z",
+        "ends_at": "2027-01-16T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "db5fdb9ea8a76a96ce8a7b8edf1d16dc"
     },
     {
       "id": "hackhq:80a97e38-1adf-4fc1-9781-59cfa558f330",
@@ -967,6 +1426,7 @@
         "country": "CA"
       },
       "dates": {
+        "registration_deadline": "2026-12-20T23:59:59Z",
         "starts_at": "2027-01-15T00:00:00Z",
         "ends_at": "2027-01-17T23:59:59Z"
       },
@@ -981,12 +1441,9 @@
         "paid_requirements": []
       },
       "eligibility": {
-        "audiences": [
-          "students"
-        ],
+        "audiences": [],
         "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Student Hackathon"
+        "countries_excluded": []
       },
       "team": {
         "solo_allowed": "unknown"
@@ -998,8 +1455,215 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "0c0337f7ee1cf3e9425107796e685861"
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "852731513e8c8baa4f0a5d928021ace9"
+    },
+    {
+      "id": "hackhq:6a7f37e8-d5fe-4c89-9eb2-b96a85083d2b",
+      "title": "AIXelerate January Build Sprint 2027",
+      "organizer": "AIXelerate Challenge",
+      "url": "https://aixeleratechallenge.org/oregon-high-school-hackathon",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://aixeleratechallenge.org/oregon-high-school-hackathon",
+          "source_id": "6a7f37e8-d5fe-4c89-9eb2-b96a85083d2b"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Portland",
+        "region": "OR",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-16T00:00:00Z",
+        "ends_at": "2027-01-16T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "high_school_students"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "High School Hackathon"
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "ca3f2d5f5705e2768c89204d2a6b5fb7"
+    },
+    {
+      "id": "hackhq:b5c2b485-326e-4b00-ae63-94dad8140e08",
+      "title": "DataHacks 2027",
+      "organizer": "DataHacks",
+      "url": "https://datahacks.ds3ucsd.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://datahacks.ds3ucsd.com/",
+          "source_id": "b5c2b485-326e-4b00-ae63-94dad8140e08"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "La Jolla",
+        "region": "CA",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-16T00:00:00Z",
+        "ends_at": "2027-01-17T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "52e62d5f240853be73e0a14b32305a7a"
+    },
+    {
+      "id": "hackhq:4a35c49c-3fc8-4828-9cd2-59595801c2a0",
+      "title": "HackBI X",
+      "organizer": "HackBI",
+      "url": "https://hackbi.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hackbi.org/",
+          "source_id": "4a35c49c-3fc8-4828-9cd2-59595801c2a0"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Alexandria",
+        "region": "VA",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-16T00:00:00Z",
+        "ends_at": "2027-01-17T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "9425578e60658e32e32a398a91a3f3ba"
+    },
+    {
+      "id": "hackhq:15e6a923-6657-4c64-bd22-7469c13e0d7d",
+      "title": "McHacks 14",
+      "organizer": "McHacks",
+      "url": "https://mchacks.ca/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://mchacks.ca/",
+          "source_id": "15e6a923-6657-4c64-bd22-7469c13e0d7d"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Montreal",
+        "region": "QC",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-01-16T00:00:00Z",
+        "ends_at": "2027-01-17T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "b3f204be79e8fa770f7c139cf44e75a4"
     },
     {
       "id": "hackhq:632953bb-00f6-4a0f-aa8f-383ef624a36a",
@@ -1021,6 +1685,7 @@
         "country": "CA"
       },
       "dates": {
+        "registration_deadline": "2026-12-19T23:59:59Z",
         "starts_at": "2027-01-16T00:00:00Z",
         "ends_at": "2027-01-17T23:59:59Z"
       },
@@ -1035,12 +1700,9 @@
         "paid_requirements": []
       },
       "eligibility": {
-        "audiences": [
-          "students"
-        ],
+        "audiences": [],
         "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Student Hackathon"
+        "countries_excluded": []
       },
       "team": {
         "solo_allowed": "unknown"
@@ -1052,8 +1714,59 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "2435d114ba08acde3cda846d0b7df6c7"
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "807c4d4f1ddb771b435ef46ca9c24218"
+    },
+    {
+      "id": "hackhq:c46647d7-ab4b-4cab-9993-a1bbe4bf6032",
+      "title": "QWER Hacks 2027",
+      "organizer": "QWER Hacks",
+      "url": "https://www.qwerhacks.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.qwerhacks.com/",
+          "source_id": "c46647d7-ab4b-4cab-9993-a1bbe4bf6032"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-16T00:00:00Z",
+        "ends_at": "2027-01-17T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "b6c5ae7c40748cd6a150d8cafbe45dc2"
     },
     {
       "id": "dev-events:sycora-ai-hackathon-i-spnx2y",
@@ -1111,8 +1824,60 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "5c5fd1f9f0cb29ae2883519677a2fe25"
+    },
+    {
+      "id": "hackhq:790ce7d0-7600-4942-892c-0e7bab9411c3",
+      "title": "WildHacks 2027",
+      "organizer": "Northwestern University",
+      "url": "https://www.wildhacks.net/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.wildhacks.net/",
+          "source_id": "790ce7d0-7600-4942-892c-0e7bab9411c3"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Evanston",
+        "region": "IL",
+        "country": "US"
+      },
+      "dates": {
+        "registration_deadline": "2027-01-03T23:59:59Z",
+        "starts_at": "2027-01-16T00:00:00Z",
+        "ends_at": "2027-01-16T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "94a28e670efa3490d42689cabc5b2619"
     },
     {
       "id": "dev-events:teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe",
@@ -1169,7 +1934,7 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "61c31a5fcc583fa73883e37385bac12f"
     },
     {
@@ -1196,7 +1961,11 @@
         "ends_at": "2027-01-24T23:59:59Z"
       },
       "prize": {
-        "cash": "unknown"
+        "amount_usd": 4000.0,
+        "amount_original": 4000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$4,000+ in prizes"
       },
       "cost": {
         "entry_fee": {
@@ -1228,8 +1997,8 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "c19f9cbc4861b39ef624da1122a48fb1"
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "9a70b685094be446c7aaa905a06f1a39"
     },
     {
       "id": "hackhq:17b7421b-8007-46ef-833d-22e18d86ee93",
@@ -1341,8 +2110,322 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "bca51b726a40ffdea682a05b0ae113f5"
+    },
+    {
+      "id": "hackhq:fbcfe42c-69c6-4ca9-9fd9-5fa94628ff73",
+      "title": "TechNova 2027",
+      "organizer": "TechNova",
+      "url": "https://itstechnova.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://itstechnova.org/",
+          "source_id": "fbcfe42c-69c6-4ca9-9fd9-5fa94628ff73"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Waterloo",
+        "region": "ON",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-01-22T00:00:00Z",
+        "ends_at": "2027-01-24T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "2440cea10d8b2ad3ae33267291c43acd"
+    },
+    {
+      "id": "hackhq:cde28a54-bd42-4c90-a836-1fa5e729d602",
+      "title": "MinneHack 2027",
+      "organizer": "ACM University of Minnesota",
+      "url": "https://minnehack.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://minnehack.com/",
+          "source_id": "cde28a54-bd42-4c90-a836-1fa5e729d602"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Minneapolis",
+        "region": "MN",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-23T00:00:00Z",
+        "ends_at": "2027-01-24T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown",
+        "note": "Prizes, amount TBA"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "2fd45719573d615226d2069e8bf7cba5"
+    },
+    {
+      "id": "hackhq:3ba46880-510b-424f-8d97-c441cd6c28b9",
+      "title": "ElleHacks 2027",
+      "organizer": "ElleHacks",
+      "url": "https://ellehacks.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://ellehacks.com/",
+          "source_id": "3ba46880-510b-424f-8d97-c441cd6c28b9"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Toronto",
+        "region": "ON",
+        "country": "CA"
+      },
+      "dates": {
+        "registration_deadline": "2027-01-04T23:59:59Z",
+        "starts_at": "2027-01-29T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "students"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "Women and Gender-Diverse Student Hackathon"
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "c7881b6823a32e8af39dd5cd0722f90a"
+    },
+    {
+      "id": "hackhq:4f4de219-4083-4e30-85e0-b52fe3d6e6c5",
+      "title": "HackHive 2027",
+      "organizer": "HackHive",
+      "url": "https://www.hackhive.ca/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.hackhive.ca/",
+          "source_id": "4f4de219-4083-4e30-85e0-b52fe3d6e6c5"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Oshawa",
+        "region": "ON",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-01-29T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "e86b39bf5ce34141b25ae52452b50f58"
+    },
+    {
+      "id": "hackhq:dc5b0035-4842-469e-9a53-d9bf311d2903",
+      "title": "QHacks 2027",
+      "organizer": "QHacks",
+      "url": "https://qhacks.io/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://qhacks.io/",
+          "source_id": "dc5b0035-4842-469e-9a53-d9bf311d2903"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Kingston",
+        "region": "ON",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-01-29T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "0d680a43b45c3d92ca9aeb132798994d"
+    },
+    {
+      "id": "hackhq:b36f920e-1a74-4c58-a2d9-63e87f105b42",
+      "title": "Speed Demon II: Golden Gate Grand Prix",
+      "organizer": "Hackathon Raptors",
+      "url": "https://speeddemon.dev/2027/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://speeddemon.dev/2027/",
+          "source_id": "b36f920e-1a74-4c58-a2d9-63e87f105b42"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {
+        "city": "Global"
+      },
+      "dates": {
+        "registration_deadline": "2027-01-30T23:59:59Z",
+        "starts_at": "2027-01-29T00:00:00Z",
+        "ends_at": "2027-02-01T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 2000.0,
+        "amount_original": 2000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$2,000"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "ee678e518a9e3d0321953ec2030a7138"
     },
     {
       "id": "dev-events:speed-demon-part-ii-golden-gate-grand-prix-fmrnqobq",
@@ -1389,7 +2472,7 @@
         "Tech"
       ],
       "first_seen": "2026-12-04T05:55:25Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "04c21cf9d404295c8f3193f292aae1f8"
     },
     {
@@ -1443,8 +2526,478 @@
         "Artificial Intelligence (AI)"
       ],
       "first_seen": "2026-12-03T04:58:59Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "7381cdc9036c077aed4f39c29b79e6c8"
+    },
+    {
+      "id": "hackhq:10c367c4-dbfe-473f-8e64-3f638e7843de",
+      "title": "Code for Change 2027",
+      "organizer": "Code for Change",
+      "url": "https://code-4-change.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://code-4-change.com/",
+          "source_id": "10c367c4-dbfe-473f-8e64-3f638e7843de"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Gainesville",
+        "region": "FL",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-30T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "ef37ca247a0c53051a8aeb5e86ac3932"
+    },
+    {
+      "id": "hackhq:efc1bba2-e993-4c3c-afed-84f6b8fdf1bf",
+      "title": "HackBU 2027",
+      "organizer": "HackBU",
+      "url": "https://hackbu.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hackbu.org/",
+          "source_id": "efc1bba2-e993-4c3c-afed-84f6b8fdf1bf"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Vestal",
+        "region": "NY",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-30T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "6047ea64fb5573b47936a66e9cc7435a"
+    },
+    {
+      "id": "hackhq:81fc2bc6-e573-4b0c-a2fe-ca2f94b9940b",
+      "title": "LeedsHack 2027",
+      "organizer": "LeedsHack",
+      "url": "https://leedshack.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://leedshack.com/",
+          "source_id": "81fc2bc6-e573-4b0c-a2fe-ca2f94b9940b"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Leeds",
+        "country": "GB"
+      },
+      "dates": {
+        "starts_at": "2027-01-30T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "6e9cd44c985f94cf4f2208517737a3fb"
+    },
+    {
+      "id": "hackhq:cd5d471b-414e-431c-b8c0-75f7c9f30b28",
+      "title": "Makeathon 9.0",
+      "organizer": "Makeathon",
+      "url": "https://makeathon9.mlsctiet.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://makeathon9.mlsctiet.com/",
+          "source_id": "cd5d471b-414e-431c-b8c0-75f7c9f30b28"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Patiala",
+        "country": "IN"
+      },
+      "dates": {
+        "starts_at": "2027-01-30T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "25b32460cced15fe2d1d0413cc870bdc"
+    },
+    {
+      "id": "hackhq:948ff92f-82bd-461e-ab5b-0fb335ad9ca6",
+      "title": "TAMUhack 2027",
+      "organizer": "TAMUhack",
+      "url": "https://th27.tamuhack.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://th27.tamuhack.org/",
+          "source_id": "948ff92f-82bd-461e-ab5b-0fb335ad9ca6"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "College Station",
+        "region": "TX",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-01-30T00:00:00Z",
+        "ends_at": "2027-01-31T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "58da0118f8a6c93def72a2d53fc77c16"
+    },
+    {
+      "id": "hackhq:0a1f4789-4c3a-4ea1-bacf-e274fcb59cb6",
+      "title": "BeachHack Season 8",
+      "organizer": "BeachHack",
+      "url": "https://www.beachhack.in/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.beachhack.in/",
+          "source_id": "0a1f4789-4c3a-4ea1-bacf-e274fcb59cb6"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Thrissur",
+        "country": "IN"
+      },
+      "dates": {
+        "starts_at": "2027-02-05T00:00:00Z",
+        "ends_at": "2027-02-07T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "e9ad34f0d9c463d4de82b4fd772133a7"
+    },
+    {
+      "id": "hackhq:d8eada21-a462-4b59-8fbf-6391e778cb42",
+      "title": "PennApps XXVII",
+      "organizer": "University of Pennsylvania",
+      "url": "https://pennapps.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://pennapps.com/",
+          "source_id": "d8eada21-a462-4b59-8fbf-6391e778cb42"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Philadelphia",
+        "region": "PA",
+        "country": "US"
+      },
+      "dates": {
+        "registration_deadline": "2027-01-06T23:59:59Z",
+        "starts_at": "2027-02-05T00:00:00Z",
+        "ends_at": "2027-02-07T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 25000.0,
+        "amount_original": 25000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$25,000 in prizes"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "free"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "university_students",
+          "high_school_students"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "High school, undergraduate or graduate students of any major"
+      },
+      "team": {
+        "solo_allowed": "yes",
+        "max_size": 4
+      },
+      "beginner_friendly": "yes",
+      "registration": "unknown",
+      "verified": {
+        "checked": "2026-11-29",
+        "url": "https://pennapps.com/"
+      },
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "20f9a7a4a459c50d7df309431c2b7c0b"
+    },
+    {
+      "id": "hackhq:82a4e957-ddf5-479a-bcda-24c0146a3e21",
+      "title": "UGAHacks 12",
+      "organizer": "UGAHacks",
+      "url": "https://ugahacks.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://ugahacks.com/",
+          "source_id": "82a4e957-ddf5-479a-bcda-24c0146a3e21"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Athens",
+        "region": "GA",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-02-05T00:00:00Z",
+        "ends_at": "2027-02-07T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "aaf20694a5e6f39eb60e9a14dfe643dd"
+    },
+    {
+      "id": "hackhq:6ab47092-5686-4062-8e6f-08e1c8e12210",
+      "title": "ConUHacks XI",
+      "organizer": "HackConcordia",
+      "url": "https://www.conuhacks.io/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.conuhacks.io/",
+          "source_id": "6ab47092-5686-4062-8e6f-08e1c8e12210"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Montreal",
+        "region": "QC",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-02-06T00:00:00Z",
+        "ends_at": "2027-02-07T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "77c5adf234ae4b78df29d40b5303b6a0"
     },
     {
       "id": "hackhq:5c02aeb4-e812-4535-af24-d11b35f44d40",
@@ -1480,12 +3033,9 @@
         "paid_requirements": []
       },
       "eligibility": {
-        "audiences": [
-          "students"
-        ],
+        "audiences": [],
         "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Student Hackathon"
+        "countries_excluded": []
       },
       "team": {
         "solo_allowed": "unknown"
@@ -1497,8 +3047,8 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "fa375a31a2042a0e8441d699624559e4"
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "130754b4cf4c2c365f3cccdc0223ea1a"
     },
     {
       "id": "hackhq:b681dde7-9955-4488-b965-a87d05774284",
@@ -1557,26 +3107,26 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "7ff8bc43d68576c09abb9adcd30f5c7f"
     },
     {
-      "id": "hackhq:8925b6ed-6e1b-4a4b-8997-42c025bf5078",
-      "title": "InnovateHer",
-      "organizer": "Purdue",
-      "url": "https://innovateherhacks.org/",
+      "id": "hackhq:c495089a-851c-455a-b3ab-73c1a5d2fbc4",
+      "title": "HackDuke 2027",
+      "organizer": "HackDuke",
+      "url": "https://2027.hackduke.org/",
       "sources": [
         {
           "name": "hackhq",
-          "url": "https://innovateherhacks.org/",
-          "source_id": "8925b6ed-6e1b-4a4b-8997-42c025bf5078"
+          "url": "https://2027.hackduke.org/",
+          "source_id": "c495089a-851c-455a-b3ab-73c1a5d2fbc4"
         }
       ],
       "type": "hackathon",
       "format": "in_person",
       "location": {
-        "city": "West Lafayette",
-        "region": "IN",
+        "city": "Durham",
+        "region": "NC",
         "country": "US"
       },
       "dates": {
@@ -1588,35 +3138,129 @@
       },
       "cost": {
         "entry_fee": {
-          "status": "free"
+          "status": "unknown"
         },
         "paid_requirements_status": "unknown",
         "paid_requirements": []
       },
       "eligibility": {
-        "audiences": [
-          "university_students"
-        ],
+        "audiences": [],
         "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Enrolled college students, or graduates of the last 12 months"
+        "countries_excluded": []
       },
       "team": {
         "solo_allowed": "unknown"
       },
-      "beginner_friendly": "yes",
+      "beginner_friendly": "unknown",
       "registration": "unknown",
-      "verified": {
-        "checked": "2026-11-29",
-        "url": "https://innovateherhacks.org/"
-      },
       "themes": [],
       "tech": [],
       "languages": [],
       "source_tags": [],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "c6ca2fffe1948c69bd9fd4596f91b840"
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "bb73ef575b9cac032e319ffbf1e2da82"
+    },
+    {
+      "id": "hackhq:83a8e9b3-fb7f-469c-9dd6-8c5d5f3db85c",
+      "title": "HackTU 8.0",
+      "organizer": "HackTU",
+      "url": "https://hacktu.ccstiet.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hacktu.ccstiet.com/",
+          "source_id": "83a8e9b3-fb7f-469c-9dd6-8c5d5f3db85c"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Patiala",
+        "country": "IN"
+      },
+      "dates": {
+        "starts_at": "2027-02-06T00:00:00Z",
+        "ends_at": "2027-02-07T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "b99264830d3bc279915530fd7a2ad9ba"
+    },
+    {
+      "id": "hackhq:8e7ad132-f3e7-4698-ac89-adda7d4141a2",
+      "title": "Mac-a-Thon",
+      "organizer": "Mac-a-Thon",
+      "url": "https://macathon.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://macathon.com/",
+          "source_id": "8e7ad132-f3e7-4698-ac89-adda7d4141a2"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Hamilton",
+        "region": "ON",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-02-06T00:00:00Z",
+        "ends_at": "2027-02-07T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "698566602d0ce07ccd9a630ac541c72e"
     },
     {
       "id": "hackhq:ef2df261-e297-44e7-b360-2d450ad1b4fe",
@@ -1642,7 +3286,11 @@
         "ends_at": "2027-02-14T23:59:59Z"
       },
       "prize": {
-        "cash": "unknown"
+        "amount_usd": 1.0,
+        "amount_original": 1.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$1M+ in prizes (advertised)"
       },
       "cost": {
         "entry_fee": {
@@ -1673,8 +3321,8 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "a73ad472079563d22ea7770184ddba63"
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "e94b789006826a3369c203d2e89e1b01"
     },
     {
       "id": "curated:barcelona-hackathon-2027",
@@ -1731,12 +3379,288 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "734c49eeb14f2ca08cc0cb97b1e0aaf8"
     },
     {
+      "id": "hackhq:8925b6ed-6e1b-4a4b-8997-42c025bf5078",
+      "title": "InnovateHer 2027",
+      "organizer": "Purdue",
+      "url": "https://innovateherhacks.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://innovateherhacks.org/",
+          "source_id": "8925b6ed-6e1b-4a4b-8997-42c025bf5078"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "West Lafayette",
+        "region": "IN",
+        "country": "US"
+      },
+      "dates": {
+        "registration_deadline": "2026-12-20T23:59:59Z",
+        "starts_at": "2027-02-13T00:00:00Z",
+        "ends_at": "2027-02-14T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "free"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "university_students"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "Enrolled college students, or graduates of the last 12 months"
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "yes",
+      "registration": "unknown",
+      "verified": {
+        "checked": "2026-11-29",
+        "url": "https://innovateherhacks.org/"
+      },
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "630d30c6f38a877f3a720db36436c4cd"
+    },
+    {
+      "id": "hackhq:2a4c7519-e063-4b82-9f17-63d8a20ce451",
+      "title": "HackUSU 2027",
+      "organizer": "Utah State University",
+      "url": "https://huntsman.usu.edu/hackusu/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://huntsman.usu.edu/hackusu/",
+          "source_id": "2a4c7519-e063-4b82-9f17-63d8a20ce451"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Logan",
+        "region": "UT",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-02-19T00:00:00Z",
+        "ends_at": "2027-02-20T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "0b70c476b09840c4b59feb069d1bf1cc"
+    },
+    {
+      "id": "hackhq:8f23b6a1-5c90-4d72-b481-ea603f29c715",
+      "title": "RebelHacks 2027",
+      "organizer": "University of Nevada, Las Vegas",
+      "url": "https://rebelhacks.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://rebelhacks.com/",
+          "source_id": "8f23b6a1-5c90-4d72-b481-ea603f29c715"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Las Vegas",
+        "region": "NV",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-02-20T00:00:00Z",
+        "ends_at": "2027-02-21T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 5000.0,
+        "amount_original": 5000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$5,000+ cash"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "university_students"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "University Student Hackathon"
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "1899955e8675365944e8ff2c90ce6f5c"
+    },
+    {
+      "id": "hackhq:382e6f0c-6891-4577-8fed-34346416f678",
+      "title": "AI Innovation Challenge for Maternal & Family Wellbeing",
+      "organizer": "Microsoft, Madrona Venture Group & NEA",
+      "url": "https://www.madrona.com/ai-innovation-challenge/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.madrona.com/ai-innovation-challenge/",
+          "source_id": "382e6f0c-6891-4577-8fed-34346416f678"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Mountain View",
+        "region": "CA",
+        "country": "US"
+      },
+      "dates": {
+        "registration_deadline": "2027-01-08T23:59:59Z",
+        "starts_at": "2027-02-22T00:00:00Z",
+        "ends_at": "2027-02-24T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown",
+        "note": "Azure credits, mentorship and recognition awards"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "85d7f8c5e0d57ba25b020285d0daafff"
+    },
+    {
+      "id": "hackhq:71e9d405-2b63-48af-903c-5d7a61b82ef4",
+      "title": "CCSC Central Plains 2027 Student Hackathon",
+      "organizer": "CCSC Central Plains",
+      "url": "https://www.ccsc.org/centralplains/2027/students/hackathon.html",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.ccsc.org/centralplains/2027/students/hackathon.html",
+          "source_id": "71e9d405-2b63-48af-903c-5d7a61b82ef4"
+        }
+      ],
+      "type": "hackathon",
+      "format": "hybrid",
+      "location": {
+        "city": "Maryville",
+        "region": "MO",
+        "country": "US"
+      },
+      "dates": {
+        "registration_deadline": "2027-02-05T23:59:59Z",
+        "starts_at": "2027-02-26T00:00:00Z",
+        "ends_at": "2027-02-28T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown",
+        "note": "Cash prizes, amount TBA"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "56b4484b1512f220ef8991b37193d750"
+    },
+    {
       "id": "hackhq:d0a43c22-5436-5113-947d-6ea4ecc7323b",
-      "title": "HackIllinois 2027",
+      "title": "HackIllinois 2027: Forge Your Frontier",
       "organizer": "HackIllinois",
       "url": "https://www.hackillinois.org/",
       "sources": [
@@ -1754,6 +3678,7 @@
         "country": "US"
       },
       "dates": {
+        "registration_deadline": "2027-01-29T23:59:59Z",
         "starts_at": "2027-02-26T00:00:00Z",
         "ends_at": "2027-02-28T23:59:59Z"
       },
@@ -1768,12 +3693,9 @@
         "paid_requirements": []
       },
       "eligibility": {
-        "audiences": [
-          "students"
-        ],
+        "audiences": [],
         "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Student Hackathon"
+        "countries_excluded": []
       },
       "team": {
         "solo_allowed": "unknown"
@@ -1785,8 +3707,60 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "43c1b21bf1fc7b6769f7226b6f05ca2c"
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "b566421f4488f16750bf65c5031675d4"
+    },
+    {
+      "id": "hackhq:eca41669-36ce-464e-83c8-2119e1f26124",
+      "title": "Hacklytics 2027: Digital Bloom",
+      "organizer": "Data Science @ Georgia Tech",
+      "url": "https://hacklytics.io/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hacklytics.io/",
+          "source_id": "eca41669-36ce-464e-83c8-2119e1f26124"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Atlanta",
+        "region": "GA",
+        "country": "US"
+      },
+      "dates": {
+        "registration_deadline": "2027-01-20T23:59:59Z",
+        "starts_at": "2027-02-26T00:00:00Z",
+        "ends_at": "2027-02-28T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "b1670419a6669a0c42b8e8cbc5b76a7f"
     },
     {
       "id": "curated:hackudc-2027",
@@ -1849,8 +3823,59 @@
         "open source"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "2ab4433d0dcc523c193a711dcab36a4c"
+    },
+    {
+      "id": "hackhq:7babc3de-f7c2-4f34-a673-bd2cf53efccc",
+      "title": "WiCHacks 2027",
+      "organizer": "WiCHacks",
+      "url": "https://wichacks.io/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://wichacks.io/",
+          "source_id": "7babc3de-f7c2-4f34-a673-bd2cf53efccc"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Rochester",
+        "region": "NY",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-02-27T00:00:00Z",
+        "ends_at": "2027-02-28T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "04dad5d7f700cd599056634ba879787a"
     },
     {
       "id": "curated:snakemake-hackathon-2027",
@@ -1914,8 +3939,270 @@
         "Data Science"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "05d861489617a3388d0f772c92cc87cc"
+    },
+    {
+      "id": "hackhq:4b7a9c21-6d85-43ef-a102-8c5e73b96d40",
+      "title": "WiCS Geaux Hack 2027",
+      "organizer": "LSU Women in Computer Science",
+      "url": "https://www.wicslsu.com/geauxhack/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.wicslsu.com/geauxhack/",
+          "source_id": "4b7a9c21-6d85-43ef-a102-8c5e73b96d40"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Baton Rouge",
+        "region": "LA",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-03-19T00:00:00Z",
+        "ends_at": "2027-03-21T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown",
+        "note": "Prizes, amount TBA"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "91c5662d4480a1b8d50b819eab334403"
+    },
+    {
+      "id": "hackhq:61d1d255-3353-4e37-9ab4-9543f7fd4e8d",
+      "title": "RocketHacks 2027",
+      "organizer": "RocketHacks",
+      "url": "https://www.rockethacks.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.rockethacks.org/",
+          "source_id": "61d1d255-3353-4e37-9ab4-9543f7fd4e8d"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Toledo",
+        "region": "OH",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-03-20T00:00:00Z",
+        "ends_at": "2027-03-21T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "153dd640438ba813d1aeb63cdf865a97"
+    },
+    {
+      "id": "hackhq:9d5c2f83-a147-4e60-b729-3f8a16c52d04",
+      "title": "Weber State AI Hackathon 2027",
+      "organizer": "Weber State University",
+      "url": "https://hackathon.weber.edu/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hackathon.weber.edu/",
+          "source_id": "9d5c2f83-a147-4e60-b729-3f8a16c52d04"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Ogden",
+        "region": "UT",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-03-20T00:00:00Z",
+        "ends_at": "2027-03-20T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "0493b9a9e7edf64840a539a8b306d09a"
+    },
+    {
+      "id": "hackhq:24efdceb-cb4a-47e9-bda9-58328e7a743c",
+      "title": "Bitcamp 2027",
+      "organizer": "University of Maryland",
+      "url": "https://bit.camp/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://bit.camp/",
+          "source_id": "24efdceb-cb4a-47e9-bda9-58328e7a743c"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "College Park",
+        "region": "MD",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-03-26T00:00:00Z",
+        "ends_at": "2027-03-28T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "303c465754aefbde733cb0ede089c8f4"
+    },
+    {
+      "id": "hackhq:562eddfa-76aa-4d36-8805-0e9070d9d00a",
+      "title": "YHack 2027",
+      "organizer": "YHack",
+      "url": "https://www.yhack.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.yhack.org/",
+          "source_id": "562eddfa-76aa-4d36-8805-0e9070d9d00a"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "New Haven",
+        "region": "CT",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-03-26T00:00:00Z",
+        "ends_at": "2027-03-28T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 100000.0,
+        "amount_original": 100000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$100K in prizes"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "de7c14710dd4e377e829e4fe635d3571"
     },
     {
       "id": "hackhq:ad99dac2-d5a9-4d54-96e5-7dcdc414751f",
@@ -1972,8 +4259,220 @@
       "languages": [],
       "source_tags": [],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "0b93ee422dab681ae177dd148a86da2e"
+    },
+    {
+      "id": "hackhq:b5f36d98-f6f4-4c9d-80db-63b83f289645",
+      "title": "HackKU27",
+      "organizer": "HackKU",
+      "url": "https://hackku.org/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://hackku.org/",
+          "source_id": "b5f36d98-f6f4-4c9d-80db-63b83f289645"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Lawrence",
+        "region": "KS",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-04-09T00:00:00Z",
+        "ends_at": "2027-04-11T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "295c92a84f572ccef0cfc712a621a4c4"
+    },
+    {
+      "id": "hackhq:13078e8c-eace-4233-b24d-8bb5efb79258",
+      "title": "MariHacks 2027",
+      "organizer": "MariHacks",
+      "url": "https://marihacks.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://marihacks.com/",
+          "source_id": "13078e8c-eace-4233-b24d-8bb5efb79258"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Montreal",
+        "region": "QC",
+        "country": "CA"
+      },
+      "dates": {
+        "starts_at": "2027-04-09T00:00:00Z",
+        "ends_at": "2027-04-10T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "b29835725d7c89d7f67ab217decc4f44"
+    },
+    {
+      "id": "hackhq:23fceb04-6747-489c-ae96-dc55a1b401f1",
+      "title": "WEHack 2027",
+      "organizer": "WEHack",
+      "url": "https://wehackutd.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://wehackutd.com/",
+          "source_id": "23fceb04-6747-489c-ae96-dc55a1b401f1"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Richardson",
+        "region": "TX",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-04-10T00:00:00Z",
+        "ends_at": "2027-04-11T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "9cc20a5154a8a3c55ce725ef695acb2f"
+    },
+    {
+      "id": "hackhq:f24a6927-f19d-462f-b78f-add1f892010f",
+      "title": "LA Hacks 2027",
+      "organizer": "UCLA",
+      "url": "https://lahacks.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://lahacks.com/",
+          "source_id": "f24a6927-f19d-462f-b78f-add1f892010f"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Los Angeles",
+        "region": "CA",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-04-16T00:00:00Z",
+        "ends_at": "2027-04-18T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 60000.0,
+        "amount_original": 60000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$60K in prizes"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "free"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "yes",
+      "registration": "unknown",
+      "verified": {
+        "checked": "2026-11-29",
+        "url": "https://lahacks.com/"
+      },
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "7545e151db45f7850e71ab416877ba4e"
     },
     {
       "id": "dev-events:q2-data-ride-2027-fslcvit8",
@@ -2030,8 +4529,118 @@
         "Data Science"
       ],
       "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "680e80512b8403b14de9ea2216e82229"
+    },
+    {
+      "id": "hackhq:e63a1b97-8c24-45d0-a692-7f3b51e84c26",
+      "title": "Desert Dev Lab 2027",
+      "organizer": "NM Tech Talks",
+      "url": "https://www.nmtechtalks.com/desert-dev-lab",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.nmtechtalks.com/desert-dev-lab",
+          "source_id": "e63a1b97-8c24-45d0-a692-7f3b51e84c26"
+        }
+      ],
+      "type": "hackathon",
+      "format": "hybrid",
+      "location": {
+        "city": "Albuquerque",
+        "region": "NM",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-04-24T00:00:00Z",
+        "ends_at": "2027-04-25T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 1000.0,
+        "amount_original": 1000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$1,000 reported"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "5439fe4ca34a7d402a4f0674eb4c04be"
+    },
+    {
+      "id": "hackhq:a1d1ebaf-daac-446b-9cec-66d1315f3d5d",
+      "title": "DeveloperWeek New York 2027 Hackathon",
+      "organizer": "DevNetwork",
+      "url": "https://www.developerweek.com/newyork/hackathon/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.developerweek.com/newyork/hackathon/",
+          "source_id": "a1d1ebaf-daac-446b-9cec-66d1315f3d5d"
+        }
+      ],
+      "type": "hackathon",
+      "format": "hybrid",
+      "location": {
+        "city": "New York",
+        "region": "NY",
+        "country": "US"
+      },
+      "dates": {
+        "starts_at": "2027-05-31T00:00:00Z",
+        "ends_at": "2027-06-17T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 17000.0,
+        "amount_original": 17000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$17,000 in advertised prize value"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "f6fa3fdb7282555724c15b45106289c2"
     },
     {
       "id": "dev-events:hack-xplore-2027-yu5evoic",
@@ -2082,26 +4691,122 @@
         "Tech"
       ],
       "first_seen": "2026-12-10T20:50:53Z",
-      "last_seen": "2026-12-12T20:42:49Z",
+      "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "98623809707aa0c3fc389461365feeaa"
     },
     {
-      "id": "hackhq:24efdceb-cb4a-47e9-bda9-58328e7a743c",
-      "title": "Bitcamp",
-      "organizer": "University of Maryland",
-      "url": "https://bit.camp/",
+      "id": "hackhq:b919ded5-6d10-4c3c-98a5-6e1a95bb24e7",
+      "title": "Bark to Reality 2027",
+      "organizer": "Extended Reality Association",
+      "url": "https://students.washington.edu/xra/hackathon/2027/",
       "sources": [
         {
           "name": "hackhq",
-          "url": "https://bit.camp/",
-          "source_id": "24efdceb-cb4a-47e9-bda9-58328e7a743c"
+          "url": "https://students.washington.edu/xra/hackathon/2027/",
+          "source_id": "b919ded5-6d10-4c3c-98a5-6e1a95bb24e7"
         }
       ],
       "type": "hackathon",
       "format": "in_person",
       "location": {
-        "city": "College Park",
-        "region": "MD",
+        "city": "Seattle",
+        "region": "WA",
+        "country": "US"
+      },
+      "dates": {},
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "7ef0246ae1798d8217f0717724a9bed4"
+    },
+    {
+      "id": "hackhq:ebc89e7a-d9d1-44e4-8001-209cf4b6d038",
+      "title": "BeaverHacks 2027",
+      "organizer": "BeaverHacks",
+      "url": "https://beaverhacks.org/event",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://beaverhacks.org/event",
+          "source_id": "ebc89e7a-d9d1-44e4-8001-209cf4b6d038"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Corvallis",
+        "region": "OR",
+        "country": "US"
+      },
+      "dates": {},
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "8f5aa78d589d86e344853cc6a35e9550"
+    },
+    {
+      "id": "hackhq:e87fb32d-3bb3-44d2-9472-17845bcfe034",
+      "title": "HackBeanpot 2027",
+      "organizer": "HackBeanpot",
+      "url": "https://linktr.ee/hackbeanpot",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://linktr.ee/hackbeanpot",
+          "source_id": "e87fb32d-3bb3-44d2-9472-17845bcfe034"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Boston",
+        "region": "MA",
         "country": "US"
       },
       "dates": {},
@@ -2132,227 +4837,9 @@
       "tech": [],
       "languages": [],
       "source_tags": [],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "fafa789b3caab1065ed35dfde6d8ae48"
-    },
-    {
-      "id": "hackhq:3ba46880-510b-424f-8d97-c441cd6c28b9",
-      "title": "ElleHacks 2027",
-      "organizer": "ElleHacks",
-      "url": "https://ellehacks.com/",
-      "sources": [
-        {
-          "name": "hackhq",
-          "url": "https://ellehacks.com/",
-          "source_id": "3ba46880-510b-424f-8d97-c441cd6c28b9"
-        }
-      ],
-      "type": "hackathon",
-      "format": "in_person",
-      "location": {
-        "city": "Toronto",
-        "region": "ON",
-        "country": "CA"
-      },
-      "dates": {},
-      "prize": {
-        "cash": "unknown"
-      },
-      "cost": {
-        "entry_fee": {
-          "status": "unknown"
-        },
-        "paid_requirements_status": "unknown",
-        "paid_requirements": []
-      },
-      "eligibility": {
-        "audiences": [
-          "students"
-        ],
-        "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Student Hackathon"
-      },
-      "team": {
-        "solo_allowed": "unknown"
-      },
-      "beginner_friendly": "unknown",
-      "registration": "unknown",
-      "themes": [],
-      "tech": [],
-      "languages": [],
-      "source_tags": [],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "4888c4fab4307dfd186dc8f956c08980"
-    },
-    {
-      "id": "hackhq:f24a6927-f19d-462f-b78f-add1f892010f",
-      "title": "LA Hacks",
-      "organizer": "UCLA",
-      "url": "https://lahacks.com/",
-      "sources": [
-        {
-          "name": "hackhq",
-          "url": "https://lahacks.com/",
-          "source_id": "f24a6927-f19d-462f-b78f-add1f892010f"
-        }
-      ],
-      "type": "hackathon",
-      "format": "in_person",
-      "location": {
-        "city": "Los Angeles",
-        "region": "CA",
-        "country": "US"
-      },
-      "dates": {},
-      "prize": {
-        "amount_usd": 60000.0,
-        "amount_original": 60000.0,
-        "currency": "USD",
-        "cash": "unknown",
-        "note": "$60K in prizes"
-      },
-      "cost": {
-        "entry_fee": {
-          "status": "free"
-        },
-        "paid_requirements_status": "unknown",
-        "paid_requirements": []
-      },
-      "eligibility": {
-        "audiences": [
-          "students"
-        ],
-        "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Student Hackathon"
-      },
-      "team": {
-        "solo_allowed": "unknown"
-      },
-      "beginner_friendly": "yes",
-      "registration": "unknown",
-      "verified": {
-        "checked": "2026-11-29",
-        "url": "https://lahacks.com/"
-      },
-      "themes": [],
-      "tech": [],
-      "languages": [],
-      "source_tags": [],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "5e23f965865a90458b7d510ef484c2d1"
-    },
-    {
-      "id": "hackhq:d8eada21-a462-4b59-8fbf-6391e778cb42",
-      "title": "PennApps XXVII",
-      "organizer": "University of Pennsylvania",
-      "url": "https://pennapps.com/",
-      "sources": [
-        {
-          "name": "hackhq",
-          "url": "https://pennapps.com/",
-          "source_id": "d8eada21-a462-4b59-8fbf-6391e778cb42"
-        }
-      ],
-      "type": "hackathon",
-      "format": "in_person",
-      "location": {
-        "city": "Philadelphia",
-        "region": "PA",
-        "country": "US"
-      },
-      "dates": {},
-      "prize": {
-        "cash": "unknown"
-      },
-      "cost": {
-        "entry_fee": {
-          "status": "free"
-        },
-        "paid_requirements_status": "unknown",
-        "paid_requirements": []
-      },
-      "eligibility": {
-        "audiences": [
-          "university_students",
-          "high_school_students"
-        ],
-        "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "High school, undergraduate or graduate students of any major"
-      },
-      "team": {
-        "solo_allowed": "yes",
-        "max_size": 4
-      },
-      "beginner_friendly": "yes",
-      "registration": "unknown",
-      "verified": {
-        "checked": "2026-11-29",
-        "url": "https://pennapps.com/"
-      },
-      "themes": [],
-      "tech": [],
-      "languages": [],
-      "source_tags": [],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "3aeeb001532334e19463e059392a60be"
-    },
-    {
-      "id": "hackhq:82a4e957-ddf5-479a-bcda-24c0146a3e21",
-      "title": "UGAHacks 12",
-      "organizer": "UGAHacks",
-      "url": "https://ugahacks.com/",
-      "sources": [
-        {
-          "name": "hackhq",
-          "url": "https://ugahacks.com/",
-          "source_id": "82a4e957-ddf5-479a-bcda-24c0146a3e21"
-        }
-      ],
-      "type": "hackathon",
-      "format": "in_person",
-      "location": {
-        "city": "Athens",
-        "region": "GA",
-        "country": "US"
-      },
-      "dates": {},
-      "prize": {
-        "cash": "unknown"
-      },
-      "cost": {
-        "entry_fee": {
-          "status": "unknown"
-        },
-        "paid_requirements_status": "unknown",
-        "paid_requirements": []
-      },
-      "eligibility": {
-        "audiences": [
-          "students"
-        ],
-        "countries_allowed": [],
-        "countries_excluded": [],
-        "note": "Student Hackathon"
-      },
-      "team": {
-        "solo_allowed": "unknown"
-      },
-      "beginner_friendly": "unknown",
-      "registration": "unknown",
-      "themes": [],
-      "tech": [],
-      "languages": [],
-      "source_tags": [],
-      "first_seen": "2026-11-30T12:27:57Z",
-      "last_seen": "2026-12-12T20:42:49Z",
-      "content_hash": "2487a7da890bd6bb5ab5ac9a99101afd"
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "9614a8e108e9e54f44d0f9484711de60"
     }
   ]
 }

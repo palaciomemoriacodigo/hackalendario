@@ -463,6 +463,60 @@
       "first_seen": "2026-12-07T16:57:12Z",
       "last_seen": "2026-12-09T18:55:35Z",
       "content_hash": "8688d45b5e1f45486750eed550b510e0"
+    },
+    {
+      "id": "hackhq:d18c653a-7e29-4b04-8f31-92a6c5e870bd",
+      "title": "fmsg.ai AI Agent Hackathon",
+      "organizer": "fmsg.ai",
+      "url": "https://fmsg.ai/hackathon",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://fmsg.ai/hackathon",
+          "source_id": "d18c653a-7e29-4b04-8f31-92a6c5e870bd"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {
+        "city": "Global"
+      },
+      "dates": {
+        "starts_at": "2026-11-28T00:00:00Z"
+      },
+      "prize": {
+        "amount_usd": 5003.0,
+        "amount_original": 5003.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$5,003"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "51e0a21a40a090aa116fb2e88d5e3428"
     }
   ]
 }
