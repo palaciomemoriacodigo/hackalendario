@@ -517,6 +517,276 @@
       "first_seen": "2026-12-13T19:54:47Z",
       "last_seen": "2026-12-13T19:54:47Z",
       "content_hash": "51e0a21a40a090aa116fb2e88d5e3428"
+    },
+    {
+      "id": "dev-events:anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo",
+      "title": "Anthropic x Microsoft x Durable Intelligence",
+      "url": "https://dev.events/conferences/anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo",
+          "source_id": "anthropic-x-microsoft-x-durable-intelligence-jcwdmlgo"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Mountain View",
+        "country": "US",
+        "continent": "NA"
+      },
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Microsoft"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-12T20:42:49Z",
+      "content_hash": "0ef34f33365b03692febbe14b36e6c39"
+    },
+    {
+      "id": "dev-events:grain-zap-global-innovation-challenge-2026-4xlavo1f",
+      "title": "GrainZap Global Innovation Challenge 2026",
+      "url": "https://dev.events/conferences/grain-zap-global-innovation-challenge-2026-4xlavo1f",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/grain-zap-global-innovation-challenge-2026-4xlavo1f",
+          "source_id": "grain-zap-global-innovation-challenge-2026-4xlavo1f"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "paid",
+          "amount": 399.0,
+          "currency": "INR",
+          "note": "Per participant"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "students",
+          "professionals"
+        ],
+        "countries_allowed": [
+          "IN"
+        ],
+        "countries_excluded": [],
+        "note": "Students and working professionals in India"
+      },
+      "team": {
+        "solo_allowed": "yes",
+        "max_size": 4
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "verified": {
+        "checked": "2026-11-29",
+        "url": "https://innovation.grainzap.com/"
+      },
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Tech"
+      ],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-12T20:42:49Z",
+      "content_hash": "d665c5f4c527a3a591ba2cc3e336bb4c"
+    },
+    {
+      "id": "dev-events:keep-alive-12-12-0f8o8bd",
+      "title": "Keep-alive 12.12",
+      "url": "https://dev.events/conferences/keep-alive-12-12-0f8o8bd",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/keep-alive-12-12-0f8o8bd",
+          "source_id": "keep-alive-12-12-0f8o8bd"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Full-stack"
+      ],
+      "first_seen": "2026-12-07T16:57:12Z",
+      "last_seen": "2026-12-12T20:42:49Z",
+      "content_hash": "84e04c1d9a70fdb4bee199f902b8d654"
+    },
+    {
+      "id": "dev-events:merry-shipmas-bengaluru-mr6iso9k",
+      "title": "Merry Shipmas Bengaluru",
+      "url": "https://dev.events/conferences/merry-shipmas-bengaluru-mr6iso9k",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-bengaluru-mr6iso9k",
+          "source_id": "merry-shipmas-bengaluru-mr6iso9k"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Bengaluru",
+        "country": "IN",
+        "continent": "AS"
+      },
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-12T20:42:49Z",
+      "content_hash": "1190514d344c5a45b849743374721ce0"
+    },
+    {
+      "id": "dev-events:merry-shipmas-san-francisco-wmxwy58l",
+      "title": "Merry Shipmas · San Francisco",
+      "url": "https://dev.events/conferences/merry-shipmas-san-francisco-wmxwy58l",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-san-francisco-wmxwy58l",
+          "source_id": "merry-shipmas-san-francisco-wmxwy58l"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "San Francisco",
+        "country": "US",
+        "continent": "NA"
+      },
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-12T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-12T20:42:49Z",
+      "content_hash": "fb8f15539f2340a79f85a1a988ac3848"
     }
   ]
 }
