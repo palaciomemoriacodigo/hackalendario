@@ -787,6 +787,222 @@
       "first_seen": "2026-12-03T04:58:59Z",
       "last_seen": "2026-12-12T20:42:49Z",
       "content_hash": "fb8f15539f2340a79f85a1a988ac3848"
+    },
+    {
+      "id": "dev-events:forgis-x-nvidia-physical-ai-hackathon-iguoflir",
+      "title": "Forgis x NVIDIA Physical AI Hackathon",
+      "url": "https://dev.events/conferences/forgis-x-nvidia-physical-ai-hackathon-iguoflir",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/forgis-x-nvidia-physical-ai-hackathon-iguoflir",
+          "source_id": "forgis-x-nvidia-physical-ai-hackathon-iguoflir"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Schlieren",
+        "country": "CH",
+        "continent": "EU"
+      },
+      "dates": {
+        "starts_at": "2026-12-11T00:00:00Z",
+        "ends_at": "2026-12-13T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-04T05:55:25Z",
+      "last_seen": "2026-12-11T21:56:43Z",
+      "content_hash": "20adc126c90dbd8cd98eb1f0fea1cd69"
+    },
+    {
+      "id": "dev-events:merry-shipmas-online-ua4jd8lw",
+      "title": "Merry Shipmas Online",
+      "url": "https://dev.events/conferences/merry-shipmas-online-ua4jd8lw",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-online-ua4jd8lw",
+          "source_id": "merry-shipmas-online-ua4jd8lw"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-13T00:00:00Z",
+        "ends_at": "2026-12-13T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-13T19:54:47Z",
+      "content_hash": "073571e39b642866821ee758a7206f77"
+    },
+    {
+      "id": "dev-events:apex-online-hackathon-2026-durj-yzz",
+      "title": "APEX Online Hackathon 2026",
+      "url": "https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz",
+          "source_id": "apex-online-hackathon-2026-durj-yzz"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-14T00:00:00Z",
+        "ends_at": "2026-12-14T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "free"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [
+          "anyone"
+        ],
+        "countries_allowed": [],
+        "countries_excluded": [],
+        "note": "Junior track for teams under 18 and open track for adults; the page is in Thai"
+      },
+      "team": {
+        "solo_allowed": "yes",
+        "max_size": 3
+      },
+      "beginner_friendly": "yes",
+      "registration": "unknown",
+      "verified": {
+        "checked": "2026-11-29",
+        "url": "https://harvestapexarena.com/online?lang=en"
+      },
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-11-30T12:27:57Z",
+      "last_seen": "2026-12-14T22:31:15Z",
+      "content_hash": "a2990621406a1d1b4ddf0ea547de6086"
+    },
+    {
+      "id": "dev-events:merry-shipmas-new-york-e5e16nbh",
+      "title": "Merry Shipmas New York",
+      "url": "https://dev.events/conferences/merry-shipmas-new-york-e5e16nbh",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-new-york-e5e16nbh",
+          "source_id": "merry-shipmas-new-york-e5e16nbh"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "New York",
+        "country": "US",
+        "continent": "NA"
+      },
+      "dates": {
+        "starts_at": "2026-12-14T00:00:00Z",
+        "ends_at": "2026-12-14T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-14T22:31:15Z",
+      "content_hash": "0d76b1f19e9a3048ba7cafc7e56a7803"
     }
   ]
 }

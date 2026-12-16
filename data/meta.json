@@ -1,20 +1,21 @@
 {
-  "last_run": "2026-12-14T22:31:15Z",
-  "active": 85,
-  "added": 0,
-  "archived": 5,
+  "last_run": "2026-12-16T01:07:21Z",
+  "active": 82,
+  "added": 1,
+  "archived": 4,
   "withdrawn": 0,
   "curated": 5,
   "curated_finished": [],
-  "verified": 18,
+  "verified": 17,
   "verified_unused": [
+    "dev-events:apex-online-hackathon-2026-durj-yzz",
     "dev-events:commit-athens-2-a-free-evening-hackathon-in-athens-foaxqaft",
     "dev-events:grain-zap-global-innovation-challenge-2026-4xlavo1f"
   ],
   "sources": {
     "dev-events": {
       "status": "ok",
-      "collected": 12,
+      "collected": 11,
       "skipped": []
     },
     "hackhq": {
