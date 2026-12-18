@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-17T11:39:09Z",
-  "active": 84,
-  "added": 1,
-  "archived": 0,
+  "last_run": "2026-12-18T11:15:47Z",
+  "active": 82,
+  "added": 0,
+  "archived": 2,
   "withdrawn": 0,
   "curated": 5,
   "curated_finished": [],
@@ -20,7 +20,7 @@
     },
     "hackhq": {
       "status": "ok",
-      "collected": 64,
+      "collected": 63,
       "skipped": []
     }
   }
