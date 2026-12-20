@@ -1109,6 +1109,60 @@
       "first_seen": "2026-12-03T04:58:59Z",
       "last_seen": "2026-12-16T15:57:01Z",
       "content_hash": "4c7c5d0241d1aa13a5e236d77646a545"
+    },
+    {
+      "id": "dev-events:merry-shipmas-london-spq93je6",
+      "title": "Merry Shipmas London",
+      "url": "https://dev.events/conferences/merry-shipmas-london-spq93je6",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/merry-shipmas-london-spq93je6",
+          "source_id": "merry-shipmas-london-spq93je6"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "London",
+        "country": "GB",
+        "continent": "EU"
+      },
+      "dates": {
+        "starts_at": "2026-12-18T00:00:00Z",
+        "ends_at": "2026-12-18T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [
+        "ai-ml"
+      ],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "first_seen": "2026-12-03T04:58:59Z",
+      "last_seen": "2026-12-18T11:15:47Z",
+      "content_hash": "a199deb23059c732ddfcdd8467d0de26"
     }
   ]
 }
