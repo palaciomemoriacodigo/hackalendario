@@ -1163,6 +1163,57 @@
       "first_seen": "2026-12-03T04:58:59Z",
       "last_seen": "2026-12-18T11:15:47Z",
       "content_hash": "a199deb23059c732ddfcdd8467d0de26"
+    },
+    {
+      "id": "hackhq:9b525552-9190-4ae5-bd4f-22b527a1dda1",
+      "title": "Merry Shipmas",
+      "organizer": "NERDCONF",
+      "url": "https://merryshipmas.com/",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://merryshipmas.com/",
+          "source_id": "9b525552-9190-4ae5-bd4f-22b527a1dda1"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-12T00:00:00Z",
+        "ends_at": "2026-12-19T23:59:59Z"
+      },
+      "prize": {
+        "amount_usd": 10000.0,
+        "amount_original": 10000.0,
+        "currency": "USD",
+        "cash": "unknown",
+        "note": "$10,000 in prizes across event"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-20T10:47:11Z",
+      "content_hash": "49260b68adec59cc5ee14121d5b46ce7"
     }
   ]
 }
