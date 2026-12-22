@@ -1214,6 +1214,56 @@
       "first_seen": "2026-12-13T19:54:47Z",
       "last_seen": "2026-12-20T10:47:11Z",
       "content_hash": "49260b68adec59cc5ee14121d5b46ce7"
+    },
+    {
+      "id": "hackhq:d9064f6d-56a1-4d95-be59-87b68b0dac0e",
+      "title": "Winter Hacks | Bharat Builds Tour",
+      "organizer": "WeMakeDevs",
+      "url": "https://www.wemakedevs.org/aws/winter",
+      "sources": [
+        {
+          "name": "hackhq",
+          "url": "https://www.wemakedevs.org/aws/winter",
+          "source_id": "d9064f6d-56a1-4d95-be59-87b68b0dac0e"
+        }
+      ],
+      "type": "hackathon",
+      "format": "online",
+      "location": {},
+      "dates": {
+        "starts_at": "2026-12-17T00:00:00Z",
+        "ends_at": "2026-12-20T23:59:59Z"
+      },
+      "prize": {
+        "amount_original": 10.0,
+        "currency": "INR",
+        "cash": "unknown",
+        "note": "₹10 lakh in AWS credits"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [],
+      "first_seen": "2026-12-13T19:54:47Z",
+      "last_seen": "2026-12-21T12:56:07Z",
+      "content_hash": "8f92cb188bde203e46c0f7ae35084622"
     }
   ]
 }
