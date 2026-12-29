@@ -1264,6 +1264,58 @@
       "first_seen": "2026-12-13T19:54:47Z",
       "last_seen": "2026-12-21T12:56:07Z",
       "content_hash": "8f92cb188bde203e46c0f7ae35084622"
+    },
+    {
+      "id": "dev-events:eth-chiangmai-and-longevity-hackathon-3qmw1re8",
+      "title": "ETHChiangmai & Longevity Hackathon",
+      "url": "https://dev.events/conferences/eth-chiangmai-and-longevity-hackathon-3qmw1re8",
+      "sources": [
+        {
+          "name": "dev-events",
+          "url": "https://dev.events/conferences/eth-chiangmai-and-longevity-hackathon-3qmw1re8",
+          "source_id": "eth-chiangmai-and-longevity-hackathon-3qmw1re8"
+        }
+      ],
+      "type": "hackathon",
+      "format": "in_person",
+      "location": {
+        "city": "Chiang Mai",
+        "country": "TH",
+        "continent": "AS"
+      },
+      "dates": {
+        "starts_at": "2026-12-26T00:00:00Z",
+        "ends_at": "2026-12-27T23:59:59Z"
+      },
+      "prize": {
+        "cash": "unknown"
+      },
+      "cost": {
+        "entry_fee": {
+          "status": "unknown"
+        },
+        "paid_requirements_status": "unknown",
+        "paid_requirements": []
+      },
+      "eligibility": {
+        "audiences": [],
+        "countries_allowed": [],
+        "countries_excluded": []
+      },
+      "team": {
+        "solo_allowed": "unknown"
+      },
+      "beginner_friendly": "unknown",
+      "registration": "unknown",
+      "themes": [],
+      "tech": [],
+      "languages": [],
+      "source_tags": [
+        "Cybersecurity / InfoSec"
+      ],
+      "first_seen": "2026-12-16T01:07:21Z",
+      "last_seen": "2026-12-26T11:38:55Z",
+      "content_hash": "834bf50a6517c60e663d756d885b9844"
     }
   ]
 }
